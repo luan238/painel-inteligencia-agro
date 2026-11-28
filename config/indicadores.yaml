@@ -48,6 +48,13 @@ indicadores:
       - fonte: Banco Central do Brasil
         tipo: bcb_ptax
         verificado: true
+      - fonte: AwesomeAPI (checagem cruzada)
+        tipo: json_api
+        url: "https://economia.awesomeapi.com.br/json/last/USD-BRL"
+        url_publica: "https://docs.awesomeapi.com.br/api-de-moedas"
+        caminho_valor: "USDBRL.bid"
+        caminho_data: "USDBRL.create_date"
+        verificado: false              # API pública sem chave (lista public-apis); serve só para conferir o PTAX
       - fonte: Yahoo Finance (checagem)
         tipo: yahoo
         simbolo: "BRL=X"

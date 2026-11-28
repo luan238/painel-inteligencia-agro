@@ -356,6 +356,7 @@
         <button class="tab-btn" onclick="trocarAba('aba-noticias', this)">Central de Notícias</button>
         <button class="tab-btn" onclick="trocarAba('aba-ndf', this)">Câmbio (NDF)</button>
         <button class="tab-btn" onclick="trocarAba('aba-base', this)">Projeções</button>
+        <button class="tab-btn" onclick="trocarAba('aba-clima', this); carregarClima()">🌦️ Clima & Câmbio ao vivo</button>
         <button class="tab-btn" id="btn-aba-fontes" onclick="trocarAba('aba-fontes', this)">🌐 Fontes & Qualidade</button>
       </div>
 
@@ -433,6 +434,14 @@
       </section>
 
       <!-- ABA FONTES & QUALIDADE (gerada pelo agente automático) -->
+      <section id="aba-clima" class="tab-panel">
+        <div class="section-divider-title">Clima nas praças produtoras (Open-Meteo) e câmbio ao vivo (Frankfurter)</div>
+        <div class="ref-box">Dados de APIs públicas gratuitas, lidas direto no seu navegador. Não fazem parte do boletim nem da análise da IA.</div>
+        <div class="cards-grid-3" id="grid-clima"></div>
+        <div class="section-divider-title" style="margin-top:20px;">Câmbio de referência (BCE, via Frankfurter)</div>
+        <div class="cards-grid-3" id="grid-cambio-vivo"></div>
+      </section>
+
       <section id="aba-fontes" class="tab-panel">
         <div class="section-divider-title">Qualidade dos Dados deste Boletim</div>
         <div class="cards-grid-3" id="grid-qualidade"></div>
@@ -1129,6 +1138,45 @@
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       document.getElementById(idAba).classList.add('active');
       btn.classList.add('active');
+    }
+
+    // ---- APIs públicas sem chave (lista public-apis): Open-Meteo e Frankfurter, lidas no navegador
+    const PRACAS_CLIMA = [
+      { nome: 'Sorriso (MT)', lat: -12.55, lon: -55.72 },
+      { nome: 'Rio Verde (GO)', lat: -17.80, lon: -50.93 },
+      { nome: 'Uberaba (MG) — Triângulo', lat: -19.75, lon: -47.93 },
+      { nome: 'Cascavel (PR)', lat: -24.96, lon: -53.46 },
+      { nome: 'Passo Fundo (RS)', lat: -28.26, lon: -52.41 },
+      { nome: 'Luís Eduardo Magalhães (BA)', lat: -12.09, lon: -45.80 }
+    ];
+    let climaCarregado = 0;
+    function esc(t) { const d = document.createElement('div'); d.textContent = String(t); return d.innerHTML; }
+    async function carregarClima() {
+      if (Date.now() - climaCarregado < 10 * 60 * 1000) return;
+      const grid = document.getElementById('grid-clima');
+      grid.innerHTML = '<div class="ref-box">A carregar clima…</div>';
+      try {
+        const lat = PRACAS_CLIMA.map(p => p.lat).join(','), lon = PRACAS_CLIMA.map(p => p.lon).join(',');
+        const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}` +
+          '&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=America%2FSao_Paulo&forecast_days=7';
+        const r = await fetch(url); if (!r.ok) throw new Error('HTTP ' + r.status);
+        let dados = await r.json(); if (!Array.isArray(dados)) dados = [dados];
+        grid.innerHTML = dados.map((d, i) => {
+          const chuva7 = d.daily.precipitation_sum.reduce((a, b) => a + (b || 0), 0);
+          return `<div class="nutre-card"><label class="card-top-label">${esc(PRACAS_CLIMA[i].nome)}</label>
+            <div style="font-size:22px;font-weight:700;">${Math.round(d.daily.temperature_2m_min[0])}° / ${Math.round(d.daily.temperature_2m_max[0])}°C</div>
+            <div style="font-size:13px;">🌧️ Chuva hoje: ${(d.daily.precipitation_sum[0] || 0).toFixed(1)} mm<br>🌧️ Acumulado 7 dias: <b>${chuva7.toFixed(1)} mm</b></div></div>`;
+        }).join('');
+        climaCarregado = Date.now();
+      } catch (e) { grid.innerHTML = '<div class="ref-box">Clima indisponível agora (' + esc(e.message) + ').</div>'; }
+      try {
+        const r = await fetch('https://api.frankfurter.dev/v1/latest?base=USD&symbols=BRL,EUR,CNY,ARS');
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const c = await r.json();
+        document.getElementById('grid-cambio-vivo').innerHTML = Object.entries(c.rates).map(([m, v]) =>
+          `<div class="nutre-card"><label class="card-top-label">USD / ${esc(m)}</label><div style="font-size:22px;font-weight:700;">${Number(v).toFixed(4)}</div>
+           <div style="font-size:12px;">Referência de ${esc(c.date)}</div></div>`).join('');
+      } catch (e) { document.getElementById('grid-cambio-vivo').innerHTML = '<div class="ref-box">Câmbio indisponível agora.</div>'; }
     }
 
     window.addEventListener('DOMContentLoaded', () => carregarBoletim());
