@@ -1,4 +1,4 @@
-# Checagem de fontes — 30/11/2026 14:13
+# Checagem de fontes — 30/11/2026 14:17
 
 ## Cotações
 
@@ -42,7 +42,7 @@
 
 | Fonte | Região | Status | Modo | Na janela | Lidos | Feed / mensagem |
 |---|---|---|---|---|---|---|
-| Farmnews | Brasil | ✅ ok | rss | 2 | 7 | https://www.farmnews.com.br/feed/ |
+| Farmnews | Brasil | ✅ ok | rss | 3 | 7 | https://www.farmnews.com.br/feed/ |
 | AgFeed | Brasil | ✅ ok | rss | 3 | 10 | https://agfeed.com.br/feed/ |
 | Canal Rural | Brasil | ✅ ok | rss | 10 | 10 | https://www.canalrural.com.br/feed/ |
 | Globo Rural | Brasil | ✅ ok | rss | 25 | 30 | https://globorural.globo.com/rss/globorural |
