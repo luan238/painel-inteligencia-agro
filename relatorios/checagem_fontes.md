@@ -1,4 +1,4 @@
-# Checagem de fontes — 30/11/2026 14:17
+# Checagem de fontes — 30/11/2026 16:57
 
 ## Cotações
 
@@ -16,26 +16,26 @@
 | soja_cbot | BCR – Bolsa de Comercio de Rosario | ✅ ok | 1 valor(es); último 12.662828 em 27/11/2026 · tabela 'Precios Chicago/Kansas / Cotizaciones Internacionales / Home' · linha 'Ene-27' · coluna 'nº 8, pela posiçã |
 | farelo_cbot | BCR – Bolsa de Comercio de Rosario | ✅ ok | 1 valor(es); último 366.293982 em 27/11/2026 · tabela 'Precios Chicago/Kansas / Cotizaciones Internacionales / Home' · linha 'Dic-26' · coluna 'nº 12, pela posi |
 | oleo_soja_cbot | BCR – Bolsa de Comercio de Rosario | ✅ ok | 1 valor(es); último 58.859005 em 27/11/2026 · tabela 'Precios Chicago/Kansas / Cotizaciones Internacionales / Home' · linha 'Dic-26' · coluna 'nº 10, pela posiç |
-| soja_paranagua | Canal Rural | ✅ ok | 1 valor(es); último 170.0 em 27/11/2026 · regex 'Paranagu[aá]\s+PR\s+[^$]{0,40}?R\$\s*([\' |
-| soja_parana | Canal Rural | ✅ ok | 1 valor(es); último 159.0 em 27/11/2026 · regex 'Cascavel\s+PR\s+[^$]{0,40}?R\$\s*([\d.]+' |
+| soja_paranagua | Canal Rural | ✅ ok | 1 valor(es); último 168.0 em 30/11/2026 · regex 'Paranagu[aá]\s+PR\s+[^$]{0,40}?R\$\s*([\' |
+| soja_parana | Canal Rural | ✅ ok | 1 valor(es); último 157.0 em 30/11/2026 · regex 'Cascavel\s+PR\s+[^$]{0,40}?R\$\s*([\d.]+' |
 | soja_uberlandia | Agrolink | ✅ ok | 1 valor(es); último 158.0 em 30/11/2026 · tabela '' · linha 'Soja em Grão Sc 60Kg' · coluna 'Preço (R$)' |
 | soja_b3 | B3 Agro | ✅ ok | 1 valor(es); último 27.9156 em 27/11/2026 · SJCF27 · preço de ajuste (boletim oficial da B3) |
 | soja_rosario | BCR – Bolsa de Comercio de Rosario | ✅ ok | 1 valor(es); último 575000.0 em 27/11/2026 · tabela 'Precios Cámara Arbitral de Cereales de Rosario* / Cotizacion' · linha 'Soja' · coluna '27/11/2026' |
 | milho_cbot | BCR – Bolsa de Comercio de Rosario | ✅ ok | 1 valor(es); último 4.467563 em 27/11/2026 · tabela 'Precios Chicago/Kansas / Cotizaciones Internacionales / Home' · linha 'Dic-26' · coluna 'nº 6, pela posição |
-| milho_campinas | Canal Rural | ✅ ok | 1 valor(es); último 68.5 em 27/11/2026 · regex 'Campinas\s+SP\s+[^$]{0,40}?R\$\s*([\d.]+' |
+| milho_campinas | Canal Rural | ✅ ok | 1 valor(es); último 68.5 em 30/11/2026 · regex 'Campinas\s+SP\s+[^$]{0,40}?R\$\s*([\d.]+' |
 | milho_b3 | B3 Agro | ✅ ok | 1 valor(es); último 70.04 em 27/11/2026 · CCMF27 · preço de ajuste (boletim oficial da B3) |
 | milho_b3_2 | B3 Agro | ✅ ok | 1 valor(es); último 75.02 em 27/11/2026 · CCMH27 · preço de ajuste (boletim oficial da B3) |
 | trigo_cbot | BCR – Bolsa de Comercio de Rosario | ✅ ok | 1 valor(es); último 5.665178 em 27/11/2026 · tabela 'Precios Chicago/Kansas / Cotizaciones Internacionales / Home' · linha 'Dic-26' · coluna 'nº 2, pela posição |
-| trigo_parana | Canal Rural | ✅ ok | 1 valor(es); último 1560.0 em 27/11/2026 · regex 'Ponta Grossa\s+PR\s+[^$]{0,40}?R\$\s*([\' |
-| trigo_rs | Canal Rural | ✅ ok | 1 valor(es); último 1480.0 em 27/11/2026 · regex 'Porto Alegre\s+RS\s+[^$]{0,40}?R\$\s*([\' |
-| algodao_cepea | Canal Rural | ✅ ok | 1 valor(es); último 405.0 em 27/11/2026 · regex 'Rondon[oó]polis\s+MT\s+[^$]{0,40}?R\$\s*' · convertido de R$/lb (×100) |
+| trigo_parana | Canal Rural | ✅ ok | 1 valor(es); último 1560.0 em 30/11/2026 · regex 'Ponta Grossa\s+PR\s+[^$]{0,40}?R\$\s*([\' |
+| trigo_rs | Canal Rural | ✅ ok | 1 valor(es); último 1480.0 em 30/11/2026 · regex 'Porto Alegre\s+RS\s+[^$]{0,40}?R\$\s*([\' |
+| algodao_cepea | Canal Rural | ✅ ok | 1 valor(es); último 407.0 em 30/11/2026 · regex 'Rondon[oó]polis\s+MT\s+[^$]{0,40}?R\$\s*' · convertido de R$/lb (×100) |
 | caroco_algodao_mt | Agrolink | ✅ ok | 1 valor(es); último 714.87 em 27/11/2026 · tabela '' · linha 'Cuiabá (MT)' · coluna 'Preço (R$)' |
 | caroco_algodao_ba | Agrolink | ✅ ok | 1 valor(es); último 956.67 em 30/11/2026 · tabela '' · linha 'Barreiras (BA)' · coluna 'Preço (R$)' |
 | cafe_arabica_b3 | B3 Agro | ✅ ok | 1 valor(es); último 334.2 em 27/11/2026 · ICFZ26 · preço de ajuste (boletim oficial da B3) |
 | cafe_conilon_b3 | B3 Agro | ✅ ok | 1 valor(es); último 874.58 em 27/11/2026 · CNLF27 · preço de ajuste (boletim oficial da B3) |
-| cafe_arabica_cepea | Canal Rural | ✅ ok | 1 valor(es); último 1810.0 em 27/11/2026 · regex 'Sul de Minas\s+MG\s+[^$]{0,40}?R\$\s*([\' |
+| cafe_arabica_cepea | Canal Rural | ✅ ok | 1 valor(es); último 1810.0 em 30/11/2026 · regex 'Sul de Minas\s+MG\s+[^$]{0,40}?R\$\s*([\' |
 | cafe_manhuacu | Agrolink | ✅ ok | 1 valor(es); último 1659.0 em 30/11/2026 · tabela '' · linha 'Manhuaçu (MG)' · coluna 'Preço (R$)' |
-| boi_gordo_cepea | Canal Rural | ✅ ok | 1 valor(es); último 400.0 em 27/11/2026 · regex 'S[aã]o Paulo\s+SP\s+arroba\s+R\$\s*([\d.' |
+| boi_gordo_cepea | Canal Rural | ✅ ok | 1 valor(es); último 400.0 em 30/11/2026 · regex 'S[aã]o Paulo\s+SP\s+arroba\s+R\$\s*([\d.' |
 | boi_b3 | B3 Agro | ✅ ok | 1 valor(es); último 396.8 em 27/11/2026 · BGIX26 · preço de ajuste (boletim oficial da B3) |
 
 ## Notícias
@@ -45,7 +45,7 @@
 | Farmnews | Brasil | ✅ ok | rss | 3 | 7 | https://www.farmnews.com.br/feed/ |
 | AgFeed | Brasil | ✅ ok | rss | 3 | 10 | https://agfeed.com.br/feed/ |
 | Canal Rural | Brasil | ✅ ok | rss | 10 | 10 | https://www.canalrural.com.br/feed/ |
-| Globo Rural | Brasil | ✅ ok | rss | 25 | 30 | https://globorural.globo.com/rss/globorural |
+| Globo Rural | Brasil | ✅ ok | rss | 28 | 30 | https://globorural.globo.com/rss/globorural |
 | Agrolink | Brasil | ✅ ok | rss | 30 | 30 | https://www.agrolink.com.br/rss/noticias.rss |
 | Money Times Agro | Brasil | ✅ ok | rss | 10 | 10 | https://www.moneytimes.com.br/feed/ |
 | Infobae Campo | Argentina | ✅ ok | pagina | 0 | 10 |  |
