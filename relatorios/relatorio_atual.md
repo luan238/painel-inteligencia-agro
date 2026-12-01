@@ -1,11 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Terça-Feira — 01/12/2026**
 
-- **Data e hora da varredura:** 01/12/2026 10:27 BRT
+- **Data e hora da varredura:** 01/12/2026 12:07 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura do mercado agrícola e macroeconômico com foco em câmbio, grãos, algodão, café e pecuária em 01/12.
-- **Atualização do monitor:** cotações conferidas às 10:27; o texto da análise foi escrito às 08:47 (turno Abertura).
+- **Atualização do monitor:** cotações conferidas às 12:07; o texto da análise foi escrito às 08:47 (turno Abertura).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×7)
 
 ---
@@ -46,7 +46,7 @@ Bom dia! Estamos iniciando a cobertura da mesa de Inteligência de Mercado e Est
 | Café Arábica B3 | US$ 326,65/sc | -2,26% | -2,26% | 0,00% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (30/11) | ok |
 | Café Conilon B3 | R$ 879,21/sc | +0,53% | +0,53% | 0,00% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (30/11) | ok |
 | Café Sul de Minas | R$ 1.810,00/sc | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/) (30/11) | ok |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | 0,00% | 0,00% | 0,00% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (01/12) | ok |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.618,00/sc | -2,47% | -2,47% | -2,47% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (01/12) | ok |
 | Boi gordo SP | R$ 400,00/@ | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/) (30/11) | ok |
 | Boi Gordo B3 | R$ 396,76/@ | -0,01% | -0,01% | 0,00% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (30/11) | ok |
 
@@ -55,7 +55,7 @@ Bom dia! Estamos iniciando a cobertura da mesa de Inteligência de Mercado e Est
 - Spread Caroço de Algodão BA − MT: **R$ 241,80/t** — Caroço de Algodão BA 956,67 − Caroço de Algodão MT 714,87 (01/12 vs 27/11)
 - Diferencial Soja Paranaguá − Uberlândia: **R$ 10,00/sc** — Soja Paranaguá-PR 168,00 − Soja Uberlândia-MG 158,00 (30/11 vs 01/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,67/sc** — Milho B3 (2º venc.) 74,73 − Milho B3 70,06 (30/11)
-- Diferencial Café Sul de Minas − Manhuaçu: **R$ 151,00/sc** — Café Sul de Minas 1.810,00 − Café Manhuaçu-MG (Matas de Minas) 1.659,00 (30/11 vs 01/12)
+- Diferencial Café Sul de Minas − Manhuaçu: **R$ 192,00/sc** — Café Sul de Minas 1.810,00 − Café Manhuaçu-MG (Matas de Minas) 1.618,00 (30/11 vs 01/12)
 
 ---
 
@@ -191,7 +191,7 @@ Notícias que embasam a análise:
 - **Café Arábica B3 (ICF) — 1º vencimento:** US$ 326,65/sc em 30/11 (-2,26% no dia; -2,26% na semana; 0,00% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Café Conilon B3 (CNL) — 1º vencimento:** R$ 879,21/sc em 30/11 (+0,53% no dia; +0,53% na semana; 0,00% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Café arábica — Sul de Minas-MG:** R$ 1.810,00/sc em 30/11 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/)
-- **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.659,00/sc em 01/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
+- **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.618,00/sc em 01/12 (-2,47% no dia; -2,47% na semana; -2,47% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
 - **Boi gordo — São Paulo-SP:** R$ 400,00/@ em 30/11 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/)
 - **Boi Gordo B3 (BGI) — 1º vencimento:** R$ 396,76/@ em 30/11 (-0,01% no dia; -0,01% na semana; 0,00% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 
@@ -241,7 +241,7 @@ Notícias que embasam a análise:
 | Soja Uberlândia-MG | R$ 158,00/sc | R$ 158,00/sc | 0,00% | O acumulado do mês registra estabilidade com variação de 0,00% (R$ 0,00/sc) desde 30/11. |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 68,50/sc | 0,00% | O acumulado do mês apresenta variação de 0,00% (R$ 0,00/sc) desde 30/11, com o mercado local equilibrando a pressão externa e a retenção de estoques. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | O acumulado mensal registra variação de 0,00% (R$ 0,00/t) desde 30/11, sustentado pela baixa disponibilidade de matéria-prima para moagem. |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.659,00/sc | 0,00% | O café em Manhuaçu acumula variação de 0,00% (R$ 0,00/sc) desde 30/11. |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.618,00/sc | -2,47% | No mês: de R$ 1.659,00/sc (30/11) para R$ 1.618,00/sc (-2,47%). |
 | Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | O boi gordo em São Paulo registra variação de 0,00% (R$ 0,00/@) desde 30/11. |
 
 _Série diária dos últimos 21 pregões no painel (gráfico mensal). Pregões sem cotação ficam em branco — nada é interpolado._
@@ -291,4 +291,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 36 usadas de 153 coletadas; 11 fontes responderam, 0 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 01/12/2026 10:27 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 01/12/2026 12:07 BRT._
