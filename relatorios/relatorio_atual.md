@@ -1,10 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Terça-Feira — 01/12/2026**
 
-- **Data e hora da varredura:** 01/12/2026 08:47 BRT
+- **Data e hora da varredura:** 01/12/2026 10:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura do mercado agrícola e macroeconômico com foco em câmbio, grãos, algodão, café e pecuária em 01/12.
+- **Atualização do monitor:** cotações conferidas às 10:27; o texto da análise foi escrito às 08:47 (turno Abertura).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×7)
 
 ---
@@ -31,7 +32,7 @@ Bom dia! Estamos iniciando a cobertura da mesa de Inteligência de Mercado e Est
 | Soja Cascavel-PR | R$ 157,00/sc | -1,26% | -1,26% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (30/11) | ok |
 | Soja Uberlândia-MG | R$ 158,00/sc | 0,00% | -0,63% | 0,00% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (01/12) | ok |
 | Soja B3 | US$ 27,80/sc | -0,41% | -0,41% | 0,00% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (30/11) | ok |
-| Soja Rosario (BCR) | ARS 575.000/t | +0,88% | 0,00% | 0,00% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (27/11) | ok |
+| Soja Rosario (BCR) | ARS 570.000/t | -0,87% | -0,87% | 0,00% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (30/11) | ok |
 | Milho CBOT | US$ 4,4051/bu | -1,40% | -1,40% | 0,00% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (30/11) | ok |
 | Milho Campinas-SP | R$ 68,50/sc | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/) (30/11) | ok |
 | Milho B3 | R$ 70,06/sc | +0,03% | +0,03% | 0,00% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (30/11) | ok |
@@ -105,7 +106,7 @@ Notícias que embasam a análise:
 - **Soja — Cascavel-PR (mercado físico):** R$ 157,00/sc em 30/11 (-1,26% no dia; -1,26% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Uberlândia-MG (mercado físico):** R$ 158,00/sc em 01/12 (0,00% no dia; -0,63% na semana; 0,00% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 27,80/sc em 30/11 (-0,41% no dia; -0,41% na semana; 0,00% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Soja — Pizarra Rosario (BCR, Argentina):** ARS 575.000/t em 27/11 (+0,88% no dia; 0,00% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
+- **Soja — Pizarra Rosario (BCR, Argentina):** ARS 570.000/t em 30/11 (-0,87% no dia; -0,87% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
 Notícias que embasam a análise:
 - [Produtores encontram melhores condições para vender soja](https://www.agrolink.com.br/noticias/produtores-encontram-melhores-condicoes-para-vender-soja_521725.html) — Agrolink (01/12 08:19)
@@ -290,4 +291,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 36 usadas de 153 coletadas; 11 fontes responderam, 0 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 01/12/2026 08:47 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 01/12/2026 10:27 BRT._
