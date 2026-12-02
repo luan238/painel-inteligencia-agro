@@ -1,10 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Meio do Dia de Quarta-Feira — 02/12/2026**
 
-- **Data e hora da varredura:** 02/12/2026 13:21 BRT
+- **Data e hora da varredura:** 02/12/2026 15:07 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Painel Germinare Agro: Dólar PTAX a R$ 5,5912, alta em grãos na CBOT e cautela no físico interno.
+- **Atualização do monitor:** cotações conferidas às 15:07; o texto da análise foi escrito às 13:21 (turno Meio do Dia).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×6)
 
 ---
@@ -27,8 +28,8 @@ Olá, turma. Aqui é a mesa de Inteligência de Mercado e Estratégia de Derivat
 | Soja CBOT | US$ 12,7102/bu | +0,79% | +0,37% | +0,79% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (01/12) | ok |
 | Farelo CBOT | US$ 367,49/t curta | +0,79% | +0,33% | +0,79% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (01/12) | ok |
 | Óleo de Soja CBOT | 59,41 ¢/lb | +1,64% | +0,93% | +1,64% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (01/12) | ok |
-| Soja Paranaguá-PR | R$ 168,00/sc | -1,18% | -1,18% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (30/11) | ok |
-| Soja Cascavel-PR | R$ 157,00/sc | -1,26% | -1,26% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (30/11) | ok |
+| Soja Paranaguá-PR | R$ 167,00/sc | -0,60% | -1,76% | -0,60% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (02/12) | ok |
+| Soja Cascavel-PR | R$ 156,00/sc | -0,64% | -1,89% | -0,64% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (02/12) | ok |
 | Soja Uberlândia-MG | R$ 152,50/sc | -3,48% | -4,09% | -3,48% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (02/12) | ok |
 | Soja B3 | US$ 28,02/sc | +0,79% | +0,38% | +0,79% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (01/12) | ok |
 | Soja Rosario (BCR) | ARS 580.000/t | +1,75% | +0,87% | +1,75% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (01/12) | ok |
@@ -52,7 +53,7 @@ Olá, turma. Aqui é a mesa de Inteligência de Mercado e Estratégia de Derivat
 **Spreads calculados:**
 
 - Spread Caroço de Algodão BA − MT: **R$ 241,80/t** — Caroço de Algodão BA 956,67 − Caroço de Algodão MT 714,87 (02/12 vs 27/11)
-- Diferencial Soja Paranaguá − Uberlândia: **R$ 15,50/sc** — Soja Paranaguá-PR 168,00 − Soja Uberlândia-MG 152,50 (30/11 vs 02/12)
+- Diferencial Soja Paranaguá − Uberlândia: **R$ 14,50/sc** — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 152,50 (02/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,55/sc** — Milho B3 (2º venc.) 74,86 − Milho B3 70,31 (01/12)
 - Diferencial Café Sul de Minas − Manhuaçu: **R$ 211,00/sc** — Café Sul de Minas 1.810,00 − Café Manhuaçu-MG (Matas de Minas) 1.599,00 (30/11 vs 02/12)
 
@@ -91,18 +92,18 @@ Notícias que embasam a análise:
 - **Elo: Indústrias, Usinas e Logística (Diesel, Frete e Energia):** A alta nas cotações do petróleo WTI a US$ 82,24/bbl e do Brent a US$ 91,80/bbl pressiona diretamente os custos operacionais com fretes e diesel. Indústrias e usinas devem otimizar a malha logística e buscar travas de custos energéticos para proteger as margens de industrialização.
 - **Elo: Tradings e Mesa de Câmbio / Derivativos (FX & NDF):** O Dólar PTAX a R$ 5,5912 com variação semanal de +0,87% e o NDF teórico de 160 dias precificado a R$ 5,7793 exigem monitoramento contínuo das exposições cambiais. Mesas de derivativos devem recomaspar hedges direcionais e estruturar operações de proteção alinhadas ao diferencial de juros e ao fluxo de exportações.
 
-### 🌱 Complexo Soja e Derivados (Grão, Farelo e Óleo) — Soja avança na CBOT com suporte de derivados, mas físico interno recua
+### 🌱 Complexo Soja e Derivados (Grão, Farelo e Óleo) — Soja em alta em Chicago com suporte de derivados e demanda
 
-**Viés de mercado:** Viés altista em Chicago condicionado à demanda externa, com atenção à cautela dos produtores internos diante da queda nos portos e interior.
+**Viés de mercado:** Viés de alta externa em Chicago contrasta com a pressão de baixa nos prêmios e comercialização no mercado interno brasileiro.
 
-**A. Resumo executivo.** A Bolsa de Chicago operou com ganhos para o complexo soja em 01/12, puxada por compras de oportunidade e demanda externa, com a soja a US$ 12,7102/bu, o farelo a US$ 367,49/t curta e o óleo a 59,41 ¢/lb [[Pro Farmer]](https://www.profarmer.com/news/after-bell/after-bell-crude-sparks-broad-ag-rally). No Brasil, o mercado físico apresentou quedas, com Paranaguá a R$ 168,00/sc e Uberlândia a R$ 152,50/sc, refletindo a perda de atratividade na comercialização [[Agrolink]](https://www.agrolink.com.br/noticias/soja-perde-melhor-janela-de-comercializacao-de-novembro_521795.html) e o enfraquecimento dos prêmios de exportação [[Agrolink]](https://www.agrolink.com.br/noticias/soja-cai-a-r--167-nos-portos-e-produtores-seguram-vendas_521778.html). Paralelamente, as importações brasileiras atingiram o maior patamar em 23 anos, somando cerca de 1 milhão de toneladas até 20 de novembro [[Agrolink]](https://www.agrolink.com.br/noticias/importacao-de-soja-pelo-brasil-atinge-maior-patamar-em-23-anos_521798.html), enquanto o clima favorável predomina para as lavouras [[Agrolink]](https://www.agrolink.com.br/noticias/chuvas-favorecem-soja--mas-temporais-ameacam-lavouras_521800.html).
+**A. Resumo executivo.** O complexo soja em Chicago fechou em alta no 1º vencimento, com a soja a US$ 12,7102/bu, o farelo a US$ 367,49/t curta e o óleo a 59,41 ¢/lb [soja_cbot, farelo_cbot, oleo_soja_cbot]. O movimento foi sustentado por operações de cobertura de investidores e maior demanda externa [N16, N18]. No Brasil, o mercado interno registrou desvalorizações, com Paranaguá a R$ 168,00/sc e Uberlândia a R$ 152,50/sc, pressionados pela queda nos prêmios de exportação [soja_paranagua, soja_uberlandia, N17]. As importações brasileiras atingiram 1 milhão de toneladas, maior patamar em 23 anos, impulsionadas pela safra do Paraguai [[Agrolink]](https://www.agrolink.com.br/noticias/importacao-de-soja-pelo-brasil-atinge-maior-patamar-em-23-anos_521798.html), enquanto condições climáticas mantêm perspectivas favoráveis para o desenvolvimento das lavouras [[Agrolink]](https://www.agrolink.com.br/noticias/chuvas-favorecem-soja--mas-temporais-ameacam-lavouras_521800.html).
 
 **B. Detalhamento com dados e links**
 - **Soja CBOT — 1º vencimento:** US$ 12,7102/bu em 01/12 (+0,79% no dia; +0,37% na semana; +0,79% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Farelo de Soja CBOT — 1º vencimento:** US$ 367,49/t curta em 01/12 (+0,79% no dia; +0,33% na semana; +0,79% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Óleo de Soja CBOT — 1º vencimento:** 59,41 ¢/lb em 01/12 (+1,64% no dia; +0,93% na semana; +1,64% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
-- **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 168,00/sc em 30/11 (-1,18% no dia; -1,18% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
-- **Soja — Cascavel-PR (mercado físico):** R$ 157,00/sc em 30/11 (-1,26% no dia; -1,26% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
+- **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 167,00/sc em 02/12 (-0,60% no dia; -1,76% na semana; -0,60% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
+- **Soja — Cascavel-PR (mercado físico):** R$ 156,00/sc em 02/12 (-0,64% no dia; -1,89% na semana; -0,64% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Uberlândia-MG (mercado físico):** R$ 152,50/sc em 02/12 (-3,48% no dia; -4,09% na semana; -3,48% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 28,02/sc em 01/12 (+0,79% no dia; +0,38% na semana; +0,79% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Soja — Pizarra Rosario (BCR, Argentina):** ARS 580.000/t em 01/12 (+1,75% no dia; +0,87% na semana; +1,75% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
@@ -120,7 +121,7 @@ Notícias que embasam a análise:
 - [Ahead of the Open | Grain markets work higher together](https://www.profarmer.com/news/ahead-open/ahead-open-grain-markets-work-higher-together) — Pro Farmer (02/12 11:07)
 
 **C. Visão de consultoria e indicações estratégicas**
-- **Elo: Produtores Rurais (Comercialização e Hedge):** Com a queda nos preços em praças como Uberlândia (R$ 152,50/sc) e Paranaguá (R$ 168,00/sc), produtores optam por segurar vendas diante da perda de atratividade [N15, N17]. O uso de tecnologias como armadilhas para percevejo-marrom pode gerar economia nos custos de manejo [[Canal Rural]](https://www.canalrural.com.br/agricultura/projeto-soja-brasil/armadilha-contra-percevejo-marrom-pode-reduzir-uso-de-inseticidas-na-soja-embrapa-aponta-economia-de-r-200-por-hectare/).
+- **Elo: Produtores Rurais (Comercialização e Hedge):** As cotações no interior registraram quedas, como em Uberlândia-MG a R$ 152,50/sc e Cascavel-PR a R$ 157,00/sc, reduzindo a atratividade da comercialização física [soja_uberlandia, soja_parana, N15]. Produtores devem monitorar os diferenciais de base e utilizar ferramentas de hedge na B3, onde a soja negociou a US$ 28,02/sc, para travar margens diante da volatilidade [soja_b3, N17].
 - **Elo: Cooperativas e Recebimento de Grãos:** As condições climáticas mantêm-se favoráveis para o desenvolvimento das lavouras de soja nos próximos sete dias, com maiores volumes no Centro-Sul e extremo Norte [[Agrolink]](https://www.agrolink.com.br/noticias/chuvas-favorecem-soja--mas-temporais-ameacam-lavouras_521800.html). As importações elevadas do Paraguai auxiliaram no abastecimento das indústrias nacionais [[Agrolink]](https://www.agrolink.com.br/noticias/importacao-de-soja-pelo-brasil-atinge-maior-patamar-em-23-anos_521798.html).
 - **Elo: Indústrias Esmagadoras e Confinamentos (Farelo e Óleo):** O farelo de soja na CBOT encerrou a US$ 367,49/t curta e o óleo a 59,41 ¢/lb, sustentando margens de esmagamento. O esmagamento americano em outubro atingiu recorde histórico de 237,803 milhões de bushels [[Pro Farmer]](https://www.profarmer.com/news/ahead-open/ahead-open-grain-markets-work-higher-together).
 - **Elo: Tradings e Visão do Trader (Basis, Spreads & CBOT):** A Soja CBOT registrou variação semanal de +0,37% (+US$ 0,0474/bu), enquanto a Soja B3 ficou em US$ 28,02/sc. O diferencial entre Paranaguá e Uberlândia está em R$ 15,50/sc, refletindo a dinâmica de basis no mercado físico.
@@ -221,7 +222,7 @@ Notícias que embasam a análise:
 |---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,5430 | R$ 5,5912 | +0,87% | O Dólar PTAX registrou variação semanal de +0,87% desde 27/11, impulsionado por ajustes no mercado de câmbio. |
 | Petróleo WTI | US$ 82,24/bbl | US$ 82,24/bbl | 0,00% | O Petróleo WTI apresentou variação semanal de 0,00% desde 24/11, mantendo estabilidade no período recente. |
-| Soja Paranaguá-PR | R$ 170,00/sc | R$ 168,00/sc | -1,18% | A variação semanal da soja em Paranaguá foi de -1,18% (−R$ 2,00/sc) desde 27/11, pressionada pelo enfraquecimento dos prêmios de exportação. |
+| Soja Paranaguá-PR | R$ 170,00/sc | R$ 167,00/sc | -1,76% | De R$ 170,00/sc (27/11) para R$ 167,00/sc (-1,76% na semana). |
 | Soja CBOT | US$ 12,6628/bu | US$ 12,7102/bu | +0,37% | A variação semanal da soja na CBOT foi de +0,37% (+US$ 0,0474/bu) desde 27/11, sustentada pelo ímpeto comprador nos derivados. |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 68,50/sc | 0,00% | A variação semanal em Campinas foi de 0,00% (R$ 0,00/sc) desde 27/11, mantendo a estabilidade em R$ 68,50/sc. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | A variação semanal no Paraná foi de 0,00% (R$ 0,00/t) desde 27/11, sustentando o indicador em R$ 1.560,00/t. |
@@ -237,7 +238,7 @@ Notícias que embasam a análise:
 |---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,5912 | +0,74% | O Dólar PTAX acumula alta de +0,74% desde 30/11, refletindo o comportamento da moeda norte-americana no início do mês. |
 | Petróleo WTI | US$ 82,24/bbl | US$ 82,24/bbl | 0,00% | O Petróleo WTI registra variação de 0,00% desde 30/11, operando estável no acumulado do mês. |
-| Soja Paranaguá-PR | R$ 168,00/sc | R$ 168,00/sc | 0,00% | No acumulado do mês, a soja em Paranaguá registra 0,00% (R$ 0,00/sc) desde 30/11, mantendo-se estável na virada do mês. |
+| Soja Paranaguá-PR | R$ 168,00/sc | R$ 167,00/sc | -0,60% | No mês: de R$ 168,00/sc (30/11) para R$ 167,00/sc (-0,60%). |
 | Soja Uberlândia-MG | R$ 158,00/sc | R$ 152,50/sc | -3,48% | No acumulado do mês, a soja em Uberlândia apresenta queda de -3,48% (−R$ 5,50/sc) desde 30/11. |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 68,50/sc | 0,00% | O acumulado do mês registra variação de 0,00% (R$ 0,00/sc) desde 30/11, cotado a R$ 68,50/sc. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | O acumulado do mês aponta variação de 0,00% (R$ 0,00/t) desde 30/11, cotado a R$ 1.560,00/t. |
@@ -256,14 +257,14 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 |---|---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,5912 (Banco Central do Brasil, 02/12) · Track record: 1/5 bandas acertadas (20,0%) | R$ 5,5098 – R$ 5,8428 até 09/12 (banda ±1,0σ, viés de alta) · Última aferição (02/12): 5,5912 ❌ fora da banda 5,7427–6,3228 | R$ 5,7490 (30/12) | 📈 R$ 6,0782 (+1,0σ) / 📉 R$ 5,4377 (−1,0σ) | Mudanças abruptas na política monetária do Banco Central ou forte reversão nos fluxos de capital estrangeiro invalidam o cenário atual. · Método: banda de volatilidade (σ diário 1,31%, 50 pregões no histórico). |
 | Petróleo WTI | US$ 82,24/bbl (FRED (Fed de St. Louis), 24/11) · Track record em formação (1ª aferição em 02/12) | US$ 77,89/bbl – US$ 96,81/bbl até 09/12 (banda ±1,0σ, viés de alta) | US$ 89,12/bbl (30/12) | 📈 US$ 104,65/bbl (+1,0σ) / 📉 US$ 75,89/bbl (−1,0σ) | Choques geopolíticos globais ou revisões drásticas na demanda energética por parte das grandes economias invalidam o cenário atual. · Método: banda de volatilidade (σ diário 3,28%, 64 pregões no histórico). |
-| Soja Paranaguá-PR | R$ 168,00/sc (Canal Rural, 30/11) · Track record em formação (1ª aferição em 02/12) | R$ 157,28/sc – R$ 171,73/sc até 09/12 (banda ±1,0σ, viés de baixa) | R$ 161,87/sc (30/12) | 📈 R$ 174,36/sc (+1,0σ) / 📉 R$ 150,28/sc (−1,0σ) | Uma reversão na tendência de baixa depende da recuperação dos prêmios de exportação e de uma nova onda de fixação de vendas pelos produtores. · Método: banda de volatilidade (σ diário 1,66% de Soja B3 × Dólar PTAX (USD/BRL), 22 pregões; o histórico próprio ainda tem 8 pregão(ões)). |
+| Soja Paranaguá-PR | R$ 167,00/sc (Canal Rural, 02/12) · Track record: 0/1 bandas acertadas (0,0%) | R$ 157,89/sc – R$ 170,15/sc até 09/12 (banda ±1,0σ, viés de baixa) · Última aferição (02/12): 167,00 ❌ fora da banda 168,40–187,58 | R$ 161,18/sc (30/12) | 📈 R$ 173,03/sc (+1,0σ) / 📉 R$ 150,13/sc (−1,0σ) | Uma reversão na tendência de baixa depende da recuperação dos prêmios de exportação e de uma nova onda de fixação de vendas pelos produtores. · Método: banda de volatilidade (σ diário 1,67% de Soja B3 × Dólar PTAX (USD/BRL), 22 pregões; o histórico próprio ainda tem 9 pregão(ões)). |
 | Milho Campinas-SP | R$ 68,50/sc (Canal Rural, 30/11) · Track record em formação (1ª aferição em 02/12) | R$ 67,55/sc – R$ 69,46/sc até 09/12 (banda ±1,0σ) | R$ 68,50/sc (30/12) | 📈 R$ 70,14/sc (+1,0σ) / 📉 R$ 66,90/sc (−1,0σ) | Uma retração acentuada na demanda das indústrias de etanol ou fluxo inesperado de oferta física pode alterar a estabilidade de preços em Campinas. · Método: banda de volatilidade (σ diário 0,53% de Milho B3, 22 pregões; o histórico próprio ainda tem 8 pregão(ões)). |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t (Canal Rural, 30/11) · Track record em formação | — (histórico insuficiente para calcular volatilidade) | — | 📈 — / 📉 — | A intensificação ou arrefecimento das hostilidades no Mar Negro e novos boletins de oferta e demanda do USDA. |
 | Algodão pluma MT | 407,00 ¢R$/lb (Canal Rural, 30/11) · Track record em formação | — (histórico insuficiente para calcular volatilidade) | — | 📈 — / 📉 — | Queda abrupta nas cotações da pluma em Nova York ou desvalorização acentuada do dólar frente ao real. |
 | Café Sul de Minas | R$ 1.810,00/sc (Canal Rural, 30/11) · Track record em formação (1ª aferição em 02/12) | R$ 1.685,28/sc – R$ 1.853,59/sc até 09/12 (banda ±1,0σ, viés de baixa) | R$ 1.738,64/sc (30/12) | 📈 R$ 1.884,29/sc (+1,0σ) / 📉 R$ 1.604,24/sc (−1,0σ) | Mudanças abruptas nos estoques certificados de Nova York e reversão acentuada na PTAX. · Método: banda de volatilidade (σ diário 1,80% de Café Arábica B3 × Dólar PTAX (USD/BRL), 22 pregões; o histórico próprio ainda tem 8 pregão(ões)). |
 | Boi gordo SP | R$ 400,00/@ (Canal Rural, 30/11) · Track record em formação (1ª aferição em 02/12) | R$ 398,34/@ – R$ 405,03/@ até 09/12 (banda ±1,0σ, viés de alta) | R$ 402,82/@ (30/12) | 📈 R$ 408,53/@ (+1,0σ) / 📉 R$ 397,19/@ (−1,0σ) | Aumento repentino na oferta de animais terminados por parte dos confinadores ou queda drástica na demanda externa por carne. · Método: banda de volatilidade (σ diário 0,31% de Boi Gordo B3, 22 pregões; o histórico próprio ainda tem 8 pregão(ões)). |
 
-**Track record geral:** 1/5 bandas de curto prazo acertadas (20,0%); viés direcional certo em 0/4.
+**Track record geral:** 1/6 bandas de curto prazo acertadas (16,7%); viés direcional certo em 0/5.
 
 
 ---
@@ -291,4 +292,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 36 usadas de 162 coletadas; 12 fontes responderam, 0 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 02/12/2026 13:21 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 02/12/2026 15:07 BRT._
