@@ -1,10 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Quarta-Feira — 02/12/2026**
 
-- **Data e hora da varredura:** 02/12/2026 08:41 BRT
+- **Data e hora da varredura:** 02/12/2026 10:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Dólar PTAX fecha em alta a R$ 5,5686, CBOT avança com soja e milho, enquanto boi gordo B3 sustenta R$ 405,75/@ e café arábica recua.
+- **Atualização do monitor:** cotações conferidas às 10:27; o texto da análise foi escrito às 08:41 (turno Abertura).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×1 → gemini-flash-latest @ Google Gemini ×8)
 
 ---
@@ -31,7 +32,7 @@ Bom dia. Hoje é 02/12, são 08:41 da manhã, e iniciamos o giro de abertura da 
 | Soja Cascavel-PR | R$ 157,00/sc | -1,26% | -1,26% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (30/11) | ok |
 | Soja Uberlândia-MG | R$ 158,00/sc | 0,00% | -0,63% | 0,00% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (02/12) | ok |
 | Soja B3 | US$ 28,02/sc | +0,79% | +0,38% | +0,79% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (01/12) | ok |
-| Soja Rosario (BCR) | ARS 570.000/t | -0,87% | -0,87% | 0,00% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (30/11) | ok |
+| Soja Rosario (BCR) | ARS 580.000/t | +1,75% | +0,87% | +1,75% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (01/12) | ok |
 | Milho CBOT | US$ 4,4599/bu | +1,25% | -0,17% | +1,25% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (01/12) | ok |
 | Milho Campinas-SP | R$ 68,50/sc | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/) (30/11) | ok |
 | Milho B3 | R$ 70,31/sc | +0,36% | +0,39% | +0,36% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (01/12) | ok |
@@ -105,7 +106,7 @@ Notícias que embasam a análise:
 - **Soja — Cascavel-PR (mercado físico):** R$ 157,00/sc em 30/11 (-1,26% no dia; -1,26% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Uberlândia-MG (mercado físico):** R$ 158,00/sc em 02/12 (0,00% no dia; -0,63% na semana; 0,00% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 28,02/sc em 01/12 (+0,79% no dia; +0,38% na semana; +0,79% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Soja — Pizarra Rosario (BCR, Argentina):** ARS 570.000/t em 30/11 (-0,87% no dia; -0,87% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
+- **Soja — Pizarra Rosario (BCR, Argentina):** ARS 580.000/t em 01/12 (+1,75% no dia; +0,87% na semana; +1,75% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
 Notícias que embasam a análise:
 - [After the Bell | Crude sparks broad ag rally](https://www.profarmer.com/news/after-bell/after-bell-crude-sparks-broad-ag-rally) — Pro Farmer (01/12 16:53)
@@ -290,4 +291,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 39 usadas de 154 coletadas; 12 fontes responderam, 0 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 02/12/2026 08:41 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 02/12/2026 10:27 BRT._
