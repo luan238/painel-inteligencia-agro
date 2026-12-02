@@ -1,11 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Quarta-Feira — 02/12/2026**
 
-- **Data e hora da varredura:** 02/12/2026 12:07 BRT
+- **Data e hora da varredura:** 02/12/2026 13:07 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Dólar PTAX fecha em alta a R$ 5,5686, CBOT avança com soja e milho, enquanto boi gordo B3 sustenta R$ 405,75/@ e café arábica recua.
-- **Atualização do monitor:** cotações conferidas às 12:07; o texto da análise foi escrito às 08:41 (turno Abertura).
+- **Atualização do monitor:** cotações conferidas às 13:07; o texto da análise foi escrito às 08:41 (turno Abertura).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×1 → gemini-flash-latest @ Google Gemini ×8)
 
 ---
@@ -20,7 +20,7 @@ Bom dia. Hoje é 02/12, são 08:41 da manhã, e iniciamos o giro de abertura da 
 
 | Ativo / Indicador | Cotação | Dia | Semana | Mês | Fonte (data) | Status |
 |---|---|---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,5686 | +0,33% | +0,46% | +0,33% | [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes) (01/12) | ok |
+| Dólar PTAX (USD/BRL) | R$ 5,5912 | +0,41% | +0,87% | +0,74% | [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes) (02/12) | ok |
 | Dólar Futuro B3 | 5.550,10 pts | 0,00% | +0,40% | 0,00% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (01/12) | ok |
 | Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (02/12) | ok |
 | Petróleo WTI | US$ 82,24/bbl | +1,01% | 0,00% | 0,00% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO) (24/11) | ok |
@@ -68,7 +68,7 @@ Bom dia. Hoje é 02/12, são 08:41 da manhã, e iniciamos o giro de abertura da 
 **A. Resumo executivo.** O dólar PTAX encerrou cotado a R$ 5,5686 em 01/12, com alta diária de +0,33% e avanço semanal de +0,46% [dolar_ptax]. O contrato de dólar futuro B3 (DOL) registrou 5.550,10 pts [dolar_futuro_b3]. A taxa Selic manteve-se em 13,75% a.a. [selic_meta]. No cenário internacional, o petróleo WTI marcou US$ 82,24/bbl e o Brent atingiu US$ 91,80/bbl [petroleo_wti, petroleo_brent]. A agenda econômica destaca a divulgação do PIB do terceiro trimestre no Brasil e o relatório ADP nos Estados Unidos [N1, N3]. Paralelamente, relatório do Rabobank aponta que a inadimplência no crédito rural para pessoas físicas chegou a 9,6% em outubro [[Agrolink]](https://www.agrolink.com.br/noticias/inadimplencia-no-credito-rural-dispara-e-chega-a-9-6-_521765.html).
 
 **B. Detalhamento com dados e links**
-- **Dólar PTAX (venda) — Banco Central:** R$ 5,5686 em 01/12 (+0,33% no dia; +0,46% na semana; +0,33% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
+- **Dólar PTAX (venda) — Banco Central:** R$ 5,5912 em 02/12 (+0,41% no dia; +0,87% na semana; +0,74% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
 - **Dólar Futuro B3 (DOL) — 1º vencimento:** 5.550,10 pts em 01/12 (0,00% no dia; +0,40% na semana; 0,00% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Taxa Selic meta — Banco Central:** 13,75% a.a. em 02/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
 - **Petróleo WTI — spot Cushing (EIA):** US$ 82,24/bbl em 24/11 (+1,01% no dia; 0,00% na semana; 0,00% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO)
@@ -219,7 +219,7 @@ Notícias que embasam a análise:
 
 | Ativo | Ref. abertura da semana | Atual | Variação (WTD) | Destaque |
 |---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,5430 | R$ 5,5686 | +0,46% | O dólar PTAX registrou variação semanal de +0,46% desde 27/11, impulsionado por ajustes no mercado de câmbio. |
+| Dólar PTAX (USD/BRL) | R$ 5,5430 | R$ 5,5912 | +0,87% | De R$ 5,5430 (27/11) para R$ 5,5912 (+0,87% na semana). |
 | Petróleo WTI | US$ 82,24/bbl | US$ 82,24/bbl | 0,00% | O petróleo WTI apresentou variação semanal de 0,00% desde 24/11, mantendo estabilidade no período. |
 | Soja Paranaguá-PR | R$ 170,00/sc | R$ 168,00/sc | -1,18% | A variação semanal da soja em Paranaguá foi de -1,18% (-R$ 2,00/sc), refletindo o enfraquecimento dos prêmios de exportação e a pressão de baixa após picos recentes. |
 | Soja CBOT | US$ 12,6628/bu | US$ 12,7102/bu | +0,37% | A Soja CBOT registrou variação semanal de +0,37% (+US$ 0,0474/bu) desde 27/11, sustentada por compras de oportunidade e pela demanda externa. |
@@ -235,13 +235,13 @@ Notícias que embasam a análise:
 
 | Ativo | Ref. início do mês | Atual | Variação (MTD) | Leitura |
 |---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,5686 | +0,33% | O dólar PTAX acumula alta de +0,33% desde 30/11, refletindo o comportamento do câmbio no início do mês. |
+| Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,5912 | +0,74% | No mês: de R$ 5,5501 (30/11) para R$ 5,5912 (+0,74%). |
 | Petróleo WTI | US$ 82,24/bbl | US$ 82,24/bbl | 0,00% | O petróleo WTI registra variação de 0,00% desde 24/11, sem alteração acumulada no intervalo. |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 168,00/sc | 0,00% | No acumulado do mês, a soja em Paranaguá registra variação de 0,00% (R$ 0,00/sc) desde 30/11. |
 | Soja Uberlândia-MG | R$ 158,00/sc | R$ 152,50/sc | -3,48% | O indicador de Uberlândia apresenta variação de 0,00% (R$ 0,00/sc) no acumulado do mês desde 30/11. |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 68,50/sc | 0,00% | No acumulado do mês, o milho em Campinas registra variação de 0,00% (R$ 0,00/sc) frente ao fechamento anterior. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | O trigo no Paraná acumula variação mensal de 0,00% (R$ 0,00/t), limitando novas altas devido ao fluxo de importações. |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.599,00/sc | -3,62% | No mês: de R$ 1.659,00/sc (30/11) para R$ 1.599,00/sc (-3,62%). |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.599,00/sc | -3,62% | Acumula queda de 2,47% no mês, pressionado pelo cenário internacional de preços. |
 | Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | Mantém estabilidade de 0,00% no mês, sustentado pela dificuldade de alongar escalas de abate. |
 
 _Série diária dos últimos 21 pregões no painel (gráfico mensal). Pregões sem cotação ficam em branco — nada é interpolado._
@@ -254,7 +254,7 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 
 | Ativo | Base atual | Alvo curto prazo / auditoria | Cenário base (mês) | Altista / Baixista | Gatilho |
 |---|---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,5686 (Banco Central do Brasil, 01/12) · Track record: 1/4 bandas acertadas (25,0%) | R$ 5,3913 – R$ 5,7517 até 09/12 (banda ±1,0σ) · Última aferição (01/12): 5,5686 ❌ fora da banda 5,5815–6,1468 | R$ 5,5686 (30/12) | 📈 R$ 5,8986 (+1,0σ) / 📉 R$ 5,2571 (−1,0σ) | Surpresas na divulgação do PIB do terceiro trimestre e indicadores de inflação e emprego nos Estados Unidos podem alterar a direção das cotações. · Método: banda de volatilidade (σ diário 1,32%, 49 pregões no histórico). |
+| Dólar PTAX (USD/BRL) | R$ 5,5912 (Banco Central do Brasil, 02/12) · Track record: 1/5 bandas acertadas (20,0%) | R$ 5,4295 – R$ 5,7577 até 09/12 (banda ±1,0σ) · Última aferição (02/12): 5,5912 ❌ fora da banda 5,7427–6,3228 | R$ 5,5912 (30/12) | 📈 R$ 5,9113 (+1,0σ) / 📉 R$ 5,2884 (−1,0σ) | Surpresas na divulgação do PIB do terceiro trimestre e indicadores de inflação e emprego nos Estados Unidos podem alterar a direção das cotações. · Método: banda de volatilidade (σ diário 1,31%, 50 pregões no histórico). |
 | Petróleo WTI | US$ 82,24/bbl (FRED (Fed de St. Louis), 24/11) · Track record em formação (1ª aferição em 02/12) | US$ 73,76/bbl – US$ 91,69/bbl até 09/12 (banda ±1,0σ) | US$ 82,24/bbl (30/12) | 📈 US$ 96,57/bbl (+1,0σ) / 📉 US$ 70,03/bbl (−1,0σ) | Mudanças abruptas na demanda global por energia e novos boletins sobre estoques internacionais podem redefinir o patamar de preços do barril. · Método: banda de volatilidade (σ diário 3,28%, 64 pregões no histórico). |
 | Soja Paranaguá-PR | R$ 168,00/sc (Canal Rural, 30/11) · Track record em formação (1ª aferição em 02/12) | R$ 157,28/sc – R$ 171,73/sc até 09/12 (banda ±1,0σ, viés de baixa) | R$ 161,87/sc (30/12) | 📈 R$ 174,36/sc (+1,0σ) / 📉 R$ 150,28/sc (−1,0σ) | Uma reversão na tendência de baixa nos portos depende de uma retração acentuada na oferta física ou de uma nova disparada sustentada nos prêmios de exportação e no câmbio. · Método: banda de volatilidade (σ diário 1,66% de Soja B3 × Dólar PTAX (USD/BRL), 22 pregões; o histórico próprio ainda tem 8 pregão(ões)). |
 | Milho Campinas-SP | R$ 68,50/sc (Canal Rural, 30/11) · Track record em formação (1ª aferição em 02/12) | R$ 68,02/sc – R$ 69,95/sc até 09/12 (banda ±1,0σ, viés de alta) | R$ 69,31/sc (30/12) | 📈 R$ 70,97/sc (+1,0σ) / 📉 R$ 67,70/sc (−1,0σ) | Uma reversão na postura de retração dos produtores ou a queda acentuada nas cotações externas invalidariam o cenário de sustentação dos preços físicos. · Método: banda de volatilidade (σ diário 0,53% de Milho B3, 22 pregões; o histórico próprio ainda tem 8 pregão(ões)). |
@@ -263,14 +263,14 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 | Café Sul de Minas | R$ 1.810,00/sc (Canal Rural, 30/11) · Track record em formação (1ª aferição em 02/12) | R$ 1.685,28/sc – R$ 1.853,59/sc até 09/12 (banda ±1,0σ, viés de baixa) | R$ 1.738,64/sc (30/12) | 📈 R$ 1.884,29/sc (+1,0σ) / 📉 R$ 1.604,24/sc (−1,0σ) | Uma reversão na tendência de queda das bolsas internacionais de café. · Método: banda de volatilidade (σ diário 1,80% de Café Arábica B3 × Dólar PTAX (USD/BRL), 22 pregões; o histórico próprio ainda tem 8 pregão(ões)). |
 | Boi gordo SP | R$ 400,00/@ (Canal Rural, 30/11) · Track record em formação (1ª aferição em 02/12) | R$ 396,68/@ – R$ 403,34/@ até 09/12 (banda ±1,0σ) | R$ 400,00/@ (30/12) | 📈 R$ 405,67/@ (+1,0σ) / 📉 R$ 394,41/@ (−1,0σ) | Uma mudança drástica na disponibilidade de gado de parceria que alivie as escalas de abate. · Método: banda de volatilidade (σ diário 0,31% de Boi Gordo B3, 22 pregões; o histórico próprio ainda tem 8 pregão(ões)). |
 
-**Track record geral:** 1/4 bandas de curto prazo acertadas (25,0%); viés direcional certo em 0/3.
+**Track record geral:** 1/5 bandas de curto prazo acertadas (20,0%); viés direcional certo em 0/4.
 
 
 ---
 
 ## 💡 7. Pílula de Inteligência de Mercado — Precificação do NDF e o carrego cambial frente à Selic de 13,75% a.a.
 
-**Fórmula:** `NDF (160 dias) = 5,5686 × (1 + 0,1375)^(106/252) ÷ [1 + 0,0480 × (160/360)] = R$ 5,7559`
+**Fórmula:** `NDF (160 dias) = 5,5912 × (1 + 0,1375)^(106/252) ÷ [1 + 0,0480 × (160/360)] = R$ 5,7793`
 
 A estrutura a termo do câmbio reflete o diferencial entre os juros locais e externos. Com a taxa Selic em 13,75% a.a. e a PTAX de R$ 5,5686, o cálculo do NDF para 160 dias corridos (106 dias úteis) aponta a taxa projetada de R$ 5,7559. Esse ajuste incorpora o custo de oportunidade do carrego em reais versus a taxa de juros externa. Para tradings e exportadores, essa diferença reforça a relevância de estruturar operações a termo, travando margens financeiras e mitigando oscilações cambiais no fluxo de originação de grãos e pluma.
 
@@ -291,4 +291,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 39 usadas de 154 coletadas; 12 fontes responderam, 0 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 02/12/2026 12:07 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 02/12/2026 13:07 BRT._
