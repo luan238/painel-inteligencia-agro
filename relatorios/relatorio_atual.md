@@ -1,11 +1,12 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Meio do Dia de Quinta-Feira — 03/12/2026**
 
-- **Data e hora da varredura:** 03/12/2026 13:17 BRT
+- **Data e hora da varredura:** 03/12/2026 13:47 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Mercado físico pressionado e câmbio firme no meio do dia 03/12/2026.
-- **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×6)
+- **Atualização do monitor:** cotações conferidas às 13:47; o texto da análise foi escrito às 13:17 (turno Meio do Dia).
+- **Qualidade dos dados:** 28 ok · 0 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×6)
 
 ---
 
@@ -29,7 +30,7 @@ Olá, muito boa tarde. Estamos no ar com o giro de Inteligência de Mercado e Es
 | Óleo de Soja CBOT | 60,24 ¢/lb | +1,40% | +2,34% | +3,06% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (02/12) | ok |
 | Soja Paranaguá-PR | R$ 167,00/sc | -0,60% | -1,76% | -0,60% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (02/12) | ok |
 | Soja Cascavel-PR | R$ 156,00/sc | -0,64% | -1,89% | -0,64% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (02/12) | ok |
-| Soja Uberlândia-MG | R$ 152,50/sc | 0,00% | -4,09% | -3,48% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (03/12) | ok |
+| Soja Uberlândia-MG | R$ 154,00/sc | +0,98% | -3,14% | -2,53% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (03/12) | ok |
 | Soja B3 | US$ 28,07/sc | +0,18% | +0,55% | +0,97% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (02/12) | ok |
 | Soja Rosario (BCR) | ARS 575.000/t | -0,86% | 0,00% | +0,88% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (02/12) | ok |
 | Milho CBOT | US$ 4,4899/bu | +0,67% | +0,50% | +1,93% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (02/12) | ok |
@@ -44,17 +45,17 @@ Olá, muito boa tarde. Estamos no ar com o giro de Inteligência de Mercado e Es
 | Caroço de Algodão BA | R$ 956,67/t | 0,00% | +1,77% | 0,00% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (03/12) | ok |
 | Café Arábica B3 | US$ 323,85/sc | +1,06% | -3,10% | -0,86% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (02/12) | ok |
 | Café Conilon B3 | R$ 878,79/sc | -0,19% | +0,48% | -0,05% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (02/12) | ok |
-| Café Sul de Minas | R$ 1.760,00/sc | -2,76% | -2,76% | -2,76% | [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/) (02/12) | ok |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.599,00/sc | 0,00% | -3,62% | -3,62% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (03/12) | ok |
+| Café Sul de Minas | R$ 1.760,00/sc | -2,76% | -2,76% | -2,76% | [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/) (02/12) | 🕒 desatualizado |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.613,00/sc | +0,88% | -2,77% | -2,77% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (03/12) | ok |
 | Boi gordo SP | R$ 400,00/@ | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/) (02/12) | ok |
 | Boi Gordo B3 | R$ 403,95/@ | -0,44% | +1,80% | +1,81% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (02/12) | ok |
 
 **Spreads calculados:**
 
 - Spread Caroço de Algodão BA − MT: **R$ 241,80/t** — Caroço de Algodão BA 956,67 − Caroço de Algodão MT 714,87 (03/12 vs 27/11)
-- Diferencial Soja Paranaguá − Uberlândia: **R$ 14,50/sc** — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 152,50 (02/12 vs 03/12)
+- Diferencial Soja Paranaguá − Uberlândia: **R$ 13,00/sc** — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 154,00 (02/12 vs 03/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,51/sc** — Milho B3 (2º venc.) 74,51 − Milho B3 70,00 (02/12)
-- Diferencial Café Sul de Minas − Manhuaçu: **R$ 161,00/sc** — Café Sul de Minas 1.760,00 − Café Manhuaçu-MG (Matas de Minas) 1.599,00 (02/12 vs 03/12)
+- Diferencial Café Sul de Minas − Manhuaçu: **R$ 147,00/sc** — Café Sul de Minas 1.760,00 − Café Manhuaçu-MG (Matas de Minas) 1.613,00 (02/12 vs 03/12)
 
 ---
 
@@ -103,7 +104,7 @@ Notícias que embasam a análise:
 - **Óleo de Soja CBOT — 1º vencimento:** 60,24 ¢/lb em 02/12 (+1,40% no dia; +2,34% na semana; +3,06% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 167,00/sc em 02/12 (-0,60% no dia; -1,76% na semana; -0,60% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Cascavel-PR (mercado físico):** R$ 156,00/sc em 02/12 (-0,64% no dia; -1,89% na semana; -0,64% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
-- **Soja — Uberlândia-MG (mercado físico):** R$ 152,50/sc em 03/12 (0,00% no dia; -4,09% na semana; -3,48% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
+- **Soja — Uberlândia-MG (mercado físico):** R$ 154,00/sc em 03/12 (+0,98% no dia; -3,14% na semana; -2,53% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 28,07/sc em 02/12 (+0,18% no dia; +0,55% na semana; +0,97% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Soja — Pizarra Rosario (BCR, Argentina):** ARS 575.000/t em 02/12 (-0,86% no dia; 0,00% na semana; +0,88% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
@@ -187,8 +188,8 @@ Notícias que embasam a análise:
 **B. Detalhamento com dados e links**
 - **Café Arábica B3 (ICF) — 1º vencimento:** US$ 323,85/sc em 02/12 (+1,06% no dia; -3,10% na semana; -0,86% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Café Conilon B3 (CNL) — 1º vencimento:** R$ 878,79/sc em 02/12 (-0,19% no dia; +0,48% na semana; -0,05% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Café arábica — Sul de Minas-MG:** R$ 1.760,00/sc em 02/12 (-2,76% no dia; -2,76% na semana; -2,76% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/)
-- **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.599,00/sc em 03/12 (0,00% no dia; -3,62% na semana; -3,62% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
+- 🕒 **Café arábica — Sul de Minas-MG:** R$ 1.760,00/sc em 02/12 (-2,76% no dia; -2,76% na semana; -2,76% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/) _(sem cotação nova válida; último valor confiável é de 02/12/2026)_
+- **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.613,00/sc em 03/12 (+0,88% no dia; -2,77% na semana; -2,77% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
 - **Boi gordo — São Paulo-SP:** R$ 400,00/@ em 02/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/)
 - **Boi Gordo B3 (BGI) — 1º vencimento:** R$ 403,95/@ em 02/12 (-0,44% no dia; +1,80% na semana; +1,81% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 
@@ -235,10 +236,10 @@ Notícias que embasam a análise:
 | Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,6065 | +1,02% | No acumulado do mês a partir de 30/11, o Dólar PTAX apresenta alta de +1,02%, mantendo patamares firmes em relação ao fechamento anterior. |
 | Petróleo WTI | US$ 82,77/bbl | US$ 86,72/bbl | +4,77% | O Petróleo WTI registra ganho acumulado de +4,77% desde 30/11, sustentando cotações acima da faixa recente. |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 167,00/sc | -0,60% | No mês, a soja em Paranaguá acumula variação de -0,60%. |
-| Soja Uberlândia-MG | R$ 158,00/sc | R$ 152,50/sc | -3,48% | Em Uberlândia, a soja registra variação acumulada no mês de -3,48%. |
+| Soja Uberlândia-MG | R$ 158,00/sc | R$ 154,00/sc | -2,53% | No mês: de R$ 158,00/sc (30/11) para R$ 154,00/sc (-2,53%). |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 68,00/sc | -0,73% | No acumulado do mês, o milho em Campinas apresenta variação de -0,73% (−R$ 0,50/sc). |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | O trigo em Ponta Grossa registra variação de 0,00% (R$ 0,00/t) no acumulado do mês. |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.599,00/sc | -3,62% | O café em Manhuaçu acumula queda de -3,62% no mês, acompanhando a correção parcial das praças físicas. |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.613,00/sc | -2,77% | No mês: de R$ 1.659,00/sc (30/11) para R$ 1.613,00/sc (-2,77%). |
 | Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | O boi gordo em São Paulo registra estabilidade acumulada de 0,00% no mês, mantendo-se próximo aos patamares recordes de novembro. |
 
 _Série diária dos últimos 21 pregões no painel (gráfico mensal). Pregões sem cotação ficam em branco — nada é interpolado._
@@ -283,9 +284,12 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 
 ## 🛡️ Qualidade dos dados e auditoria
 
-- **Indicadores:** 29 ok, 0 com alerta, 0 desatualizados, 0 indisponíveis (de 29).
+- **Indicadores:** 28 ok, 0 com alerta, 1 desatualizados, 0 indisponíveis (de 29).
 - **Texto:** gerado por IA (gemini-flash-lite-latest @ Google Gemini ×6) e conferido pelo verificador — campos verificados: 141; respostas reprovadas e devolvidas à IA: 0; campos trocados por texto automático: 0.
 - **Notícias:** 36 usadas de 158 coletadas; 12 fontes responderam, 0 falharam.
 
+**Indicadores com ressalva:**
+- 🕒 Café arábica — Sul de Minas-MG — desatualizado: sem cotação nova válida; último valor confiável é de 02/12/2026
+
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 03/12/2026 13:17 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 03/12/2026 13:47 BRT._
