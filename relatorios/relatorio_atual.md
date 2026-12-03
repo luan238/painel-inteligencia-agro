@@ -1,11 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Meio do Dia de Quinta-Feira — 03/12/2026**
 
-- **Data e hora da varredura:** 03/12/2026 15:27 BRT
+- **Data e hora da varredura:** 03/12/2026 17:47 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Mercado físico pressionado e câmbio firme no meio do dia 03/12/2026.
-- **Atualização do monitor:** cotações conferidas às 15:27; o texto da análise foi escrito às 13:17 (turno Meio do Dia).
+- **Atualização do monitor:** cotações conferidas às 17:47; o texto da análise foi escrito às 13:17 (turno Meio do Dia).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×6)
 
 ---
@@ -25,19 +25,19 @@ Olá, muito boa tarde. Estamos no ar com o giro de Inteligência de Mercado e Es
 | Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (03/12) | ok |
 | Petróleo WTI | US$ 86,72/bbl | +4,77% | +3,93% | +4,77% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO) (01/12) | ok |
 | Petróleo Brent | US$ 98,28/bbl | -0,86% | -1,63% | -0,86% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU) (01/12) | ok |
-| Soja CBOT | US$ 12,7328/bu | +0,18% | +0,55% | +0,97% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (02/12) | ok |
-| Farelo CBOT | US$ 365,80/t curta | -0,46% | -0,14% | +0,33% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (02/12) | ok |
-| Óleo de Soja CBOT | 60,24 ¢/lb | +1,40% | +2,34% | +3,06% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (02/12) | ok |
+| Soja CBOT | US$ 12,6201/bu | -0,88% | -0,34% | +0,08% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (03/12) | ok |
+| Farelo CBOT | US$ 357,99/t curta | -2,13% | -2,27% | -1,81% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (03/12) | ok |
+| Óleo de Soja CBOT | 59,77 ¢/lb | -0,78% | +1,55% | +2,26% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (03/12) | ok |
 | Soja Paranaguá-PR | R$ 167,00/sc | 0,00% | -1,76% | -0,60% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (03/12) | ok |
 | Soja Cascavel-PR | R$ 156,00/sc | 0,00% | -1,89% | -0,64% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (03/12) | ok |
 | Soja Uberlândia-MG | R$ 154,00/sc | +0,98% | -3,14% | -2,53% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (03/12) | ok |
 | Soja B3 | US$ 28,07/sc | +0,18% | +0,55% | +0,97% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (02/12) | ok |
 | Soja Rosario (BCR) | ARS 575.000/t | -0,86% | 0,00% | +0,88% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (02/12) | ok |
-| Milho CBOT | US$ 4,4899/bu | +0,67% | +0,50% | +1,93% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (02/12) | ok |
+| Milho CBOT | US$ 4,5001/bu | +0,23% | +0,73% | +2,16% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (03/12) | ok |
 | Milho Campinas-SP | R$ 68,00/sc | 0,00% | -0,73% | -0,73% | [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/) (03/12) | ok |
 | Milho B3 | R$ 70,00/sc | -0,44% | -0,06% | -0,09% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (02/12) | ok |
 | Milho B3 (2º venc.) | R$ 74,51/sc | -0,47% | -0,68% | -0,29% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (02/12) | ok |
-| Trigo CBOT | US$ 5,6450/bu | 0,00% | -0,36% | +0,71% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (02/12) | ok |
+| Trigo CBOT | US$ 5,6151/bu | -0,53% | -0,88% | +0,18% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (03/12) | ok |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/) (03/12) | ok |
 | Trigo Porto Alegre-RS | R$ 1.480,00/t | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/) (03/12) | ok |
 | Algodão pluma MT | 417,00 ¢R$/lb | +0,48% | +2,96% | +2,46% | [Canal Rural](https://www.canalrural.com.br/cotacoes/algodao/) (03/12) | ok |
@@ -99,9 +99,9 @@ Notícias que embasam a análise:
 **A. Resumo executivo.** A soja na CBOT para o 1º vencimento encerrou cotada a US$ 12,7328/bu, com variação diária de +0,18% e alta acumulada de +0,55% na semana [soja_cbot]. No mercado físico brasileiro, a soja em Paranaguá registrou R$ 167,00/sc, acumulando queda de -1,76% na semana [soja_paranagua]. No cenário internacional, a Anec reduziu estimativas de embarques de soja em novembro para 3,47 milhões de toneladas [[Canal Rural]](https://www.canalrural.com.br/economia/anec-reduz-estimativas-de-embarques-de-soja-e-milho-em-novembro/), enquanto dados mostram que a área plantada com soja recuou 272 mil hectares no Paraná e em São Paulo [[Agrolink]](https://www.agrolink.com.br/noticias/soja-recua-272-mil-hectares-em-sao-paulo-e-parana_521862.html). O dólar PTAX encerrou cotado a R$ 5,6065, apresentando alta de +1,15% na semana [dolar_ptax].
 
 **B. Detalhamento com dados e links**
-- **Soja CBOT — 1º vencimento:** US$ 12,7328/bu em 02/12 (+0,18% no dia; +0,55% na semana; +0,97% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
-- **Farelo de Soja CBOT — 1º vencimento:** US$ 365,80/t curta em 02/12 (-0,46% no dia; -0,14% na semana; +0,33% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
-- **Óleo de Soja CBOT — 1º vencimento:** 60,24 ¢/lb em 02/12 (+1,40% no dia; +2,34% na semana; +3,06% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
+- **Soja CBOT — 1º vencimento:** US$ 12,6201/bu em 03/12 (-0,88% no dia; -0,34% na semana; +0,08% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
+- **Farelo de Soja CBOT — 1º vencimento:** US$ 357,99/t curta em 03/12 (-2,13% no dia; -2,27% na semana; -1,81% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
+- **Óleo de Soja CBOT — 1º vencimento:** 59,77 ¢/lb em 03/12 (-0,78% no dia; +1,55% na semana; +2,26% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 167,00/sc em 03/12 (0,00% no dia; -1,76% na semana; -0,60% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Cascavel-PR (mercado físico):** R$ 156,00/sc em 03/12 (0,00% no dia; -1,89% na semana; -0,64% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Uberlândia-MG (mercado físico):** R$ 154,00/sc em 03/12 (+0,98% no dia; -3,14% na semana; -2,53% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
@@ -133,11 +133,11 @@ Notícias que embasam a análise:
 **A. Resumo executivo.** O mercado de milho apresentou comportamentos distintos entre o ambiente internacional e o físico doméstico. Na CBOT, o primeiro vencimento avançou para US$ 4,4899/bu, acumulando alta de +1,93% no mês. Em contrapartida, o milho em Campinas recuou para R$ 68,00/sc, refletindo a pressão da menor demanda e o cenário desafiador para os produtores de proteína animal, onde os preços do suíno vivo caíram em novembro após três meses de recuperação [[Agrolink]](https://www.agrolink.com.br/noticias/precos-do-suino-vivo-e-da-carcaca-caem-em-novembro_521859.html). No setor de trigo, a oferta restrita no Sul abriu espaço para o produto importado [[Agrolink]](https://www.agrolink.com.br/noticias/falta-de-trigo-para-moagem-abre-espaco-ao-importado_521848.html), enquanto os preços em Ponta Grossa mantiveram-se estáveis em R$ 1.560,00/t. A Anec informou a redução nas estimativas de embarques de milho para 6,63 milhões de toneladas em novembro [[Canal Rural]](https://www.canalrural.com.br/economia/anec-reduz-estimativas-de-embarques-de-soja-e-milho-em-novembro/).
 
 **B. Detalhamento com dados e links**
-- **Milho CBOT — 1º vencimento:** US$ 4,4899/bu em 02/12 (+0,67% no dia; +0,50% na semana; +1,93% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
+- **Milho CBOT — 1º vencimento:** US$ 4,5001/bu em 03/12 (+0,23% no dia; +0,73% na semana; +2,16% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Milho — Campinas-SP (mercado físico):** R$ 68,00/sc em 03/12 (0,00% no dia; -0,73% na semana; -0,73% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/)
 - **Milho B3 (CCM) — 1º vencimento:** R$ 70,00/sc em 02/12 (-0,44% no dia; -0,06% na semana; -0,09% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Milho B3 (CCM) — 2º vencimento:** R$ 74,51/sc em 02/12 (-0,47% no dia; -0,68% na semana; -0,29% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Trigo CBOT — 1º vencimento:** US$ 5,6450/bu em 02/12 (0,00% no dia; -0,36% na semana; +0,71% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
+- **Trigo CBOT — 1º vencimento:** US$ 5,6151/bu em 03/12 (-0,53% no dia; -0,88% na semana; +0,18% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Trigo — Ponta Grossa-PR (FOB):** R$ 1.560,00/t em 03/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/)
 - **Trigo — Porto Alegre-RS (CIF):** R$ 1.480,00/t em 03/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/)
 
@@ -219,13 +219,13 @@ Notícias que embasam a análise:
 |---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,5430 | R$ 5,6065 | +1,15% | O Dólar PTAX acumulou alta de +1,15% desde 27/11, impulsionado por movimentos de mercado e demanda cambial. |
 | Petróleo WTI | US$ 83,44/bbl | US$ 86,72/bbl | +3,93% | O Petróleo WTI registrou variação positiva de +3,93% desde 27/11, refletindo ajustes na oferta e demanda global. |
-| Soja Paranaguá-PR | R$ 170,00/sc | R$ 167,00/sc | -1,76% | De R$ 170,00/sc (27/11) para R$ 167,00/sc (-1,76% na semana). |
-| Soja CBOT | US$ 12,6628/bu | US$ 12,7328/bu | +0,55% | A alta de +0,55% na semana foi impulsionada pelos contratos futuros na CBOT. |
-| Milho Campinas-SP | R$ 68,50/sc | R$ 68,00/sc | -0,73% | De R$ 68,50/sc (27/11) para R$ 68,00/sc (-0,73% na semana). |
-| Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | De R$ 1.560,00/t (27/11) para R$ 1.560,00/t (0,00% na semana). |
-| Algodão pluma MT | 405,00 ¢R$/lb | 417,00 ¢R$/lb | +2,96% | De 405,00 ¢R$/lb (27/11) para 417,00 ¢R$/lb (+2,96% na semana). |
-| Café Sul de Minas | R$ 1.810,00/sc | R$ 1.760,00/sc | -2,76% | De R$ 1.810,00/sc (27/11) para R$ 1.760,00/sc (-2,76% na semana). |
-| Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | De R$ 400,00/@ (27/11) para R$ 400,00/@ (0,00% na semana). |
+| Soja Paranaguá-PR | R$ 170,00/sc | R$ 167,00/sc | -1,76% | A variação de -1,76% na semana refletiu a pressão nos preços físicos e a queda nas estimativas de embarques. |
+| Soja CBOT | US$ 12,6628/bu | US$ 12,6201/bu | -0,34% | De US$ 12,6628/bu (27/11) para US$ 12,6201/bu (-0,34% na semana). |
+| Milho Campinas-SP | R$ 68,50/sc | R$ 68,00/sc | -0,73% | O milho em Campinas registrou variação semanal de -0,73% (−R$ 0,50/sc), refletindo a pressão da demanda interna. |
+| Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | O trigo em Ponta Grossa apresentou variação semanal de 0,00% (R$ 0,00/t), mantendo a estabilidade nas cotações FOB. |
+| Algodão pluma MT | 405,00 ¢R$/lb | 417,00 ¢R$/lb | +2,96% | Avanço de +2,47% impulsionado pela firmeza da demanda e suporte cambial. |
+| Café Sul de Minas | R$ 1.810,00/sc | R$ 1.760,00/sc | -2,76% | O café arábica no Sul de Minas recuou -2,76% desde 27/11, refletindo ajustes na ponta física. |
+| Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | O boi gordo em São Paulo manteve estabilidade de 0,00% na variação semanal, sustentado pela firmeza da demanda e oferta restrita. |
 
 ---
 
@@ -235,12 +235,12 @@ Notícias que embasam a análise:
 |---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,6065 | +1,02% | No acumulado do mês a partir de 30/11, o Dólar PTAX apresenta alta de +1,02%, mantendo patamares firmes em relação ao fechamento anterior. |
 | Petróleo WTI | US$ 82,77/bbl | US$ 86,72/bbl | +4,77% | O Petróleo WTI registra ganho acumulado de +4,77% desde 30/11, sustentando cotações acima da faixa recente. |
-| Soja Paranaguá-PR | R$ 168,00/sc | R$ 167,00/sc | -0,60% | No mês: de R$ 168,00/sc (30/11) para R$ 167,00/sc (-0,60%). |
+| Soja Paranaguá-PR | R$ 168,00/sc | R$ 167,00/sc | -0,60% | No mês, a soja em Paranaguá acumula variação de -0,60%. |
 | Soja Uberlândia-MG | R$ 158,00/sc | R$ 154,00/sc | -2,53% | Em Uberlândia, a soja registra variação acumulada no mês de -3,48%. |
-| Milho Campinas-SP | R$ 68,50/sc | R$ 68,00/sc | -0,73% | No mês: de R$ 68,50/sc (30/11) para R$ 68,00/sc (-0,73%). |
-| Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | No mês: de R$ 1.560,00/t (30/11) para R$ 1.560,00/t (0,00%). |
+| Milho Campinas-SP | R$ 68,50/sc | R$ 68,00/sc | -0,73% | No acumulado do mês, o milho em Campinas apresenta variação de -0,73% (−R$ 0,50/sc). |
+| Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | O trigo em Ponta Grossa registra variação de 0,00% (R$ 0,00/t) no acumulado do mês. |
 | Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.613,00/sc | -2,77% | O café em Manhuaçu acumula queda de -3,62% no mês, acompanhando a correção parcial das praças físicas. |
-| Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | No mês: de R$ 400,00/@ (30/11) para R$ 400,00/@ (0,00%). |
+| Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | O boi gordo em São Paulo registra estabilidade acumulada de 0,00% no mês, mantendo-se próximo aos patamares recordes de novembro. |
 
 _Série diária dos últimos 21 pregões no painel (gráfico mensal). Pregões sem cotação ficam em branco — nada é interpolado._
 
@@ -289,4 +289,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 36 usadas de 158 coletadas; 12 fontes responderam, 0 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 03/12/2026 15:27 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 03/12/2026 17:47 BRT._
