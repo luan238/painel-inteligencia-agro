@@ -1,0 +1,2209 @@
+{
+  "metadata": {
+    "target_regions": "Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3",
+    "scope": "Câmbio pressiona ativos com PTAX a R$ 5,6934; commodities mistas sob volatilidade global e incerteza fiscal.",
+    "timestamp": "04/12/2026 13:17 BRT — Meio do Dia de Sexta-Feira",
+    "analyst": "Analista Sênior e Estrategista de Derivativos - Germinare Agro"
+  },
+  "executive_summary": {
+    "cambio_energia_frete": "O dólar PTAX atingiu R$ 5,6934, acumulando 5 altas seguidas e 2,71% de valorização na semana, pressionado por incertezas fiscais. O petróleo WTI subiu 4,77% no dia, cotado a US$ 86,72/bbl, enquanto o Brent recuou 0,86% para US$ 98,28/bbl, refletindo um cenário global de aversão ao risco.",
+    "complexo_soja": "O complexo soja opera sob pressão em Chicago, com o grão cotado a US$ 12,62/bu e o farelo em queda de 2,13% no dia. No mercado interno, o dólar em alta de 1,55% (R$ 5,6934) tenta sustentar os preços, mas a volatilidade persiste entre portos e interior.",
+    "complexo_milho_etanol_ddgs": "O milho na CBOT registrou alta de +0,23% a US$ 4,5001/bu, acumulando 3 altas seguidas, enquanto o milho na B3 recuou -0,56% no 1º vencimento a R$ 69,61/sc. No mercado físico, Campinas seguiu estável a R$ 68,00/sc. O trigo no Paraná manteve-se a R$ 1.560,00/t e o dólar PTAX subiu +1,55% a R$ 5,6934.",
+    "complexo_algodao": "O algodão em pluma em Rondonópolis-MT registrou 417,00 ¢R$/lb com 3 altas seguidas e variação semanal de +2,96%. O caroço de algodão cotado em Mato Grosso ficou em R$ 715,91/t e no Oeste da Bahia em R$ 953,33/t. O dólar PTAX encerrou cotado a R$ 5,6934.",
+    "complexo_cafe": "Café Arábica na B3 sobe 2,21% no dia, enquanto o físico no Sul de Minas estabiliza em R$ 1.760,00/sc. Boi gordo na B3 recua 0,64% para R$ 401,35/@, mantendo o físico em R$ 400,00/@."
+  },
+  "market_indicators": {
+    "cambio_e_energia": {
+      "dolar_ptax": "R$ 5,6934 (+1,55% no dia · +2,71% na semana) — Banco Central do Brasil, 04/12",
+      "dolar_futuro_b3": "5.682,43 pts (+1,38% no dia · +2,80% na semana) — B3 Agro, 03/12",
+      "selic_meta": "13,75% a.a. (0,00% no dia · 0,00% na semana) — Banco Central do Brasil, 04/12",
+      "petroleo_wti": "US$ 86,72/bbl (+4,77% no dia · +3,93% na semana) — FRED (Fed de St. Louis), 01/12",
+      "petroleo_brent": "US$ 98,28/bbl (-0,86% no dia · -1,63% na semana) — FRED (Fed de St. Louis), 01/12",
+      "ndf_teorico_160d": "R$ 5,8849 (spot R$ 5,6934 · juros R$ 13,75% a.a. · cupom 4,80% a.a. · 106 d.u.)"
+    },
+    "complexo_soja": {
+      "soja_cbot": "US$ 12,6201/bu [Ene-27] (-0,88% no dia · -0,34% na semana) — BCR – Bolsa de Comercio de Rosario, 03/12",
+      "farelo_cbot": "US$ 357,99/t curta [Dic-26] (-2,13% no dia · -2,27% na semana) — BCR – Bolsa de Comercio de Rosario, 03/12",
+      "oleo_soja_cbot": "59,77 ¢/lb [Dic-26] (-0,78% no dia · +1,55% na semana) — BCR – Bolsa de Comercio de Rosario, 03/12",
+      "soja_paranagua": "R$ 167,00/sc (0,00% no dia · -1,76% na semana) — Canal Rural, 03/12",
+      "soja_parana": "R$ 156,00/sc (0,00% no dia · -1,89% na semana) — Canal Rural, 03/12",
+      "soja_uberlandia": "R$ 155,00/sc [Soja em Grão Sc 60Kg] (+0,65% no dia · -2,52% na semana) — Agrolink, 04/12",
+      "soja_b3": "US$ 27,82/sc (-0,88% no dia · -0,34% na semana) — B3 Agro, 03/12",
+      "soja_rosario": "ARS 575.000/t [Soja] (0,00% no dia · 0,00% na semana) — BCR – Bolsa de Comercio de Rosario, 03/12",
+      "spread_soja_porto_uberlandia": "R$ 12,00/sc — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 155,00 (03/12 vs 04/12)"
+    },
+    "complexo_milho_e_ddgs": {
+      "milho_cbot": "US$ 4,5001/bu [Dic-26] (+0,23% no dia · +0,73% na semana) — BCR – Bolsa de Comercio de Rosario, 03/12",
+      "milho_campinas": "R$ 68,00/sc (0,00% no dia · -0,73% na semana) — Canal Rural, 03/12",
+      "milho_b3": "R$ 69,61/sc (-0,56% no dia · -0,61% na semana) — B3 Agro, 03/12",
+      "milho_b3_2": "R$ 73,61/sc (-1,21% no dia · -1,88% na semana) — B3 Agro, 03/12",
+      "trigo_cbot": "US$ 5,6151/bu [Dic-26] (-0,53% no dia · -0,88% na semana) — BCR – Bolsa de Comercio de Rosario, 03/12",
+      "trigo_parana": "R$ 1.560,00/t (0,00% no dia · 0,00% na semana) — Canal Rural, 03/12",
+      "trigo_rs": "R$ 1.480,00/t (0,00% no dia · 0,00% na semana) — Canal Rural, 03/12",
+      "spread_milho_b3_calendario": "R$ 4,00/sc — Milho B3 (2º venc.) 73,61 − Milho B3 69,61 (03/12)"
+    },
+    "complexo_algodao": {
+      "algodao_cepea": "417,00 ¢R$/lb (+0,48% no dia · +2,96% na semana) — Canal Rural, 03/12",
+      "caroco_algodao_mt": "R$ 715,91/t [Cuiabá (MT)] (+0,15% no dia · +0,15% na semana) — Agrolink, 04/12",
+      "caroco_algodao_ba": "R$ 953,33/t [Barreiras (BA)] (0,00% no dia · +1,42% na semana) — Agrolink, 04/12",
+      "spread_caroco_ba_mt": "R$ 237,42/t — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 715,91 (04/12)"
+    },
+    "complexo_cafe": {
+      "cafe_arabica_b3": "US$ 331,00/sc (+2,21% no dia · -0,96% na semana) — B3 Agro, 03/12",
+      "cafe_conilon_b3": "R$ 876,48/sc (-0,26% no dia · +0,22% na semana) — B3 Agro, 03/12",
+      "cafe_arabica_cepea": "R$ 1.760,00/sc (0,00% no dia · -2,76% na semana) — Canal Rural, 03/12",
+      "cafe_manhuacu": "R$ 1.660,00/sc [Manhuaçu (MG)] (+2,91% no dia · +0,06% na semana) — Agrolink, 04/12",
+      "boi_gordo_cepea": "R$ 400,00/@ (0,00% no dia · 0,00% na semana) — Canal Rural, 03/12",
+      "boi_b3": "R$ 401,35/@ (-0,64% no dia · +1,15% na semana) — B3 Agro, 03/12",
+      "spread_cafe_cepea_manhuacu": "R$ 100,00/sc — Café Sul de Minas 1.760,00 − Café Manhuaçu-MG (Matas de Minas) 1.660,00 (03/12 vs 04/12)"
+    }
+  },
+  "detailed_blocks_and_news": [
+    {
+      "title": "🏛️🛢️ Cenário Político, Macro, Câmbio &amp; Energia — Dólar em alta pressiona commodities sob incertezas fiscais e cenário global de risco",
+      "market_bias": "Viés de alta para o dólar devido ao prêmio de risco fiscal, com atenção à volatilidade das commodities.",
+      "executive_summary": "O mercado financeiro opera sob forte pressão, com o dólar PTAX atingindo R$ 5,6934, acumulando alta de 2,71% na semana [dolar_ptax]. A incerteza sobre a segunda etapa do ajuste fiscal continua sendo o principal vetor de estresse interno <a href=\"https://www.canalrural.com.br/economia/duvidas-sobre-segunda-etapa-do-ajuste-fiscal-pressionam-dolar-e-juros/\" target=\"_blank\" rel=\"noopener noreferrer\">[Canal Rural]</a>, enquanto o cenário global de aversão ao risco, reforçado por dados de emprego nos EUA, fortalece a moeda americana e pressiona as commodities [N5, N10]. No setor de energia, o WTI subiu 4,77% no dia para US$ 86,72/bbl, enquanto o Brent recuou 0,86% para US$ 98,28/bbl [petroleo_wti, petroleo_brent]. Para o agro, a valorização cambial atua como suporte para os preços internos, embora a demanda global e a oferta elevada limitem ganhos mais expressivos [N2, N4, N7]. A Selic permanece em 13,75% a.a., mantendo o custo de carregamento elevado [selic_meta].",
+      "news_sources": [
+        {
+          "headline": "Dúvidas sobre segunda etapa do ajuste fiscal pressionam dólar e juros — Canal Rural (04/12 08:39)",
+          "url": "https://www.canalrural.com.br/economia/duvidas-sobre-segunda-etapa-do-ajuste-fiscal-pressionam-dolar-e-juros/"
+        },
+        {
+          "headline": "Dólar forte pressiona trigo e soja em Chicago — Agrolink (04/12 07:57)",
+          "url": "https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html"
+        },
+        {
+          "headline": "Crédito rural, dólar e desaceleração da economia marcam o final de novembro — Farmnews (03/12 14:38)",
+          "url": "https://www.farmnews.com.br/politica/credito-rural-dolar-e-desaceleracao-da-economia-marcam-o-final-de-novembro/"
+        },
+        {
+          "headline": "Preço da soja cai em Paranaguá mesmo com alta do dólar — Globo Rural (04/12 09:14)",
+          "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/preco-da-soja-cai-em-paranagua-mesmo-com-alta-do-dolar.ghtml"
+        },
+        {
+          "headline": "First Thing Today | Strong dollar and crude retreat pressure grains overnight — Pro Farmer (04/12 09:10)",
+          "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-strong-dollar-and-crude-retreat-pressure-grains-overnight"
+        },
+        {
+          "headline": "Tarifas e guerras devem pesar na economia mundial em 2027 — Agrolink (04/12 02:15)",
+          "url": "https://www.agrolink.com.br/noticias/tarifas-e-guerras-devem-pesar-na-economia-mundial-em-2027_521893.html"
+        },
+        {
+          "headline": "Soja fecha com preços em queda na bolsa de Chicago após alta do dólar — Globo Rural (03/12 20:09)",
+          "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-fecha-com-precos-em-queda-na-bolsa-de-chicago-apos-alta-do-dolar.ghtml"
+        },
+        {
+          "headline": "Cigarro apreendido pela Receita Federal vai virar fertilizante — Agrolink (04/12 09:31)",
+          "url": "https://www.agrolink.com.br/noticias/cigarro-apreendido-pela-receita-federal-vai-virar-fertilizante_521927.html"
+        },
+        {
+          "headline": "Café e açúcar recuam em Nova York com alta na produção e estoques — Globo Rural (04/12 14:03)",
+          "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml"
+        },
+        {
+          "headline": "Wall Street tem tom misto com preocupações sobre setor tech e payroll mais fraco; Nasdaq cai 1% — Money Times Agro (04/12 11:40)",
+          "url": "https://www.moneytimes.com.br/wall-street-abertura-4-12-26-lils/"
+        }
+      ],
+      "strategic_directions_by_elo": [
+        {
+          "elo": "Elo: Produtores Rurais (Gestão de Custos, Insumos e Crédito)",
+          "direction": "Focar na proteção de margens, dado que o dólar alto sustenta preços internos, mas a volatilidade global exige cautela [N4, N7]. Monitorar o custo do crédito, com sinais de alta na inadimplência <a href=\"https://www.farmnews.com.br/politica/credito-rural-dolar-e-desaceleracao-da-economia-marcam-o-final-de-novembro/\" target=\"_blank\" rel=\"noopener noreferrer\">[Farmnews]</a>.",
+          "reference_links": [
+            {
+              "label": "Crédito rural, dólar e desaceleração da economia marcam o final de novembro — Farmnews",
+              "url": "https://www.farmnews.com.br/politica/credito-rural-dolar-e-desaceleracao-da-economia-marcam-o-final-de-novembro/"
+            },
+            {
+              "label": "Preço da soja cai em Paranaguá mesmo com alta do dólar — Globo Rural",
+              "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/preco-da-soja-cai-em-paranagua-mesmo-com-alta-do-dolar.ghtml"
+            },
+            {
+              "label": "Soja fecha com preços em queda na bolsa de Chicago após alta do dólar — Globo Rural",
+              "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-fecha-com-precos-em-queda-na-bolsa-de-chicago-apos-alta-do-dolar.ghtml"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Cooperativas e Revendas (Barter e Políticas de Crédito)",
+          "direction": "Atenção ao risco de crédito e inadimplência, que apresentou sinais de alta no final de novembro <a href=\"https://www.farmnews.com.br/politica/credito-rural-dolar-e-desaceleracao-da-economia-marcam-o-final-de-novembro/\" target=\"_blank\" rel=\"noopener noreferrer\">[Farmnews]</a>. O cenário de dólar forte exige gestão rigorosa de posições em barter <a href=\"https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>.",
+          "reference_links": [
+            {
+              "label": "Dólar forte pressiona trigo e soja em Chicago — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html"
+            },
+            {
+              "label": "Crédito rural, dólar e desaceleração da economia marcam o final de novembro — Farmnews",
+              "url": "https://www.farmnews.com.br/politica/credito-rural-dolar-e-desaceleracao-da-economia-marcam-o-final-de-novembro/"
+            },
+            {
+              "label": "Cotação verificada: Dólar PTAX (USD/BRL) — Banco Central do Brasil (04/12)",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Indústrias, Usinas e Logística (Diesel, Frete e Energia)",
+          "direction": "Monitorar o impacto do câmbio nos custos de importação e a volatilidade do petróleo, que afeta o frete e a logística <a href=\"https://www.profarmer.com/news/first-thing-today/first-thing-today-strong-dollar-and-crude-retreat-pressure-grains-overnight\" target=\"_blank\" rel=\"noopener noreferrer\">[Pro Farmer]</a>. A incerteza fiscal e as tarifas globais para 2027 exigem planejamento de longo prazo <a href=\"https://www.agrolink.com.br/noticias/tarifas-e-guerras-devem-pesar-na-economia-mundial-em-2027_521893.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>.",
+          "reference_links": [
+            {
+              "label": "First Thing Today | Strong dollar and crude retreat pressure grains overnight — Pro Farmer",
+              "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-strong-dollar-and-crude-retreat-pressure-grains-overnight"
+            },
+            {
+              "label": "Tarifas e guerras devem pesar na economia mundial em 2027 — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/tarifas-e-guerras-devem-pesar-na-economia-mundial-em-2027_521893.html"
+            },
+            {
+              "label": "Cotação verificada: Dólar PTAX (USD/BRL) — Banco Central do Brasil (04/12)",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Tradings e Mesa de Câmbio / Derivativos (FX & NDF)",
+          "direction": "Aproveitar a janela de arbitragem aberta pelo dólar, com NDF teórico em R$ 5,8849. O cenário de risk-off global e a valorização do dólar exigem monitoramento constante de posições direcionais [N5, N7].",
+          "reference_links": [
+            {
+              "label": "First Thing Today | Strong dollar and crude retreat pressure grains overnight — Pro Farmer",
+              "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-strong-dollar-and-crude-retreat-pressure-grains-overnight"
+            },
+            {
+              "label": "Soja fecha com preços em queda na bolsa de Chicago após alta do dólar — Globo Rural",
+              "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-fecha-com-precos-em-queda-na-bolsa-de-chicago-apos-alta-do-dolar.ghtml"
+            },
+            {
+              "label": "Cotação verificada: Dólar PTAX (USD/BRL) — Banco Central do Brasil (04/12)",
+              "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🌱 Complexo Soja e Derivados (Grão, Farelo e Óleo) — Soja recua em Chicago sob pressão de realização de lucros e dólar forte",
+      "market_bias": "Viés de baixa em Chicago por realização de lucros, com suporte interno condicionado à volatilidade cambial.",
+      "executive_summary": "O complexo soja enfrenta um movimento de correção em Chicago, com o grão recuando para US$ 12,62/bu e o farelo acumulando duas quedas seguidas, pressionado pela realização de lucros de fundos especulativos [N11, N14]. O cenário internacional é marcado por um tom de aversão ao risco e um dólar fortalecido, que pressiona as commodities [N5, N2]. No Brasil, a dinâmica é mista: enquanto o porto de Paranaguá mantém estabilidade em R$ 167,00/sc, o interior, representado por Uberlândia, registrou alta de 0,65% para R$ 155,00/sc [soja_uberlandia]. A disparidade reflete a necessidade de compradores em completar navios, apesar da pressão baixista externa <a href=\"https://globorural.globo.com/cotacoes/noticia/2026/12/preco-da-soja-cai-em-paranagua-mesmo-com-alta-do-dolar.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">[Globo Rural]</a>. O mercado segue atento à eficácia do manejo fitossanitário e ao controle de plantas daninhas para garantir a produtividade da safra, conforme orientações técnicas recentes [N12, N13].",
+      "news_sources": [
+        {
+          "headline": "Soja perde força em Chicago com queda do farelo e realização de lucros — Agrolink (04/12 12:30)",
+          "url": "https://www.agrolink.com.br/noticias/soja-perde-forca-em-chicago-com-queda-do-farelo-e-realizacao-de-lucros_521940.html"
+        },
+        {
+          "headline": "Embrapa atualiza publicação sobre eficácia de fungicidas no controle de doenças da soja — Canal Rural (04/12 12:04)",
+          "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/embrapa-atualiza-publicacao-sobre-eficacia-de-fungicidas-no-controle-de-doencas-da-soja/"
+        },
+        {
+          "headline": "Controle precoce de plantas daninhas protege a soja — Agrolink (04/12 08:34)",
+          "url": "https://www.agrolink.com.br/noticias/controle-precoce-de-plantas-daninhas-protege-a-soja_521924.html"
+        },
+        {
+          "headline": "Dólar forte pressiona trigo e soja em Chicago — Agrolink (04/12 07:57)",
+          "url": "https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html"
+        },
+        {
+          "headline": "After the Bell | Soy complex falls under pressure from lower crude prices — Pro Farmer (03/12 17:06)",
+          "url": "https://www.profarmer.com/news/after-bell/after-bell-soy-complex-falls-under-pressure-lower-crude-prices"
+        },
+        {
+          "headline": "Soja cai a R$ 166 nos portos de Rio Grande e Paranaguá — Agrolink (04/12 06:49)",
+          "url": "https://www.agrolink.com.br/noticias/soja-cai-a-r--166-nos-portos-de-rio-grande-e-paranagua_521920.html"
+        },
+        {
+          "headline": "Soja e milho operam em queda na bolsa de Chicago — Globo Rural (04/12 15:01)",
+          "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-e-milho-operam-em-queda-na-bolsa-de-chicago.ghtml"
+        },
+        {
+          "headline": "Preço da soja cai em Paranaguá mesmo com alta do dólar — Globo Rural (04/12 09:14)",
+          "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/preco-da-soja-cai-em-paranagua-mesmo-com-alta-do-dolar.ghtml"
+        },
+        {
+          "headline": "First Thing Today | Strong dollar and crude retreat pressure grains overnight — Pro Farmer (04/12 09:10)",
+          "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-strong-dollar-and-crude-retreat-pressure-grains-overnight"
+        },
+        {
+          "headline": "China's corn price slips 0.4% as compound feed prices hold steady in late November — eFeedLink (04/12 01:22)",
+          "url": "https://www.efeedlink.com/articles/chinas-corn-price-slips-0-4-as-compound-feed-prices-hold-steady-in-late-november"
+        }
+      ],
+      "strategic_directions_by_elo": [
+        {
+          "elo": "Elo: Produtores Rurais (Comercialização e Hedge)",
+          "direction": "Aproveitar janelas de alta no mercado interno impulsionadas pelo câmbio para travar margens, dado que a pressão externa em Chicago limita o potencial de valorização. Focar no manejo fitossanitário para proteger a produtividade da safra atual.",
+          "reference_links": [
+            {
+              "label": "Preço da soja cai em Paranaguá mesmo com alta do dólar — Globo Rural",
+              "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/preco-da-soja-cai-em-paranagua-mesmo-com-alta-do-dolar.ghtml"
+            },
+            {
+              "label": "Embrapa atualiza publicação sobre eficácia de fungicidas no controle de doenças da soja — Canal Rural",
+              "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/embrapa-atualiza-publicacao-sobre-eficacia-de-fungicidas-no-controle-de-doencas-da-soja/"
+            },
+            {
+              "label": "Controle precoce de plantas daninhas protege a soja — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/controle-precoce-de-plantas-daninhas-protege-a-soja_521924.html"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Cooperativas e Recebimento de Grãos",
+          "direction": "Monitorar a base entre o interior e os portos, que apresenta diferenciais como o de R$ 12,00/sc entre Paranaguá e Uberlândia. O momento exige cautela com a formação de estoques diante da volatilidade cambial.",
+          "reference_links": [
+            {
+              "label": "Preço da soja cai em Paranaguá mesmo com alta do dólar — Globo Rural",
+              "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/preco-da-soja-cai-em-paranagua-mesmo-com-alta-do-dolar.ghtml"
+            },
+            {
+              "label": "Cotação verificada: Soja CBOT — BCR – Bolsa de Comercio de Rosario (03/12)",
+              "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1"
+            },
+            {
+              "label": "Cotação verificada: Farelo CBOT — BCR – Bolsa de Comercio de Rosario (03/12)",
+              "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Indústrias Esmagadoras e Confinamentos (Farelo e Óleo)",
+          "direction": "Aproveitar a queda de 2,13% no farelo em Chicago para otimizar custos de insumos. Acompanhar a demanda por farelo, que se mantém estável, enquanto o óleo de soja apresenta volatilidade no curto prazo.",
+          "reference_links": [
+            {
+              "label": "Soja perde força em Chicago com queda do farelo e realização de lucros — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/soja-perde-forca-em-chicago-com-queda-do-farelo-e-realizacao-de-lucros_521940.html"
+            },
+            {
+              "label": "After the Bell | Soy complex falls under pressure from lower crude prices — Pro Farmer",
+              "url": "https://www.profarmer.com/news/after-bell/after-bell-soy-complex-falls-under-pressure-lower-crude-prices"
+            },
+            {
+              "label": "China's corn price slips 0.4% as compound feed prices hold steady in late November — eFeedLink",
+              "url": "https://www.efeedlink.com/articles/chinas-corn-price-slips-0-4-as-compound-feed-prices-hold-steady-in-late-november"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Tradings e Visão do Trader (Basis, Spreads & CBOT)",
+          "direction": "Operar a ponta vendedora em Chicago devido à realização de lucros e pressão do dólar, mantendo arbitragens de basis ativas no Brasil. O dólar em 5 altas seguidas é o principal vetor de risco para posições direcionais.",
+          "reference_links": [
+            {
+              "label": "Soja perde força em Chicago com queda do farelo e realização de lucros — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/soja-perde-forca-em-chicago-com-queda-do-farelo-e-realizacao-de-lucros_521940.html"
+            },
+            {
+              "label": "First Thing Today | Strong dollar and crude retreat pressure grains overnight — Pro Farmer",
+              "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-strong-dollar-and-crude-retreat-pressure-grains-overnight"
+            },
+            {
+              "label": "Soja e milho operam em queda na bolsa de Chicago — Globo Rural",
+              "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-e-milho-operam-em-queda-na-bolsa-de-chicago.ghtml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🌽🌾 Complexo Milho, Sorgo, Trigo e Coprodutos (Etanol e DDG/DDGS) — Milho opera misto entre B3 e CBOT com dólar forte",
+      "market_bias": "Viés neutro para o complexo milho e trigo, com atenção à pressão da alta oferta americana e ao câmbio.",
+      "executive_summary": "Os contratos futuros de milho na CBOT registraram alta de +0,23% a US$ 4,5001/bu, impulsionando três altas seguidas, embora a oferta elevada nos Estados Unidos continue a pressionar o cereal <a href=\"https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>. No mercado brasileiro, a B3 fechou em baixa de -0,56% no 1º vencimento a R$ 69,61/sc, enquanto o físico em Campinas permaneceu estável a R$ 68,00/sc. O trigo apresentou preços firmes em algumas praças, como em Ponta Grossa-PR a R$ 1.560,00/t, sustentado pela escassez de grãos com qualidade para moagem no Sul, onde o tipo 1 atinge indicações de até R$ 1.700,00/t <a href=\"https://www.agrolink.com.br/noticias/trigo-tipo-1-tem-cotacao-de-ate-r--1-700-por-tonelada-no-pr_521922.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>. O avanço do dólar PTAX em +1,55% para R$ 5,6934 adiciona complexidade à formação de preços de exportação e custos de importação <a href=\"https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>.",
+      "news_sources": [
+        {
+          "headline": "Dólar forte pressiona trigo e soja em Chicago — Agrolink (04/12 07:57)",
+          "url": "https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html"
+        },
+        {
+          "headline": "Safra de trigo regista qualidade variável no RS — Agrolink (04/12 11:03)",
+          "url": "https://www.agrolink.com.br/noticias/safra-de-trigo-regista-qualidade-variavel-no-rs_521933.html"
+        },
+        {
+          "headline": "Frango perde valor e mercado de ovos dá sinais de reação em dezembro — Canal Rural (04/12 08:24)",
+          "url": "https://www.canalrural.com.br/aves-e-suinos/frango-perde-valor-e-mercado-de-ovos-da-sinais-de-reacao-em-dezembro/"
+        },
+        {
+          "headline": "Trigo tipo 1 tem cotação de até R$ 1.700 por tonelada no PR — Agrolink (04/12 07:31)",
+          "url": "https://www.agrolink.com.br/noticias/trigo-tipo-1-tem-cotacao-de-ate-r--1-700-por-tonelada-no-pr_521922.html"
+        },
+        {
+          "headline": "Soja e milho operam em queda na bolsa de Chicago — Globo Rural (04/12 15:01)",
+          "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-e-milho-operam-em-queda-na-bolsa-de-chicago.ghtml"
+        },
+        {
+          "headline": "Falta de chuva ameaça lavouras de milho em áreas do RS — Agrolink (04/12 11:58)",
+          "url": "https://www.agrolink.com.br/noticias/falta-de-chuva-ameaca-lavouras-de-milho-em-areas-do-rs_521938.html"
+        },
+        {
+          "headline": "Preços dos ovos mostram sinais de recuperação no início de dezembro — Globo Rural (04/12 12:48)",
+          "url": "https://globorural.globo.com/pecuaria/aves/noticia/2026/12/precos-dos-ovos-mostram-sinais-de-recuperacao-no-inicio-de-dezembro.ghtml"
+        },
+        {
+          "headline": "Preços da carne de frango caíram em novembro, com demanda mais fraca e oferta maior — Globo Rural (04/12 12:18)",
+          "url": "https://globorural.globo.com/pecuaria/aves/noticia/2026/12/precos-da-carne-de-frango-cairam-em-novembro-com-demanda-mais-fraca-e-oferta-maior.ghtml"
+        },
+        {
+          "headline": "Índice da FAO de preços de alimentos recua 1,3% em novembro com milho e açúcar — Money Times Agro (04/12 10:57)",
+          "url": "https://www.moneytimes.com.br/indice-da-fao-de-precos-de-alimentos-recua-13-em-novembro-com-milho-e-acucar-pads/"
+        },
+        {
+          "headline": "First Thing Today | Strong dollar and crude retreat pressure grains overnight — Pro Farmer (04/12 09:10)",
+          "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-strong-dollar-and-crude-retreat-pressure-grains-overnight"
+        }
+      ],
+      "strategic_directions_by_elo": [
+        {
+          "elo": "Elo: Produtores de Milho, Sorgo e Trigo",
+          "direction": "Produtores no Rio Grande do Sul acompanham a colheita do trigo alcançando 97% da área, com impactos de chuvas e geadas na qualidade, e o plantio de milho atingindo 88% com desafios de estresse hídrico [N18, N21]. Monitore as condições de umidade e a qualidade comercial dos lotes colhidos antes de definir novas fixações.",
+          "reference_links": [
+            {
+              "label": "Safra de trigo regista qualidade variável no RS — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/safra-de-trigo-regista-qualidade-variavel-no-rs_521933.html"
+            },
+            {
+              "label": "Falta de chuva ameaça lavouras de milho em áreas do RS — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/falta-de-chuva-ameaca-lavouras-de-milho-em-areas-do-rs_521938.html"
+            },
+            {
+              "label": "Cotação verificada: Milho CBOT — BCR – Bolsa de Comercio de Rosario (03/12)",
+              "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Cooperativas e Sementeiras",
+          "direction": "Cooperativas devem gerenciar a recepção de milho e trigo avaliando a variação de qualidade e os desafios fitossanitários, como a incidência de cigarrinhas no milho gaúcho <a href=\"https://www.agrolink.com.br/noticias/falta-de-chuva-ameaca-lavouras-de-milho-em-areas-do-rs_521938.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>. A disponibilidade de trigo tipo 1 restrita no Paraná exige atenção redobrada na classificação dos grãos <a href=\"https://www.agrolink.com.br/noticias/trigo-tipo-1-tem-cotacao-de-ate-r--1-700-por-tonelada-no-pr_521922.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>.",
+          "reference_links": [
+            {
+              "label": "Trigo tipo 1 tem cotação de até R$ 1.700 por tonelada no PR — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/trigo-tipo-1-tem-cotacao-de-ate-r--1-700-por-tonelada-no-pr_521922.html"
+            },
+            {
+              "label": "Falta de chuva ameaça lavouras de milho em áreas do RS — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/falta-de-chuva-ameaca-lavouras-de-milho-em-areas-do-rs_521938.html"
+            },
+            {
+              "label": "Cotação verificada: Milho CBOT — BCR – Bolsa de Comercio de Rosario (03/12)",
+              "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Moinhos, Granjas (Frango, Ovos, Suínos) e Confinamentos",
+          "direction": "Moinhos enfrentam escassez de trigo com qualidade para moagem no Sul, com indicações de R$ 1.600,00 a R$ 1.700,00/t no Paraná <a href=\"https://www.agrolink.com.br/noticias/trigo-tipo-1-tem-cotacao-de-ate-r--1-700-por-tonelada-no-pr_521922.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>. No setor de proteínas, a queda nos preços do frango em novembro por demanda fraca contrasta com sinais de reação no mercado de ovos [N19, N23].",
+          "reference_links": [
+            {
+              "label": "Frango perde valor e mercado de ovos dá sinais de reação em dezembro — Canal Rural",
+              "url": "https://www.canalrural.com.br/aves-e-suinos/frango-perde-valor-e-mercado-de-ovos-da-sinais-de-reacao-em-dezembro/"
+            },
+            {
+              "label": "Trigo tipo 1 tem cotação de até R$ 1.700 por tonelada no PR — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/trigo-tipo-1-tem-cotacao-de-ate-r--1-700-por-tonelada-no-pr_521922.html"
+            },
+            {
+              "label": "Preços da carne de frango caíram em novembro, com demanda mais fraca e oferta maior — Globo Rural",
+              "url": "https://globorural.globo.com/pecuaria/aves/noticia/2026/12/precos-da-carne-de-frango-cairam-em-novembro-com-demanda-mais-fraca-e-oferta-maior.ghtml"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Tradings e Visão do Trader (B3 vs. CBOT)",
+          "direction": "A alta do dólar PTAX para R$ 5,6934 e o avanço da CBOT para US$ 4,5001/bu contrastam com a queda nos vencimentos da B3, criando oportunidades em arbitragens de basis e operações cambiais <a href=\"https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>. Atente ao fluxo de exportação e à pressão da oferta norte-americana <a href=\"https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>.",
+          "reference_links": [
+            {
+              "label": "Dólar forte pressiona trigo e soja em Chicago — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html"
+            },
+            {
+              "label": "Cotação verificada: Milho CBOT — BCR – Bolsa de Comercio de Rosario (03/12)",
+              "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1"
+            },
+            {
+              "label": "Cotação verificada: Milho Campinas-SP — Canal Rural (03/12)",
+              "url": "https://www.canalrural.com.br/cotacoes/milho/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "☁️ Complexo Algodão e Coprodutos (Pluma, Caroço e Farelo) — Algodão avança em Mato Grosso e liquidação judicial movimenta setor",
+      "market_bias": "Viés de alta sustentado pela sequência positiva da pluma e pelo câmbio, com atenção à liquidação de ativos do Grupo Pupin.",
+      "executive_summary": "O mercado de algodão em pluma em Rondonópolis-MT atingiu 417,00 ¢R$/lb, acumulando alta de +2,96% na semana e registrando 3 altas seguidas. No coproduto, o caroço de algodão em Mato Grosso marcou R$ 715,91/t, enquanto no Oeste da Bahia atingiu R$ 953,33/t, gerando um spread de R$ 237,42/t. O cenário macroeconômico contou com o dólar PTAX a R$ 5,6934, com alta diária de +1,55% e 5 altas seguidas. No noticiário, a Justiça de Mato Grosso determinou a apreensão de bens e a liquidação da massa falida do Grupo Pupin [N26, N27], ex-rei do algodão, acumulando dívidas de R$ 7,27 bilhões. Além disso, discussões técnicas apontam que a densidade de plantio adequada é fundamental para evitar comprometer a produtividade <a href=\"https://www.agrolink.com.br/noticias/algodao--mais-plantas-nem-sempre-significam-maior-producao_521913.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>, e Nova York registrou variações nos contratos futuros de commodities <a href=\"https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">[Globo Rural]</a>.",
+      "news_sources": [
+        {
+          "headline": "Algodão: mais plantas nem sempre significam maior produção — Agrolink (04/12 05:54)",
+          "url": "https://www.agrolink.com.br/noticias/algodao--mais-plantas-nem-sempre-significam-maior-producao_521913.html"
+        },
+        {
+          "headline": "Justiça determina apreensão de bens do Grupo Pupin, ex-rei do algodão — Globo Rural (03/12 23:16)",
+          "url": "https://globorural.globo.com/agricultura/algodao/noticia/2026/12/justica-determina-apreensao-de-bens-do-grupo-pupin-ex-rei-do-algodao.ghtml"
+        },
+        {
+          "headline": "Justiça manda arrecadar patrimônio de ex-rei do algodão – e autoriza até uso de força policial — AgFeed (03/12 19:16)",
+          "url": "https://agfeed.com.br/negocios/justica-manda-arrecadar-patrimonio-de-ex-rei-do-algodao-e-autoriza-ate-uso-de-forca-policial"
+        },
+        {
+          "headline": "Café e açúcar recuam em Nova York com alta na produção e estoques — Globo Rural (04/12 14:03)",
+          "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml"
+        }
+      ],
+      "strategic_directions_by_elo": [
+        {
+          "elo": "Elo: Produtores Rurais (Cotonicultores)",
+          "direction": "Devem atentar para a correta definição da densidade de plantio e população adequada de plantas por hectare, considerando fertilidade e janela de semeadura para evitar perdas de produtividade <a href=\"https://www.agrolink.com.br/noticias/algodao--mais-plantas-nem-sempre-significam-maior-producao_521913.html\" target=\"_blank\" rel=\"noopener noreferrer\">[Agrolink]</a>. Acompanhe também os desdobramentos judiciais e de mercado no estado de Mato Grosso [N26, N27].",
+          "reference_links": [
+            {
+              "label": "Algodão: mais plantas nem sempre significam maior produção — Agrolink",
+              "url": "https://www.agrolink.com.br/noticias/algodao--mais-plantas-nem-sempre-significam-maior-producao_521913.html"
+            },
+            {
+              "label": "Justiça determina apreensão de bens do Grupo Pupin, ex-rei do algodão — Globo Rural",
+              "url": "https://globorural.globo.com/agricultura/algodao/noticia/2026/12/justica-determina-apreensao-de-bens-do-grupo-pupin-ex-rei-do-algodao.ghtml"
+            },
+            {
+              "label": "Justiça manda arrecadar patrimônio de ex-rei do algodão – e autoriza até uso de força policial — AgFeed",
+              "url": "https://agfeed.com.br/negocios/justica-manda-arrecadar-patrimonio-de-ex-rei-do-algodao-e-autoriza-ate-uso-de-forca-policial"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Algodoeiras e Cooperativas",
+          "direction": "Monitorar a oferta de caroço de algodão na região de Mato Grosso (R$ 715,91/t) e Oeste da Bahia (R$ 953,33/t) frente ao spread logístico e produtivo de R$ 237,42/t. Atentar para o cenário de liquidação de ativos do Grupo Pupin que impacta o ambiente de negócios regional [N26, N27].",
+          "reference_links": [
+            {
+              "label": "Justiça determina apreensão de bens do Grupo Pupin, ex-rei do algodão — Globo Rural",
+              "url": "https://globorural.globo.com/agricultura/algodao/noticia/2026/12/justica-determina-apreensao-de-bens-do-grupo-pupin-ex-rei-do-algodao.ghtml"
+            },
+            {
+              "label": "Justiça manda arrecadar patrimônio de ex-rei do algodão – e autoriza até uso de força policial — AgFeed",
+              "url": "https://agfeed.com.br/negocios/justica-manda-arrecadar-patrimonio-de-ex-rei-do-algodao-e-autoriza-ate-uso-de-forca-policial"
+            },
+            {
+              "label": "Cotação verificada: Algodão pluma MT — Canal Rural (03/12)",
+              "url": "https://www.canalrural.com.br/cotacoes/algodao/"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Indústrias e Confinamentos (Caroço e Farelo de Algodão)",
+          "direction": "Aproveitar a estabilidade de preços em algumas praças do caroço de algodão para fechar insumos de alimentação animal. Avaliar a paridade dos coprodutos em relação aos preços do complexo e o impacto cambial na formação de custos <a href=\"https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">[Globo Rural]</a>.",
+          "reference_links": [
+            {
+              "label": "Café e açúcar recuam em Nova York com alta na produção e estoques — Globo Rural",
+              "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml"
+            },
+            {
+              "label": "Cotação verificada: Algodão pluma MT — Canal Rural (03/12)",
+              "url": "https://www.canalrural.com.br/cotacoes/algodao/"
+            },
+            {
+              "label": "Cotação verificada: Caroço de Algodão MT — Agrolink (04/12)",
+              "url": "https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Tradings e Visão do Trader (ICE NY & Câmbio)",
+          "direction": "Operar com cautela diante da variação do dólar PTAX a R$ 5,6934, que registrou 5 altas seguidas e alta diária de +1,55%. Acompanhar o comportamento dos contratos futuros de algodão em Nova York, que operam em baixa cotados a 88,06 centavos de dólar a libra-peso para março de 2027 <a href=\"https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">[Globo Rural]</a>.",
+          "reference_links": [
+            {
+              "label": "Café e açúcar recuam em Nova York com alta na produção e estoques — Globo Rural",
+              "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml"
+            },
+            {
+              "label": "Cotação verificada: Algodão pluma MT — Canal Rural (03/12)",
+              "url": "https://www.canalrural.com.br/cotacoes/algodao/"
+            },
+            {
+              "label": "Cotação verificada: Caroço de Algodão MT — Agrolink (04/12)",
+              "url": "https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "☕🐂 Complexo Café (Arábica &amp; Robusta) e Pecuária — Café reage com incerteza na safra 2027/28; Boi gordo futuro perde força",
+      "market_bias": "Atenção à divergência entre mercado físico e futuro em ambos os complexos, com prêmios de risco sendo reavaliados.",
+      "executive_summary": "O mercado de café reage à primeira estimativa da StoneX para a safra 2027/28, que aponta recuo de 7,6% na produção total brasileira, com o arábica caindo 13,7% <a href=\"https://globorural.globo.com/agricultura/cafe/noticia/2026/12/producao-de-cafe-do-brasil-deve-recuar-76percent-na-safra-202728-aponta-stonex.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">[Globo Rural]</a>. Apesar da pressão de estoques em Nova York <a href=\"https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml\" target=\"_blank\" rel=\"noopener noreferrer\">[Globo Rural]</a>, a incerteza sobre a oferta futura sustenta os preços, com o arábica na B3 subindo 2,21% no dia [N30, N31]. No setor pecuário, o boi gordo na B3 acumula duas quedas seguidas, fechando a R$ 401,35/@, enquanto o físico em São Paulo permanece estável em R$ 400,00/@ [N32, N33]. A expectativa de alta para o futuro diminui, refletindo ajustes de posições, embora a oferta restrita de gado continue sendo um fator estrutural de suporte [N34, N36].",
+      "news_sources": [
+        {
+          "headline": "Produção de café do Brasil deve recuar 7,6% na safra 2027/28, aponta StoneX — Globo Rural (04/12 13:06)",
+          "url": "https://globorural.globo.com/agricultura/cafe/noticia/2026/12/producao-de-cafe-do-brasil-deve-recuar-76percent-na-safra-202728-aponta-stonex.ghtml"
+        },
+        {
+          "headline": "Arroba do boi gordo perde força no mercado futuro e negócios desaceleram — Canal Rural (04/12 09:57)",
+          "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-forca-no-mercado-futuro-e-negocios-desaceleram/"
+        },
+        {
+          "headline": "Mesmo com boa safra de café no Vietnã, mercado vê incertezas com a produção no Brasil — Globo Rural (03/12 17:49)",
+          "url": "https://globorural.globo.com/agricultura/cafe/noticia/2026/12/mesmo-com-boa-safra-de-cafe-no-vietna-mercado-ve-incertezas-com-a-producao-no-brasil.ghtml"
+        },
+        {
+          "headline": "Café avança em Nova York em meio a dúvidas sobre oferta no longo prazo — Globo Rural (03/12 19:45)",
+          "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-avanca-em-nova-york-em-meio-a-duvidas-sobre-oferta-no-longo-prazo.ghtml"
+        },
+        {
+          "headline": "Café e açúcar recuam em Nova York com alta na produção e estoques — Globo Rural (04/12 14:03)",
+          "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml"
+        },
+        {
+          "headline": "Futuro do boi gordo cai e físico segue firme no início de dezembro — Farmnews (04/12 09:37)",
+          "url": "https://www.farmnews.com.br/mercado/futuro-do-boi-gordo-cai-e-fisico-segue-firme-no-inicio-de-dezembro/"
+        },
+        {
+          "headline": "Preço futuro do boi gordo para dezembro cai e se aproxima do físico — Farmnews (03/12 17:29)",
+          "url": "https://www.farmnews.com.br/mercado/preco-futuro-do-boi-gordo-para-dezembro-cai-e-se-aproxima-do-fisico/"
+        },
+        {
+          "headline": "Futuro do boi gordo: expectativa de alta para dezembro diminui — Farmnews (03/12 07:49)",
+          "url": "https://www.farmnews.com.br/mercado/futuro-do-boi-gordo-expectativa-de-alta-para-dezembro-diminui/"
+        },
+        {
+          "headline": "Projected Cattle Finishing Breakeven Prices for 2027 — farmdoc daily (Univ. de Illinois) (04/12 12:39)",
+          "url": "https://farmdocdaily.illinois.edu/2026/12/projected-cattle-finishing-breakeven-prices-for-2027.html"
+        },
+        {
+          "headline": "Tight U.S. Cattle Supplies to Keep Beef Prices High Through 2027 — Pro Farmer (03/12 18:01)",
+          "url": "https://www.profarmer.com/news/tight-u-s-cattle-supplies-keep-beef-prices-high-through-2027"
+        }
+      ],
+      "strategic_directions_by_elo": [
+        {
+          "elo": "Elo: Cafeicultores (Matas de Minas, Cerrado e Sul de Minas)",
+          "direction": "Focar na gestão de margens diante da volatilidade. A projeção de safra menor para 2027/28 oferece oportunidade de fixação em picos de preço, apesar da pressão de curto prazo em NY.",
+          "reference_links": [
+            {
+              "label": "Produção de café do Brasil deve recuar 7,6% na safra 2027/28, aponta StoneX — Globo Rural",
+              "url": "https://globorural.globo.com/agricultura/cafe/noticia/2026/12/producao-de-cafe-do-brasil-deve-recuar-76percent-na-safra-202728-aponta-stonex.ghtml"
+            },
+            {
+              "label": "Café e açúcar recuam em Nova York com alta na produção e estoques — Globo Rural",
+              "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-acucar-recuam-em-nova-york-com-alta-na-producao-e-estoques.ghtml"
+            },
+            {
+              "label": "Cotação verificada: Café Arábica B3 — B3 Agro (03/12)",
+              "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Cooperativas de Café e Exportadores",
+          "direction": "Monitorar o diferencial de base entre as regiões, dado o spread de R$ 100,00/sc entre Sul de Minas e Manhuaçu. A incerteza produtiva exige cautela na originação.",
+          "reference_links": [
+            {
+              "label": "Mesmo com boa safra de café no Vietnã, mercado vê incertezas com a produção no Brasil — Globo Rural",
+              "url": "https://globorural.globo.com/agricultura/cafe/noticia/2026/12/mesmo-com-boa-safra-de-cafe-no-vietna-mercado-ve-incertezas-com-a-producao-no-brasil.ghtml"
+            },
+            {
+              "label": "Cotação verificada: Café Arábica B3 — B3 Agro (03/12)",
+              "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/"
+            },
+            {
+              "label": "Cotação verificada: Café Conilon B3 — B3 Agro (03/12)",
+              "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Pecuaristas e Confinamentos",
+          "direction": "O mercado físico segue firme em R$ 400,00/@, mas o futuro sinaliza arrefecimento. Com projeções de perdas no confinamento para 2027, a estratégia deve priorizar o controle de custos.",
+          "reference_links": [
+            {
+              "label": "Futuro do boi gordo cai e físico segue firme no início de dezembro — Farmnews",
+              "url": "https://www.farmnews.com.br/mercado/futuro-do-boi-gordo-cai-e-fisico-segue-firme-no-inicio-de-dezembro/"
+            },
+            {
+              "label": "Projected Cattle Finishing Breakeven Prices for 2027 — farmdoc daily (Univ. de Illinois)",
+              "url": "https://farmdocdaily.illinois.edu/2026/12/projected-cattle-finishing-breakeven-prices-for-2027.html"
+            },
+            {
+              "label": "Cotação verificada: Café Arábica B3 — B3 Agro (03/12)",
+              "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/"
+            }
+          ]
+        },
+        {
+          "elo": "Elo: Tradings, Frigoríficos e Trader (B3 Boi & ICE Café)",
+          "direction": "Arbitragem entre físico e futuro na B3 está sob pressão com a queda do contrato de dezembro. A oferta restrita de gado limita o espaço para quedas acentuadas no físico.",
+          "reference_links": [
+            {
+              "label": "Preço futuro do boi gordo para dezembro cai e se aproxima do físico — Farmnews",
+              "url": "https://www.farmnews.com.br/mercado/preco-futuro-do-boi-gordo-para-dezembro-cai-e-se-aproxima-do-fisico/"
+            },
+            {
+              "label": "Tight U.S. Cattle Supplies to Keep Beef Prices High Through 2027 — Pro Farmer",
+              "url": "https://www.profarmer.com/news/tight-u-s-cattle-supplies-keep-beef-prices-high-through-2027"
+            },
+            {
+              "label": "Cotação verificada: Café Arábica B3 — B3 Agro (03/12)",
+              "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekly_evolution_wtd": {
+    "period_start": "29/11/2026",
+    "period_end": "04/12/2026",
+    "period_current": "Semana corrente (WTD — domingo 29/11 a sexta-feira 04/12)",
+    "assets": [
+      {
+        "asset": "Dólar PTAX (USD/BRL)",
+        "unit": "R$",
+        "sunday_open_ref": 5.543,
+        "current_value": 5.6934,
+        "weekly_change_pct": 2.71,
+        "weekly_driver": "O dólar PTAX subiu 2,71% na semana, refletindo o prêmio de risco fiscal."
+      },
+      {
+        "asset": "Petróleo WTI",
+        "unit": "US$/bbl",
+        "sunday_open_ref": 83.44,
+        "current_value": 86.72,
+        "weekly_change_pct": 3.93,
+        "weekly_driver": "O petróleo WTI avançou 3,93% no período."
+      },
+      {
+        "asset": "Soja Paranaguá-PR",
+        "unit": "R$/sc",
+        "sunday_open_ref": 170.0,
+        "current_value": 167.0,
+        "weekly_change_pct": -1.76,
+        "weekly_driver": "A variação semanal de -1,76% reflete a pressão vendedora e o ajuste de preços nos portos."
+      },
+      {
+        "asset": "Soja CBOT",
+        "unit": "US$/bu",
+        "sunday_open_ref": 12.6628,
+        "current_value": 12.6201,
+        "weekly_change_pct": -0.34,
+        "weekly_driver": "A queda de 0,34% na semana é resultado da realização de lucros e do fortalecimento do dólar."
+      },
+      {
+        "asset": "Milho Campinas-SP",
+        "unit": "R$/sc",
+        "sunday_open_ref": 68.5,
+        "current_value": 68.0,
+        "weekly_change_pct": -0.73,
+        "weekly_driver": "A variação semanal foi de -0,73% (−R$ 0,50/sc), refletindo a estabilidade recente no mercado físico de Campinas."
+      },
+      {
+        "asset": "Trigo Ponta Grossa-PR",
+        "unit": "R$/t",
+        "sunday_open_ref": 1560.0,
+        "current_value": 1560.0,
+        "weekly_change_pct": 0.0,
+        "weekly_driver": "A variação semanal foi de 0,00% (R$ 0,00/t), mantendo os preços firmes em Ponta Grossa."
+      },
+      {
+        "asset": "Algodão pluma MT",
+        "unit": "¢R$/lb",
+        "sunday_open_ref": 405.0,
+        "current_value": 417.0,
+        "weekly_change_pct": 2.96,
+        "weekly_driver": "A variação semanal foi de +2,96% (+12,00 ¢R$/lb), impulsionada pela firmeza nas cotações e pelo câmbio."
+      },
+      {
+        "asset": "Café Sul de Minas",
+        "unit": "R$/sc",
+        "sunday_open_ref": 1810.0,
+        "current_value": 1760.0,
+        "weekly_change_pct": -2.76,
+        "weekly_driver": "Queda de 2,76% reflete ajuste de prêmios e pressão de estoques."
+      },
+      {
+        "asset": "Boi gordo SP",
+        "unit": "R$/@",
+        "sunday_open_ref": 400.0,
+        "current_value": 400.0,
+        "weekly_change_pct": 0.0,
+        "weekly_driver": "Estabilidade de 0,00% demonstra resiliência do físico frente ao futuro."
+      }
+    ]
+  },
+  "monthly_evolution_mtd": {
+    "month_start": "2026-12-01",
+    "current_date": "2026-12-04",
+    "days_elapsed": 21,
+    "daily_dates": [
+      "05/11",
+      "06/11",
+      "09/11",
+      "10/11",
+      "11/11",
+      "12/11",
+      "13/11",
+      "16/11",
+      "17/11",
+      "18/11",
+      "19/11",
+      "23/11",
+      "24/11",
+      "25/11",
+      "26/11",
+      "27/11",
+      "30/11",
+      "01/12",
+      "02/12",
+      "03/12",
+      "04/12"
+    ],
+    "assets": [
+      {
+        "asset": "Dólar PTAX (USD/BRL)",
+        "unit": "R$",
+        "month_open_value": 5.5501,
+        "mid_month_10_oct": 5.8889,
+        "current_value": 5.6934,
+        "mtd_change_pct": 2.58,
+        "monthly_narrative": "O dólar PTAX acumula alta de 2,58% no mês, impulsionado pela sequência de 5 altas.",
+        "daily_history": [
+          5.4621,
+          5.5013,
+          5.5146,
+          5.584,
+          5.5606,
+          5.6143,
+          5.6518,
+          5.7324,
+          5.7851,
+          5.8102,
+          5.8889,
+          5.9708,
+          5.8573,
+          5.8825,
+          5.7446,
+          5.543,
+          5.5501,
+          5.5686,
+          5.5912,
+          5.6065,
+          5.6934
+        ]
+      },
+      {
+        "asset": "Petróleo WTI",
+        "unit": "US$/bbl",
+        "month_open_value": 82.77,
+        "mid_month_10_oct": 86.78,
+        "current_value": 86.72,
+        "mtd_change_pct": 4.77,
+        "monthly_narrative": "O petróleo WTI subiu 4,77% desde o início de dezembro.",
+        "daily_history": [
+          94.05,
+          94.37,
+          90.4,
+          89.62,
+          89.62,
+          92.3,
+          91.96,
+          89.24,
+          89.53,
+          86.81,
+          86.78,
+          81.42,
+          82.24,
+          84.02,
+          84.02,
+          83.44,
+          82.77,
+          86.72,
+          86.72,
+          86.72,
+          null
+        ]
+      },
+      {
+        "asset": "Soja Paranaguá-PR",
+        "unit": "R$/sc",
+        "month_open_value": 168.0,
+        "mid_month_10_oct": 170.0,
+        "current_value": 167.0,
+        "mtd_change_pct": -0.6,
+        "monthly_narrative": "O acumulado de -0,60% no mês indica uma acomodação dos preços físicos após picos anteriores.",
+        "daily_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          169.0,
+          169.0,
+          170.0,
+          170.0,
+          172.0,
+          173.0,
+          171.0,
+          170.0,
+          168.0,
+          168.0,
+          167.0,
+          167.0,
+          167.0
+        ]
+      },
+      {
+        "asset": "Soja Uberlândia-MG",
+        "unit": "R$/sc",
+        "month_open_value": 158.0,
+        "mid_month_10_oct": 156.5,
+        "current_value": 155.0,
+        "mtd_change_pct": -1.9,
+        "monthly_narrative": "A queda de 1,90% no mês reflete a pressão sazonal, apesar da reação pontual de alta nos últimos dois pregões.",
+        "daily_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          156.0,
+          156.5,
+          156.5,
+          159.0,
+          160.0,
+          160.0,
+          159.0,
+          158.0,
+          158.0,
+          152.5,
+          154.0,
+          155.0
+        ]
+      },
+      {
+        "asset": "Milho Campinas-SP",
+        "unit": "R$/sc",
+        "month_open_value": 68.5,
+        "mid_month_10_oct": 68.0,
+        "current_value": 68.0,
+        "mtd_change_pct": -0.73,
+        "monthly_narrative": "No acumulado do mês, o indicador registra queda de -0,73% (−R$ 0,50/sc) desde 30/11.",
+        "daily_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          67.5,
+          67.5,
+          68.0,
+          68.0,
+          68.5,
+          68.5,
+          68.5,
+          68.5,
+          68.5,
+          68.5,
+          68.0,
+          68.0,
+          68.0
+        ]
+      },
+      {
+        "asset": "Trigo Ponta Grossa-PR",
+        "unit": "R$/t",
+        "month_open_value": 1560.0,
+        "mid_month_10_oct": 1560.0,
+        "current_value": 1560.0,
+        "mtd_change_pct": 0.0,
+        "monthly_narrative": "O acumulado do mês apresenta variação de 0,00% (R$ 0,00/t), sustentado pela escassez de produto de qualidade.",
+        "daily_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1550.0,
+          1550.0,
+          1560.0,
+          1560.0,
+          1560.0,
+          1560.0,
+          1560.0,
+          1560.0,
+          1560.0,
+          1560.0,
+          1560.0,
+          1560.0,
+          1560.0
+        ]
+      },
+      {
+        "asset": "Café Manhuaçu-MG (Matas de Minas)",
+        "unit": "R$/sc",
+        "month_open_value": 1659.0,
+        "mid_month_10_oct": 1678.0,
+        "current_value": 1660.0,
+        "mtd_change_pct": 0.06,
+        "monthly_narrative": "Alta de 0,06% mantém o preço em patamar de suporte.",
+        "daily_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1688.0,
+          1678.0,
+          1704.0,
+          1694.0,
+          1643.0,
+          1662.0,
+          1659.0,
+          1659.0,
+          1618.0,
+          1599.0,
+          1613.0,
+          1660.0
+        ]
+      },
+      {
+        "asset": "Boi gordo SP",
+        "unit": "R$/@",
+        "month_open_value": 400.0,
+        "mid_month_10_oct": 395.0,
+        "current_value": 400.0,
+        "mtd_change_pct": 0.0,
+        "monthly_narrative": "Estabilidade de 0,00% sustenta o patamar nominal recorde.",
+        "daily_history": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          395.0,
+          395.0,
+          395.0,
+          395.0,
+          395.0,
+          395.0,
+          395.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0,
+          400.0
+        ]
+      }
+    ]
+  },
+  "audit_panel_projections": [
+    {
+      "commodity": "Dólar PTAX (USD/BRL)",
+      "current_base": "R$ 5,6934 (Banco Central do Brasil, 04/12) · Track record: 2/7 bandas acertadas (28,6%)",
+      "short_term_target_23_oct": "R$ 5,6101 – R$ 5,9509 até 11/12 (banda ±1,0σ, viés de alta) · Última aferição (04/12): 5,6934 ❌ fora da banda 5,3023–5,6256",
+      "end_of_month_30_oct": {
+        "base_case": "R$ 5,8456 (30/12)",
+        "bull_case": "R$ 6,1622 (+1,0σ)",
+        "bear_case": "R$ 5,5452 (−1,0σ)"
+      },
+      "audit_trigger": "Definição clara da agenda de ajuste fiscal pode reverter a pressão sobre o dólar. | Método: banda de volatilidade (σ diário 1,32%, 52 pregões no histórico)."
+    },
+    {
+      "commodity": "Petróleo WTI",
+      "current_base": "US$ 86,72/bbl (FRED (Fed de St. Louis), 01/12) · Track record em formação (1ª aferição em 02/12)",
+      "short_term_target_23_oct": "US$ 78,72/bbl – US$ 95,54/bbl até 11/12 (banda ±1,0σ)",
+      "end_of_month_30_oct": {
+        "base_case": "US$ 86,72/bbl (30/12)",
+        "bull_case": "US$ 100,68/bbl (+1,0σ)",
+        "bear_case": "US$ 74,70/bbl (−1,0σ)"
+      },
+      "audit_trigger": "Mudanças bruscas na política monetária dos EUA alterariam o fluxo de capital e a demanda por energia. | Método: banda de volatilidade (σ diário 3,42%, 68 pregões no histórico)."
+    },
+    {
+      "commodity": "Soja Paranaguá-PR",
+      "current_base": "R$ 167,00/sc (Canal Rural, 03/12) · Track record: 1/2 bandas acertadas (50,0%)",
+      "short_term_target_23_oct": "R$ 163,69/sc – R$ 170,38/sc até 11/12 (banda ±1,0σ) · Última aferição (03/12): 167,00 ✅ dentro da banda 164,01–178,29",
+      "end_of_month_30_oct": {
+        "base_case": "R$ 167,00/sc (30/12)",
+        "bull_case": "R$ 172,73/sc (+1,0σ)",
+        "bear_case": "R$ 161,46/sc (−1,0σ)"
+      },
+      "audit_trigger": "Uma reversão na tendência de alta do dólar ou uma demanda inesperada para completar navios pode alterar o cenário de preços. | Método: banda de volatilidade (σ diário 0,82%, 10 pregões no histórico)."
+    },
+    {
+      "commodity": "Milho Campinas-SP",
+      "current_base": "R$ 68,00/sc (Canal Rural, 03/12) · Track record: 2/2 bandas acertadas (100,0%)",
+      "short_term_target_23_oct": "R$ 67,27/sc – R$ 68,74/sc até 11/12 (banda ±1,0σ) · Última aferição (03/12): 68,00 ✅ dentro da banda 67,71–69,30",
+      "end_of_month_30_oct": {
+        "base_case": "R$ 68,00/sc (30/12)",
+        "bull_case": "R$ 69,25/sc (+1,0σ)",
+        "bear_case": "R$ 66,77/sc (−1,0σ)"
+      },
+      "audit_trigger": "Mudanças abruptas no fluxo de escoamento interno ou oscilações severas no câmbio e na demanda das indústrias de ração. | Método: banda de volatilidade (σ diário 0,44%, 10 pregões no histórico)."
+    },
+    {
+      "commodity": "Trigo Ponta Grossa-PR",
+      "current_base": "R$ 1.560,00/t (Canal Rural, 03/12) · Track record em formação (1ª aferição em 10/12)",
+      "short_term_target_23_oct": "R$ 1.551,83/t – R$ 1.568,21/t até 11/12 (banda ±1,0σ)",
+      "end_of_month_30_oct": {
+        "base_case": "R$ 1.560,00/t (30/12)",
+        "bull_case": "R$ 1.573,85/t (+1,0σ)",
+        "bear_case": "R$ 1.546,27/t (−1,0σ)"
+      },
+      "audit_trigger": "Alterações drásticas na disponibilidade de trigo importado ou revisões na oferta de cereal com qualidade para moagem. | Método: banda de volatilidade (σ diário 0,21%, 10 pregões no histórico)."
+    },
+    {
+      "commodity": "Algodão pluma MT",
+      "current_base": "417,00 ¢R$/lb (Canal Rural, 03/12) · Track record em formação (1ª aferição em 10/12)",
+      "short_term_target_23_oct": "409,82 ¢R$/lb – 439,29 ¢R$/lb até 11/12 (banda ±1,0σ, viés de alta)",
+      "end_of_month_30_oct": {
+        "base_case": "429,36 ¢R$/lb (30/12)",
+        "bull_case": "455,20 ¢R$/lb (+1,0σ)",
+        "bear_case": "404,99 ¢R$/lb (−1,0σ)"
+      },
+      "audit_trigger": "Inversão na tendência de alta das cotações em Rondonópolis-MT e reversão no fluxo cambial do dólar PTAX. | Método: banda de volatilidade (σ diário 1,42%, 10 pregões no histórico)."
+    },
+    {
+      "commodity": "Café Sul de Minas",
+      "current_base": "R$ 1.760,00/sc (Canal Rural, 03/12) · Track record: 2/2 bandas acertadas (100,0%)",
+      "short_term_target_23_oct": "R$ 1.733,00/sc – R$ 1.843,56/sc até 11/12 (banda ±1,0σ, viés de alta) · Última aferição (03/12): 1.760,00 ✅ dentro da banda 1.751,44–1.912,09",
+      "end_of_month_30_oct": {
+        "base_case": "R$ 1.806,41/sc (30/12)",
+        "bull_case": "R$ 1.902,92/sc (+1,0σ)",
+        "bear_case": "R$ 1.714,79/sc (−1,0σ)"
+      },
+      "audit_trigger": "Mudança climática severa nas regiões produtoras de café. | Método: banda de volatilidade (σ diário 1,26%, 10 pregões no histórico)."
+    },
+    {
+      "commodity": "Boi gordo SP",
+      "current_base": "R$ 400,00/@ (Canal Rural, 03/12) · Track record: 0/2 bandas acertadas (0,0%)",
+      "short_term_target_23_oct": "R$ 395,91/@ – R$ 404,13/@ até 11/12 (banda ±1,0σ) · Última aferição (03/12): 400,00 ❌ fora da banda 393,45–399,69",
+      "end_of_month_30_oct": {
+        "base_case": "R$ 400,00/@ (30/12)",
+        "bull_case": "R$ 406,98/@ (+1,0σ)",
+        "bear_case": "R$ 393,14/@ (−1,0σ)"
+      },
+      "audit_trigger": "Alteração brusca na demanda por carne bovina ou aumento inesperado na oferta de gado. | Método: banda de volatilidade (σ diário 0,42%, 10 pregões no histórico)."
+    }
+  ],
+  "market_intelligence_pill": {
+    "title": "NDF e Gestão de Risco Cambial em Cenário de Alta Volatilidade",
+    "formula": "NDF (160 dias) = 5,6934 × (1 + 0,1375)^(106/252) ÷ [1 + 0,0480 × (160/360)] = R$ 5,8849",
+    "analysis": "O cálculo do NDF para 160 dias resulta em R$ 5,8849, refletindo o diferencial de taxas de juros entre a Selic de 13,75% a.a. e o cenário externo, ajustado pelo PTAX de R$ 5,6934. Em um ambiente de incerteza fiscal, o NDF atua como ferramenta crítica de hedge para travar custos e receitas, mitigando a volatilidade observada no mercado à vista. O spread entre o spot e o NDF representa o custo de carrego, fortemente influenciado pelo prêmio de risco país embutido na curva de juros. Com o PTAX acumulando 5 altas seguidas, a curva de NDF desloca-se para cima, exigindo que produtores e indústrias reavaliem suas estratégias de proteção e o risco de basis, garantindo que o travamento cambial esteja alinhado com a exposição real dos fluxos de caixa.",
+    "strategic_takeaway": "A alta do dólar exige cautela no travamento de custos. O NDF a R$ 5,8849 sinaliza a necessidade de proteção ativa contra a volatilidade cambial."
+  },
+  "audio_script": "Bom dia. Hoje é 04/12, são 13:17. Iniciamos o giro de mercado da Germinare Agro. O cenário macroeconômico é dominado pela pressão cambial. O dólar PTAX atingiu R$ 5,6934, uma alta de 1,55% no dia, acumulando 5 altas seguidas. Esse movimento reflete o prêmio de risco fiscal e a volatilidade global. Para operações de hedge, o NDF de 160 dias está calculado em R$ 5,8849. No setor de energia, o petróleo WTI subiu 4,77%, cotado a US$ 86,72 por barril. No complexo soja, Chicago opera sob pressão. O grão na CBOT recuou 0,88%, para US$ 12,6201 por bushel, com realização de lucros. No mercado físico, o porto de Paranaguá mantém estabilidade em R$ 167,00 por saca. A volatilidade cambial segue como o principal driver para as margens de exportação. Para o milho, temos um cenário misto. Na CBOT, o grão subiu 0,23%, chegando a US$ 4,5001 por bushel, acumulando 3 altas seguidas. Contudo, na B3, o primeiro vencimento recuou 0,56%, para R$ 69,61 por saca. No físico, Campinas segue estável em R$ 68,00 por saca. O trigo em Ponta Grossa mantém o patamar de R$ 1.560,00 por tonelada. O algodão em pluma, em Rondonópolis, segue com força, registrando 417,00 centavos de real por libra, uma alta de 0,48% e a terceira alta seguida. O setor monitora de perto a liquidação de ativos. No café, o tipo 6 bebida dura em Manhuaçu subiu 2,91%, para R$ 1.660,00 por saca, com 2 altas seguidas. O mercado físico no Sul de Minas permanece em R$ 1.760,00 por saca. Na pecuária, o boi gordo em São Paulo segue estável em R$ 400,00 por arroba, enquanto o futuro na B3 recuou 0,64%, para R$ 401,35 por arroba. Atenção redobrada aos prêmios de risco e à gestão de caixa neste ambiente de alta volatilidade. A mesa de operações segue monitorando os spreads e as oportunidades de arbitragem. Vamos às tabelas e ao painel.",
+  "ndf_parameters": {
+    "spot": 5.6934,
+    "di_aa": 13.75,
+    "cupom_aa": 4.8,
+    "du": 106,
+    "dc": 160,
+    "ndf": 5.8849,
+    "saca_usd": 27.82
+  },
+  "data_quality": {
+    "gerado_em": "2026-12-04T13:17-03:00",
+    "turno": "meio_dia",
+    "versao_agente": "1.0.0",
+    "modo_atualizacao": "completo",
+    "analise_gerada_em": "2026-12-04T13:17-03:00",
+    "cotacoes_atualizadas_em": "2026-12-04T13:17-03:00",
+    "indicadores": {
+      "total": 29,
+      "ok": 29,
+      "alerta": 0,
+      "desatualizado": 0,
+      "indisponivel": 0
+    },
+    "lista_indicadores": [
+      {
+        "id": "dolar_ptax",
+        "nome": "Dólar PTAX (venda) — Banco Central",
+        "nome_curto": "Dólar PTAX (USD/BRL)",
+        "bloco": "cambio_e_energia",
+        "status": "ok",
+        "valor": "R$ 5,6934",
+        "data": "2026-12-04",
+        "fonte": "Banco Central do Brasil",
+        "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Banco Central do Brasil",
+            "status": "ok",
+            "mensagem": "42 valor(es); último 5.6934 em 04/12/2026 · PTAX venda — boletim de fechamento 04/12/2026 13:09 (API olinda.bcb.gov.br)"
+          },
+          {
+            "fonte": "AwesomeAPI (checagem cruzada)",
+            "status": "erro",
+            "mensagem": "HTTP 429 em https://economia.awesomeapi.com.br/json/last/USD-BRL"
+          },
+          {
+            "fonte": "Yahoo Finance (checagem)",
+            "status": "inativa",
+            "mensagem": "fonte desativada na configuração"
+          }
+        ]
+      },
+      {
+        "id": "dolar_futuro_b3",
+        "nome": "Dólar Futuro B3 (DOL) — 1º vencimento",
+        "nome_curto": "Dólar Futuro B3",
+        "bloco": "cambio_e_energia",
+        "status": "ok",
+        "valor": "5.682,43 pts",
+        "data": "2026-12-03",
+        "fonte": "B3 Agro",
+        "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "B3 Agro",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 5682.433 em 03/12/2026 · DOLF27 · preço de ajuste (boletim oficial da B3)"
+          }
+        ]
+      },
+      {
+        "id": "selic_meta",
+        "nome": "Taxa Selic meta — Banco Central",
+        "nome_curto": "Selic meta",
+        "bloco": "cambio_e_energia",
+        "status": "ok",
+        "valor": "13,75% a.a.",
+        "data": "2026-12-04",
+        "fonte": "Banco Central do Brasil",
+        "url": "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Banco Central do Brasil",
+            "status": "ok",
+            "mensagem": "61 valor(es); último 13.75 em 04/12/2026 · SGS série 432 (API api.bcb.gov.br)"
+          }
+        ]
+      },
+      {
+        "id": "petroleo_wti",
+        "nome": "Petróleo WTI — spot Cushing (EIA)",
+        "nome_curto": "Petróleo WTI",
+        "bloco": "cambio_e_energia",
+        "status": "ok",
+        "valor": "US$ 86,72/bbl",
+        "data": "2026-12-01",
+        "fonte": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "FRED (Fed de St. Louis)",
+            "status": "ok",
+            "mensagem": "59 valor(es); último 86.72 em 01/12/2026 · CSV DCOILWTICO"
+          },
+          {
+            "fonte": "EIA (governo dos EUA)",
+            "status": "inativa",
+            "mensagem": "opcional — defina o secret EIA_API_KEY no GitHub para ativar"
+          }
+        ]
+      },
+      {
+        "id": "petroleo_brent",
+        "nome": "Petróleo Brent — spot Europa (EIA)",
+        "nome_curto": "Petróleo Brent",
+        "bloco": "cambio_e_energia",
+        "status": "ok",
+        "valor": "US$ 98,28/bbl",
+        "data": "2026-12-01",
+        "fonte": "FRED (Fed de St. Louis)",
+        "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "FRED (Fed de St. Louis)",
+            "status": "ok",
+            "mensagem": "60 valor(es); último 98.28 em 01/12/2026 · CSV DCOILBRENTEU"
+          },
+          {
+            "fonte": "EIA (governo dos EUA)",
+            "status": "inativa",
+            "mensagem": "opcional — defina o secret EIA_API_KEY no GitHub para ativar"
+          }
+        ]
+      },
+      {
+        "id": "soja_cbot",
+        "nome": "Soja CBOT — 1º vencimento",
+        "nome_curto": "Soja CBOT",
+        "bloco": "complexo_soja",
+        "status": "ok",
+        "valor": "US$ 12,6201/bu",
+        "data": "2026-12-03",
+        "fonte": "BCR – Bolsa de Comercio de Rosario",
+        "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "BCR – Bolsa de Comercio de Rosario",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 12.6201 em 03/12/2026 · tabela 'Precios Chicago/Kansas | Cotizaciones Internacionales | Home' · linha 'Ene-27' · coluna 'nº 8, pela posição'"
+          }
+        ]
+      },
+      {
+        "id": "farelo_cbot",
+        "nome": "Farelo de Soja CBOT — 1º vencimento",
+        "nome_curto": "Farelo CBOT",
+        "bloco": "complexo_soja",
+        "status": "ok",
+        "valor": "US$ 357,99/t curta",
+        "data": "2026-12-03",
+        "fonte": "BCR – Bolsa de Comercio de Rosario",
+        "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "BCR – Bolsa de Comercio de Rosario",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 357.993242 em 03/12/2026 · tabela 'Precios Chicago/Kansas | Cotizaciones Internacionales | Home' · linha 'Dic-26' · coluna 'nº 12, pela posi"
+          }
+        ]
+      },
+      {
+        "id": "oleo_soja_cbot",
+        "nome": "Óleo de Soja CBOT — 1º vencimento",
+        "nome_curto": "Óleo de Soja CBOT",
+        "bloco": "complexo_soja",
+        "status": "ok",
+        "valor": "59,77 ¢/lb",
+        "data": "2026-12-03",
+        "fonte": "BCR – Bolsa de Comercio de Rosario",
+        "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "BCR – Bolsa de Comercio de Rosario",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 59.768911 em 03/12/2026 · tabela 'Precios Chicago/Kansas | Cotizaciones Internacionales | Home' · linha 'Dic-26' · coluna 'nº 10, pela posiç"
+          }
+        ]
+      },
+      {
+        "id": "soja_paranagua",
+        "nome": "Soja — Porto de Paranaguá-PR (mercado físico)",
+        "nome_curto": "Soja Paranaguá-PR",
+        "bloco": "complexo_soja",
+        "status": "ok",
+        "valor": "R$ 167,00/sc",
+        "data": "2026-12-03",
+        "fonte": "Canal Rural",
+        "url": "https://www.canalrural.com.br/cotacoes/soja/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Canal Rural",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 167.0 em 03/12/2026 · regex 'Paranagu[aá]\\s+PR\\s+[^$]{0,40}?R\\$\\s*([\\'"
+          }
+        ]
+      },
+      {
+        "id": "soja_parana",
+        "nome": "Soja — Cascavel-PR (mercado físico)",
+        "nome_curto": "Soja Cascavel-PR",
+        "bloco": "complexo_soja",
+        "status": "ok",
+        "valor": "R$ 156,00/sc",
+        "data": "2026-12-03",
+        "fonte": "Canal Rural",
+        "url": "https://www.canalrural.com.br/cotacoes/soja/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Canal Rural",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 156.0 em 03/12/2026 · regex 'Cascavel\\s+PR\\s+[^$]{0,40}?R\\$\\s*([\\d.]+'"
+          }
+        ]
+      },
+      {
+        "id": "soja_uberlandia",
+        "nome": "Soja — Uberlândia-MG (mercado físico)",
+        "nome_curto": "Soja Uberlândia-MG",
+        "bloco": "complexo_soja",
+        "status": "ok",
+        "valor": "R$ 155,00/sc",
+        "data": "2026-12-04",
+        "fonte": "Agrolink",
+        "url": "https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Agrolink",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 155.0 em 04/12/2026 · tabela '' · linha 'Soja em Grão Sc 60Kg' · coluna 'Preço (R$)'"
+          }
+        ]
+      },
+      {
+        "id": "soja_b3",
+        "nome": "Soja B3 (SJC) — 1º vencimento",
+        "nome_curto": "Soja B3",
+        "bloco": "complexo_soja",
+        "status": "ok",
+        "valor": "US$ 27,82/sc",
+        "data": "2026-12-03",
+        "fonte": "B3 Agro",
+        "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "B3 Agro",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 27.8219 em 03/12/2026 · SJCF27 · preço de ajuste (boletim oficial da B3)"
+          }
+        ]
+      },
+      {
+        "id": "soja_rosario",
+        "nome": "Soja — Pizarra Rosario (BCR, Argentina)",
+        "nome_curto": "Soja Rosario (BCR)",
+        "bloco": "complexo_soja",
+        "status": "ok",
+        "valor": "ARS 575.000/t",
+        "data": "2026-12-03",
+        "fonte": "BCR – Bolsa de Comercio de Rosario",
+        "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "BCR – Bolsa de Comercio de Rosario",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 575000.0 em 03/12/2026 · tabela 'Precios Cámara Arbitral de Cereales de Rosario* | Cotizacion' · linha 'Soja' · coluna '03/12/2026'"
+          }
+        ]
+      },
+      {
+        "id": "milho_cbot",
+        "nome": "Milho CBOT — 1º vencimento",
+        "nome_curto": "Milho CBOT",
+        "bloco": "complexo_milho_e_ddgs",
+        "status": "ok",
+        "valor": "US$ 4,5001/bu",
+        "data": "2026-12-03",
+        "fonte": "BCR – Bolsa de Comercio de Rosario",
+        "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "BCR – Bolsa de Comercio de Rosario",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 4.500077 em 03/12/2026 · tabela 'Precios Chicago/Kansas | Cotizaciones Internacionales | Home' · linha 'Dic-26' · coluna 'nº 6, pela posição"
+          }
+        ]
+      },
+      {
+        "id": "milho_campinas",
+        "nome": "Milho — Campinas-SP (mercado físico)",
+        "nome_curto": "Milho Campinas-SP",
+        "bloco": "complexo_milho_e_ddgs",
+        "status": "ok",
+        "valor": "R$ 68,00/sc",
+        "data": "2026-12-03",
+        "fonte": "Canal Rural",
+        "url": "https://www.canalrural.com.br/cotacoes/milho/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Canal Rural",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 68.0 em 03/12/2026 · regex 'Campinas\\s+SP\\s+[^$]{0,40}?R\\$\\s*([\\d.]+'"
+          }
+        ]
+      },
+      {
+        "id": "milho_b3",
+        "nome": "Milho B3 (CCM) — 1º vencimento",
+        "nome_curto": "Milho B3",
+        "bloco": "complexo_milho_e_ddgs",
+        "status": "ok",
+        "valor": "R$ 69,61/sc",
+        "data": "2026-12-03",
+        "fonte": "B3 Agro",
+        "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "B3 Agro",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 69.61 em 03/12/2026 · CCMF27 · preço de ajuste (boletim oficial da B3)"
+          }
+        ]
+      },
+      {
+        "id": "milho_b3_2",
+        "nome": "Milho B3 (CCM) — 2º vencimento",
+        "nome_curto": "Milho B3 (2º venc.)",
+        "bloco": "complexo_milho_e_ddgs",
+        "status": "ok",
+        "valor": "R$ 73,61/sc",
+        "data": "2026-12-03",
+        "fonte": "B3 Agro",
+        "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "B3 Agro",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 73.61 em 03/12/2026 · CCMH27 · preço de ajuste (boletim oficial da B3)"
+          }
+        ]
+      },
+      {
+        "id": "trigo_cbot",
+        "nome": "Trigo CBOT — 1º vencimento",
+        "nome_curto": "Trigo CBOT",
+        "bloco": "complexo_milho_e_ddgs",
+        "status": "ok",
+        "valor": "US$ 5,6151/bu",
+        "data": "2026-12-03",
+        "fonte": "BCR – Bolsa de Comercio de Rosario",
+        "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "BCR – Bolsa de Comercio de Rosario",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 5.615102 em 03/12/2026 · tabela 'Precios Chicago/Kansas | Cotizaciones Internacionales | Home' · linha 'Dic-26' · coluna 'nº 2, pela posição"
+          }
+        ]
+      },
+      {
+        "id": "trigo_parana",
+        "nome": "Trigo — Ponta Grossa-PR (FOB)",
+        "nome_curto": "Trigo Ponta Grossa-PR",
+        "bloco": "complexo_milho_e_ddgs",
+        "status": "ok",
+        "valor": "R$ 1.560,00/t",
+        "data": "2026-12-03",
+        "fonte": "Canal Rural",
+        "url": "https://www.canalrural.com.br/cotacoes/trigo/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Canal Rural",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 1560.0 em 03/12/2026 · regex 'Ponta Grossa\\s+PR\\s+[^$]{0,40}?R\\$\\s*([\\'"
+          }
+        ]
+      },
+      {
+        "id": "trigo_rs",
+        "nome": "Trigo — Porto Alegre-RS (CIF)",
+        "nome_curto": "Trigo Porto Alegre-RS",
+        "bloco": "complexo_milho_e_ddgs",
+        "status": "ok",
+        "valor": "R$ 1.480,00/t",
+        "data": "2026-12-03",
+        "fonte": "Canal Rural",
+        "url": "https://www.canalrural.com.br/cotacoes/trigo/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Canal Rural",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 1480.0 em 03/12/2026 · regex 'Porto Alegre\\s+RS\\s+[^$]{0,40}?R\\$\\s*([\\'"
+          }
+        ]
+      },
+      {
+        "id": "algodao_cepea",
+        "nome": "Algodão em pluma — Rondonópolis-MT",
+        "nome_curto": "Algodão pluma MT",
+        "bloco": "complexo_algodao",
+        "status": "ok",
+        "valor": "417,00 ¢R$/lb",
+        "data": "2026-12-03",
+        "fonte": "Canal Rural",
+        "url": "https://www.canalrural.com.br/cotacoes/algodao/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Canal Rural",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 417.0 em 03/12/2026 · regex 'Rondon[oó]polis\\s+MT\\s+[^$]{0,40}?R\\$\\s*' · convertido de R$/lb (×100)"
+          }
+        ]
+      },
+      {
+        "id": "caroco_algodao_mt",
+        "nome": "Caroço de Algodão — Mato Grosso",
+        "nome_curto": "Caroço de Algodão MT",
+        "bloco": "complexo_algodao",
+        "status": "ok",
+        "valor": "R$ 715,91/t",
+        "data": "2026-12-04",
+        "fonte": "Agrolink",
+        "url": "https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Agrolink",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 715.91 em 04/12/2026 · tabela '' · linha 'Cuiabá (MT)' · coluna 'Preço (R$)'"
+          }
+        ]
+      },
+      {
+        "id": "caroco_algodao_ba",
+        "nome": "Caroço de Algodão — Oeste da Bahia",
+        "nome_curto": "Caroço de Algodão BA",
+        "bloco": "complexo_algodao",
+        "status": "ok",
+        "valor": "R$ 953,33/t",
+        "data": "2026-12-04",
+        "fonte": "Agrolink",
+        "url": "https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Agrolink",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 953.33 em 04/12/2026 · tabela '' · linha 'Barreiras (BA)' · coluna 'Preço (R$)'"
+          }
+        ]
+      },
+      {
+        "id": "cafe_arabica_b3",
+        "nome": "Café Arábica B3 (ICF) — 1º vencimento",
+        "nome_curto": "Café Arábica B3",
+        "bloco": "complexo_cafe",
+        "status": "ok",
+        "valor": "US$ 331,00/sc",
+        "data": "2026-12-03",
+        "fonte": "B3 Agro",
+        "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "B3 Agro",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 331.0 em 03/12/2026 · ICFZ26 · preço de ajuste (boletim oficial da B3)"
+          }
+        ]
+      },
+      {
+        "id": "cafe_conilon_b3",
+        "nome": "Café Conilon B3 (CNL) — 1º vencimento",
+        "nome_curto": "Café Conilon B3",
+        "bloco": "complexo_cafe",
+        "status": "ok",
+        "valor": "R$ 876,48/sc",
+        "data": "2026-12-03",
+        "fonte": "B3 Agro",
+        "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "B3 Agro",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 876.48 em 03/12/2026 · CNLF27 · preço de ajuste (boletim oficial da B3)"
+          }
+        ]
+      },
+      {
+        "id": "cafe_arabica_cepea",
+        "nome": "Café arábica — Sul de Minas-MG",
+        "nome_curto": "Café Sul de Minas",
+        "bloco": "complexo_cafe",
+        "status": "ok",
+        "valor": "R$ 1.760,00/sc",
+        "data": "2026-12-03",
+        "fonte": "Canal Rural",
+        "url": "https://www.canalrural.com.br/cotacoes/cafe/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Canal Rural",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 1760.0 em 03/12/2026 · regex 'Sul de Minas\\s+MG\\s+[^$]{0,40}?R\\$\\s*([\\'"
+          }
+        ]
+      },
+      {
+        "id": "cafe_manhuacu",
+        "nome": "Café Arábica tipo 6 bebida dura — Manhuaçu-MG",
+        "nome_curto": "Café Manhuaçu-MG (Matas de Minas)",
+        "bloco": "complexo_cafe",
+        "status": "ok",
+        "valor": "R$ 1.660,00/sc",
+        "data": "2026-12-04",
+        "fonte": "Agrolink",
+        "url": "https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Agrolink",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 1660.0 em 04/12/2026 · tabela '' · linha 'Manhuaçu (MG)' · coluna 'Preço (R$)'"
+          }
+        ]
+      },
+      {
+        "id": "boi_gordo_cepea",
+        "nome": "Boi gordo — São Paulo-SP",
+        "nome_curto": "Boi gordo SP",
+        "bloco": "complexo_cafe",
+        "status": "ok",
+        "valor": "R$ 400,00/@",
+        "data": "2026-12-03",
+        "fonte": "Canal Rural",
+        "url": "https://www.canalrural.com.br/cotacoes/boi/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "Canal Rural",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 400.0 em 03/12/2026 · regex 'S[aã]o Paulo\\s+SP\\s+arroba\\s+R\\$\\s*([\\d.'"
+          }
+        ]
+      },
+      {
+        "id": "boi_b3",
+        "nome": "Boi Gordo B3 (BGI) — 1º vencimento",
+        "nome_curto": "Boi Gordo B3",
+        "bloco": "complexo_cafe",
+        "status": "ok",
+        "valor": "R$ 401,35/@",
+        "data": "2026-12-03",
+        "fonte": "B3 Agro",
+        "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/",
+        "mensagens": [],
+        "fontes": [
+          {
+            "fonte": "B3 Agro",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 401.35 em 03/12/2026 · BGIZ26 · preço de ajuste (boletim oficial da B3)"
+          }
+        ]
+      }
+    ],
+    "texto": {
+      "modo": "ia_verificada",
+      "modelo": "gemini-3.1-flash-lite @ Google Gemini ×6 → gemini-flash-lite-latest @ Google Gemini ×1",
+      "chamadas": 6,
+      "respostas_reprovadas": 0,
+      "corrigidos_pela_ia": 0,
+      "campos_verificados": 158,
+      "campos_substituidos": 0,
+      "blocos_com_ia": 6,
+      "erros_llm": [],
+      "detalhes": []
+    },
+    "noticias": {
+      "coletadas": 152,
+      "usadas": 36,
+      "fontes_ok": 11,
+      "fontes_com_falha": 1
+    },
+    "track_record": {
+      "auditadas": 15,
+      "acertos": 7,
+      "taxa_pct": 46.7,
+      "direcao_avaliadas": 9,
+      "direcao_acertos": 3
+    }
+  },
+  "labels": {
+    "dolar_ptax": "Dólar PTAX (USD/BRL)",
+    "dolar_futuro_b3": "Dólar Futuro B3",
+    "selic_meta": "Selic meta",
+    "petroleo_wti": "Petróleo WTI",
+    "petroleo_brent": "Petróleo Brent",
+    "soja_cbot": "Soja CBOT",
+    "farelo_cbot": "Farelo CBOT",
+    "oleo_soja_cbot": "Óleo de Soja CBOT",
+    "soja_paranagua": "Soja Paranaguá-PR",
+    "soja_parana": "Soja Cascavel-PR",
+    "soja_uberlandia": "Soja Uberlândia-MG",
+    "soja_b3": "Soja B3",
+    "soja_rosario": "Soja Rosario (BCR)",
+    "milho_cbot": "Milho CBOT",
+    "milho_campinas": "Milho Campinas-SP",
+    "milho_b3": "Milho B3",
+    "milho_b3_2": "Milho B3 (2º venc.)",
+    "trigo_cbot": "Trigo CBOT",
+    "trigo_parana": "Trigo Ponta Grossa-PR",
+    "trigo_rs": "Trigo Porto Alegre-RS",
+    "algodao_cepea": "Algodão pluma MT",
+    "caroco_algodao_mt": "Caroço de Algodão MT",
+    "caroco_algodao_ba": "Caroço de Algodão BA",
+    "cafe_arabica_b3": "Café Arábica B3",
+    "cafe_conilon_b3": "Café Conilon B3",
+    "cafe_arabica_cepea": "Café Sul de Minas",
+    "cafe_manhuacu": "Café Manhuaçu-MG (Matas de Minas)",
+    "boi_gordo_cepea": "Boi gordo SP",
+    "boi_b3": "Boi Gordo B3",
+    "spread_caroco_ba_mt": "Spread Caroço de Algodão BA − MT",
+    "spread_soja_porto_uberlandia": "Diferencial Soja Paranaguá − Uberlândia",
+    "spread_milho_b3_calendario": "Spread Calendário Milho B3 (2º − 1º venc.)",
+    "spread_cafe_cepea_manhuacu": "Diferencial Café Sul de Minas − Manhuaçu",
+    "ndf_teorico_160d": "NDF teórico 160 dias"
+  },
+  "trusted_sources": {
+    "repo": "luan238/painel-inteligencia-agro",
+    "arquivo": "config/fontes.yaml",
+    "gerado_em": "2026-12-04T13:17-03:00",
+    "regioes": [
+      {
+        "regiao": "Brasil",
+        "fontes": [
+          {
+            "nome": "Notícias Agrícolas",
+            "url": "https://www.noticiasagricolas.com.br/cotacoes/",
+            "tipo": "noticias_e_cotacoes",
+            "idioma": "pt",
+            "prioridade": 1,
+            "ativa": false,
+            "observacao": "Desligada em 18/11/2026: o site recusa robôs (HTTP 403) em todas as páginas. Para tentar de novo, troque para ativa: true e rode Checar fontes.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "Farmnews",
+            "url": "https://www.farmnews.com.br/",
+            "tipo": "noticias",
+            "idioma": "pt",
+            "prioridade": 2,
+            "ativa": true,
+            "observacao": "",
+            "status": "ok",
+            "detalhe": "7 notícia(s) na janela via rss (https://www.farmnews.com.br/feed/)"
+          },
+          {
+            "nome": "AgFeed",
+            "url": "https://agfeed.com.br/",
+            "tipo": "noticias",
+            "idioma": "pt",
+            "prioridade": 2,
+            "ativa": true,
+            "observacao": "",
+            "status": "ok",
+            "detalhe": "9 notícia(s) na janela via rss (https://agfeed.com.br/feed/)"
+          },
+          {
+            "nome": "Canal Rural",
+            "url": "https://www.canalrural.com.br/",
+            "tipo": "noticias_e_cotacoes",
+            "idioma": "pt",
+            "prioridade": 1,
+            "ativa": true,
+            "observacao": "Cotações físicas por praça (soja, milho, trigo, algodão, café, boi), com dados da CMA.",
+            "status": "ok",
+            "detalhe": "10 notícia(s) na janela via rss (https://www.canalrural.com.br/feed/) · cotações: 8/8 leituras ok"
+          },
+          {
+            "nome": "Globo Rural",
+            "url": "https://globorural.globo.com/",
+            "tipo": "noticias",
+            "idioma": "pt",
+            "prioridade": 2,
+            "ativa": true,
+            "observacao": "",
+            "status": "ok",
+            "detalhe": "29 notícia(s) na janela via rss (https://globorural.globo.com/rss/globorural)"
+          },
+          {
+            "nome": "Agrolink",
+            "url": "https://www.agrolink.com.br/",
+            "tipo": "noticias_e_cotacoes",
+            "idioma": "pt",
+            "prioridade": 1,
+            "ativa": true,
+            "observacao": "Cotações por praça (café em Manhuaçu-MG, soja em Uberlândia-MG, caroço de algodão em Cuiabá-MT e Barreiras-BA).",
+            "status": "ok",
+            "detalhe": "30 notícia(s) na janela via rss (https://www.agrolink.com.br/rss/noticias.rss) · cotações: 4/4 leituras ok"
+          },
+          {
+            "nome": "Money Times Agro",
+            "url": "https://www.moneytimes.com.br/tag/agronegocio/",
+            "tipo": "noticias",
+            "idioma": "pt",
+            "prioridade": 2,
+            "ativa": true,
+            "observacao": "",
+            "status": "ok",
+            "detalhe": "10 notícia(s) na janela via rss (https://www.moneytimes.com.br/feed/)"
+          },
+          {
+            "nome": "CONAB",
+            "url": "https://www.gov.br/conab/pt-br",
+            "tipo": "relatorio_oficial",
+            "idioma": "pt",
+            "prioridade": 1,
+            "ativa": false,
+            "observacao": "Desativada em 25/11/2026: o portal gov.br não responde aos servidores do GitHub (falhas de conexão repetidas). Oficial (safras, preços, estoques). O site antigo conab.gov.br não responde mais; as notícias estão no portal gov.br.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "Ministério da Agricultura (MAPA)",
+            "url": "https://www.gov.br/agricultura/pt-br",
+            "tipo": "relatorio_oficial",
+            "idioma": "pt",
+            "prioridade": 1,
+            "ativa": false,
+            "observacao": "Desativada em 25/11/2026: o portal gov.br não responde aos servidores do GitHub (falhas de conexão repetidas). Adicionada pelo agente — oficial: aberturas de mercado, sanidade, Plano Safra, exportações.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "B3 Agro",
+            "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/cotacoes/cotacoes-derivativos.htm",
+            "tipo": "cotacoes",
+            "idioma": "pt",
+            "prioridade": 1,
+            "ativa": true,
+            "observacao": "O agente baixa o arquivo oficial e gratuito de preços do pregão (Pesquisa por pregão) e lê o preço de ajuste de dólar, milho, boi, soja e café (arábica e conilon).",
+            "status": "ok",
+            "detalhe": "cotações: 7/7 leituras ok"
+          },
+          {
+            "nome": "Banco Central do Brasil",
+            "url": "https://www.bcb.gov.br/",
+            "tipo": "api_oficial",
+            "idioma": "pt",
+            "prioridade": 1,
+            "ativa": true,
+            "observacao": "Adicionada pelo agente — API oficial da PTAX e da Selic (dados abertos do BCB).",
+            "status": "ok",
+            "detalhe": "cotações: 2/2 leituras ok"
+          },
+          {
+            "nome": "AwesomeAPI (checagem cruzada)",
+            "url": "https://docs.awesomeapi.com.br/api-de-moedas",
+            "tipo": "api_oficial",
+            "idioma": "pt",
+            "prioridade": 3,
+            "ativa": true,
+            "observacao": "API pública gratuita, sem chave (lista public-apis). Usada só para conferir o dólar PTAX.",
+            "status": "falha",
+            "detalhe": "cotações: 0/1 leituras ok · ex.: HTTP 429 em https://economia.awesomeapi.com.br/json/last/USD-BRL"
+          },
+          {
+            "nome": "CEPEA / ESALQ",
+            "url": "https://www.cepea.esalq.usp.br/",
+            "tipo": "cotacoes",
+            "idioma": "pt",
+            "prioridade": 1,
+            "ativa": false,
+            "observacao": "Desativada. Os indicadores Cepea chegam via Notícias Agrícolas.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          }
+        ]
+      },
+      {
+        "regiao": "Argentina",
+        "fontes": [
+          {
+            "nome": "Bolsa de Cereales de Buenos Aires",
+            "url": "https://www.bolsadecereales.com/",
+            "tipo": "noticias",
+            "idioma": "es",
+            "prioridade": 2,
+            "ativa": false,
+            "observacao": "Desativada em 25/11/2026: o site recusa o robô (HTTP 403).",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "BCR – Bolsa de Comercio de Rosario",
+            "url": "https://www.bcr.com.ar/",
+            "tipo": "cotacoes",
+            "idioma": "es",
+            "prioridade": 1,
+            "ativa": true,
+            "observacao": "Pizarra de Rosario e fechamento de Chicago (soja, farelo, óleo, milho, trigo) em US$/t.",
+            "status": "ok",
+            "detalhe": "cotações: 6/6 leituras ok"
+          },
+          {
+            "nome": "Infobae Campo",
+            "url": "https://www.infobae.com/campo/",
+            "tipo": "noticias",
+            "idioma": "es",
+            "prioridade": 3,
+            "ativa": true,
+            "observacao": "",
+            "status": "sem_itens",
+            "detalhe": "0 notícia(s) na janela via pagina"
+          },
+          {
+            "nome": "Clarín Rural",
+            "url": "https://www.clarin.com/rural/",
+            "tipo": "noticias",
+            "idioma": "es",
+            "prioridade": 3,
+            "ativa": true,
+            "observacao": "",
+            "status": "ok",
+            "detalhe": "10 notícia(s) na janela via rss (https://www.clarin.com/rss)"
+          },
+          {
+            "nome": "Bichos de Campo",
+            "url": "https://bichosdecampo.com/",
+            "tipo": "noticias",
+            "idioma": "es",
+            "prioridade": 2,
+            "ativa": true,
+            "observacao": "Adicionada pelo agente — portal de jornalismo agro argentino (mercados, política agropecuária, exportações).",
+            "status": "falha",
+            "detalhe": "notícias: página e feed inacessíveis (HTTP 500 em https://bichosdecampo.com/)"
+          }
+        ]
+      },
+      {
+        "regiao": "Internacional",
+        "fontes": [
+          {
+            "nome": "farmdoc daily (Univ. de Illinois)",
+            "url": "https://farmdocdaily.illinois.edu/",
+            "tipo": "relatorio_oficial",
+            "idioma": "en",
+            "prioridade": 1,
+            "ativa": true,
+            "observacao": "Adicionada pelo agente — análises da Universidade de Illinois sobre mercados de grãos, biocombustíveis e política agrícola dos EUA.",
+            "status": "ok",
+            "detalhe": "2 notícia(s) na janela via rss (https://farmdocdaily.illinois.edu/feed)"
+          },
+          {
+            "nome": "Brownfield Ag News",
+            "url": "https://www.brownfieldagnews.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 2,
+            "ativa": true,
+            "observacao": "Adicionada pelo agente — rede de notícias agro dos EUA (fechamento de Chicago, USDA, exportações).",
+            "status": "sem_itens",
+            "detalhe": "0 notícia(s) na janela via rss (https://www.brownfieldagnews.com/feed/)"
+          },
+          {
+            "nome": "FRED (Fed de St. Louis)",
+            "url": "https://fred.stlouisfed.org/",
+            "tipo": "api_oficial",
+            "idioma": "en",
+            "prioridade": 1,
+            "ativa": true,
+            "observacao": "Adicionada pelo agente — banco de dados público do Federal Reserve de St. Louis; CSV gratuito, sem chave (petróleo WTI e Brent, dados da EIA).",
+            "status": "ok",
+            "detalhe": "cotações: 2/2 leituras ok"
+          },
+          {
+            "nome": "Pro Farmer",
+            "url": "https://www.profarmer.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 2,
+            "ativa": true,
+            "observacao": "",
+            "status": "ok",
+            "detalhe": "7 notícia(s) na janela via pagina"
+          },
+          {
+            "nome": "Barchart Grains",
+            "url": "https://www.barchart.com/news/commodities/grain",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 2,
+            "ativa": false,
+            "observacao": "Desativada em 25/11/2026: o site recusa o robô.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "Reuters Commodities",
+            "url": "https://www.reuters.com/markets/commodities/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 1,
+            "ativa": false,
+            "observacao": "robots.txt do site não permite robôs (checagem de 25/11/2026) — desativada para respeitar o site.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "Bloomberg Agriculture",
+            "url": "https://www.bloomberg.com/markets/commodities/futures/agriculture",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 2,
+            "ativa": false,
+            "observacao": "Paywall e bloqueio de robôs (acesso sempre recusado) — desativada.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "USDA WASDE",
+            "url": "https://www.usda.gov/oce/commodity/wasde",
+            "tipo": "relatorio_oficial",
+            "idioma": "en",
+            "prioridade": 1,
+            "ativa": false,
+            "observacao": "robots.txt do site não permite robôs (checagem de 25/11/2026) — desativada para respeitar o site.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "USDA FAS",
+            "url": "https://www.fas.usda.gov/",
+            "tipo": "relatorio_oficial",
+            "idioma": "en",
+            "prioridade": 1,
+            "ativa": false,
+            "observacao": "robots.txt do site não permite robôs (checagem de 25/11/2026) — desativada para respeitar o site.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "Grain Central",
+            "url": "https://www.graincentral.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 3,
+            "ativa": false,
+            "observacao": "Austrália. robots.txt do site não permite robôs (checagem de 25/11/2026) — desativada para respeitar o site.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "Successful Farming",
+            "url": "https://www.agriculture.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 3,
+            "ativa": false,
+            "observacao": "Desativada em 25/11/2026: o site recusa o robô (HTTP 403).",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "AgWeb",
+            "url": "https://www.agweb.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 2,
+            "ativa": false,
+            "observacao": "Desativada em 25/11/2026: o site recusa o robô (HTTP 403).",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "World Grain",
+            "url": "https://www.world-grain.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 2,
+            "ativa": true,
+            "observacao": "",
+            "status": "ok",
+            "detalhe": "8 notícia(s) na janela via pagina"
+          },
+          {
+            "nome": "Feed Navigator",
+            "url": "https://www.feednavigator.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 3,
+            "ativa": false,
+            "observacao": "",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "Soybean & Corn Advisor",
+            "url": "https://www.soybeansandcorn.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 3,
+            "ativa": false,
+            "observacao": "",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "FarmLead / GrainCents",
+            "url": "https://farmlead.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 3,
+            "ativa": false,
+            "observacao": "",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          }
+        ]
+      },
+      {
+        "regiao": "China",
+        "fontes": [
+          {
+            "nome": "eFeedLink",
+            "url": "https://www.efeedlink.com/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 2,
+            "ativa": true,
+            "observacao": "",
+            "status": "ok",
+            "detalhe": "30 notícia(s) na janela via rss (https://www.efeedlink.com/rss.xml)"
+          },
+          {
+            "nome": "CZ App / China Agri",
+            "url": "http://www.cnzsmpw.com/",
+            "tipo": "noticias",
+            "idioma": "zh",
+            "prioridade": 3,
+            "ativa": false,
+            "observacao": "Desativada em 25/11/2026: o site não responde aos servidores do GitHub.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "SunSirs",
+            "url": "https://www.sunsirs.com/uk/",
+            "tipo": "noticias_e_cotacoes",
+            "idioma": "en",
+            "prioridade": 2,
+            "ativa": false,
+            "observacao": "Desativada em 25/11/2026: a página não traz matérias legíveis pelo robô.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          },
+          {
+            "nome": "Reuters China Agri",
+            "url": "https://www.reuters.com/world/china/",
+            "tipo": "noticias",
+            "idioma": "en",
+            "prioridade": 2,
+            "ativa": false,
+            "observacao": "robots.txt do site não permite robôs (checagem de 25/11/2026) — desativada para respeitar o site.",
+            "status": "desativada",
+            "detalhe": "fora do uso (ativa: false)"
+          }
+        ]
+      }
+    ]
+  }
+}
