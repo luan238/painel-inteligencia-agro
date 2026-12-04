@@ -1,11 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Sexta-Feira — 04/12/2026**
 
-- **Data e hora da varredura:** 04/12/2026 10:27 BRT
+- **Data e hora da varredura:** 04/12/2026 10:47 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura 04/12: Dolar PTAX a R$ 5,6065 e payroll no radar. Complexo Soja recua em Chicago, enquanto algodao mantem sequencia de 3 altas seguidas.
-- **Atualização do monitor:** cotações conferidas às 10:27; o texto da análise foi escrito às 08:41 (turno Abertura).
+- **Atualização do monitor:** cotações conferidas às 10:47; o texto da análise foi escrito às 08:41 (turno Abertura).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×8)
 
 ---
@@ -30,7 +30,7 @@ Bom dia. E 04/12, 08:41. Iniciamos nossa abertura de mercado com foco no cenario
 | Óleo de Soja CBOT | 59,77 ¢/lb | -0,78% | +1,55% | +2,26% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (03/12) | ok |
 | Soja Paranaguá-PR | R$ 167,00/sc | 0,00% | -1,76% | -0,60% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (03/12) | ok |
 | Soja Cascavel-PR | R$ 156,00/sc | 0,00% | -1,89% | -0,64% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (03/12) | ok |
-| Soja Uberlândia-MG | R$ 154,00/sc | 0,00% | -3,14% | -2,53% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (04/12) | ok |
+| Soja Uberlândia-MG | R$ 155,00/sc | +0,65% | -2,52% | -1,90% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (04/12) | ok |
 | Soja B3 | US$ 27,82/sc | -0,88% | -0,34% | +0,08% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (03/12) | ok |
 | Soja Rosario (BCR) | ARS 575.000/t | 0,00% | 0,00% | +0,88% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (03/12) | ok |
 | Milho CBOT | US$ 4,5001/bu | +0,23% | +0,73% | +2,16% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (03/12) | ok |
@@ -53,7 +53,7 @@ Bom dia. E 04/12, 08:41. Iniciamos nossa abertura de mercado com foco no cenario
 **Spreads calculados:**
 
 - Spread Caroço de Algodão BA − MT: **R$ 238,46/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 714,87 (04/12 vs 27/11)
-- Diferencial Soja Paranaguá − Uberlândia: **R$ 13,00/sc** — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 154,00 (03/12 vs 04/12)
+- Diferencial Soja Paranaguá − Uberlândia: **R$ 12,00/sc** — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 155,00 (03/12 vs 04/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,00/sc** — Milho B3 (2º venc.) 73,61 − Milho B3 69,61 (03/12)
 - Diferencial Café Sul de Minas − Manhuaçu: **R$ 147,00/sc** — Café Sul de Minas 1.760,00 − Café Manhuaçu-MG (Matas de Minas) 1.613,00 (03/12 vs 04/12)
 
@@ -104,7 +104,7 @@ Notícias que embasam a análise:
 - **Óleo de Soja CBOT — 1º vencimento:** 59,77 ¢/lb em 03/12 (-0,78% no dia; +1,55% na semana; +2,26% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 167,00/sc em 03/12 (0,00% no dia; -1,76% na semana; -0,60% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Cascavel-PR (mercado físico):** R$ 156,00/sc em 03/12 (0,00% no dia; -1,89% na semana; -0,64% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
-- **Soja — Uberlândia-MG (mercado físico):** R$ 154,00/sc em 04/12 (0,00% no dia; -3,14% na semana; -2,53% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
+- **Soja — Uberlândia-MG (mercado físico):** R$ 155,00/sc em 04/12 (+0,65% no dia; -2,52% na semana; -1,90% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 27,82/sc em 03/12 (-0,88% no dia; -0,34% na semana; +0,08% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Soja — Pizarra Rosario (BCR, Argentina):** ARS 575.000/t em 03/12 (0,00% no dia; 0,00% na semana; +0,88% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
@@ -241,7 +241,7 @@ Notícias que embasam a análise:
 | Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,6065 | +1,02% | No acumulado de dezembro, a PTAX registra variação positiva de +1,02% desde 30/11. |
 | Petróleo WTI | US$ 82,77/bbl | US$ 86,72/bbl | +4,77% | O WTI apresenta alta acumulada de +4,77% em dezembro desde 30/11. |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 167,00/sc | -0,60% | No acumulado do mês desde 30/11, a soja em Paranaguá apresenta variação de -0,60% (-R$ 1,00/sc), acompanhando os ajustes pontuais do mercado físico. |
-| Soja Uberlândia-MG | R$ 158,00/sc | R$ 154,00/sc | -2,53% | A soja em Uberlândia acumula variação mensal de -2,53% (-R$ 4,00/sc) desde 30/11, refletindo a retração nas negociações locais. |
+| Soja Uberlândia-MG | R$ 158,00/sc | R$ 155,00/sc | -1,90% | No mês: de R$ 158,00/sc (30/11) para R$ 155,00/sc (-1,90%). |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 68,00/sc | -0,73% | No acumulado do mês desde 30/11, o milho em Campinas recuou -0,73% (−R$ 0,50/sc). |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | O trigo em Ponta Grossa operou estável com variação de 0,00% (R$ 0,00/t) no mês. |
 | Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.613,00/sc | -2,77% | O café em Manhuaçu acumula variação mensal de -2,77% (−R$ 46,00/sc) desde 30/11, acompanhando o movimento de retração regional. |
@@ -294,4 +294,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 42 usadas de 149 coletadas; 11 fontes responderam, 1 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 04/12/2026 10:27 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 04/12/2026 10:47 BRT._
