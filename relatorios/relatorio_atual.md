@@ -1,11 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Sexta-Feira — 04/12/2026**
 
-- **Data e hora da varredura:** 04/12/2026 10:47 BRT
+- **Data e hora da varredura:** 04/12/2026 12:07 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura 04/12: Dolar PTAX a R$ 5,6065 e payroll no radar. Complexo Soja recua em Chicago, enquanto algodao mantem sequencia de 3 altas seguidas.
-- **Atualização do monitor:** cotações conferidas às 10:47; o texto da análise foi escrito às 08:41 (turno Abertura).
+- **Atualização do monitor:** cotações conferidas às 12:07; o texto da análise foi escrito às 08:41 (turno Abertura).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×8)
 
 ---
@@ -41,21 +41,21 @@ Bom dia. E 04/12, 08:41. Iniciamos nossa abertura de mercado com foco no cenario
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/) (03/12) | ok |
 | Trigo Porto Alegre-RS | R$ 1.480,00/t | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/) (03/12) | ok |
 | Algodão pluma MT | 417,00 ¢R$/lb | +0,48% | +2,96% | +2,46% | [Canal Rural](https://www.canalrural.com.br/cotacoes/algodao/) (03/12) | ok |
-| Caroço de Algodão MT | R$ 714,87/t | +0,15% | 0,00% | 0,00% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (27/11) | ok |
+| Caroço de Algodão MT | R$ 715,91/t | +0,15% | +0,15% | +0,15% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (04/12) | ok |
 | Caroço de Algodão BA | R$ 953,33/t | 0,00% | +1,42% | -0,35% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (04/12) | ok |
 | Café Arábica B3 | US$ 331,00/sc | +2,21% | -0,96% | +1,33% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (03/12) | ok |
 | Café Conilon B3 | R$ 876,48/sc | -0,26% | +0,22% | -0,31% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (03/12) | ok |
 | Café Sul de Minas | R$ 1.760,00/sc | 0,00% | -2,76% | -2,76% | [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/) (03/12) | ok |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.613,00/sc | 0,00% | -2,77% | -2,77% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (04/12) | ok |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.660,00/sc | +2,91% | +0,06% | +0,06% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (04/12) | ok |
 | Boi gordo SP | R$ 400,00/@ | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/) (03/12) | ok |
 | Boi Gordo B3 | R$ 401,35/@ | -0,64% | +1,15% | +1,16% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (03/12) | ok |
 
 **Spreads calculados:**
 
-- Spread Caroço de Algodão BA − MT: **R$ 238,46/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 714,87 (04/12 vs 27/11)
+- Spread Caroço de Algodão BA − MT: **R$ 237,42/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 715,91 (04/12)
 - Diferencial Soja Paranaguá − Uberlândia: **R$ 12,00/sc** — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 155,00 (03/12 vs 04/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,00/sc** — Milho B3 (2º venc.) 73,61 − Milho B3 69,61 (03/12)
-- Diferencial Café Sul de Minas − Manhuaçu: **R$ 147,00/sc** — Café Sul de Minas 1.760,00 − Café Manhuaçu-MG (Matas de Minas) 1.613,00 (03/12 vs 04/12)
+- Diferencial Café Sul de Minas − Manhuaçu: **R$ 100,00/sc** — Café Sul de Minas 1.760,00 − Café Manhuaçu-MG (Matas de Minas) 1.660,00 (03/12 vs 04/12)
 
 ---
 
@@ -167,7 +167,7 @@ Notícias que embasam a análise:
 
 **B. Detalhamento com dados e links**
 - **Algodão em pluma — Rondonópolis-MT:** 417,00 ¢R$/lb em 03/12 (+0,48% no dia; +2,96% na semana; +2,46% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/algodao/)
-- **Caroço de Algodão — Mato Grosso:** R$ 714,87/t em 27/11 (+0,15% no dia; 0,00% na semana; 0,00% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton)
+- **Caroço de Algodão — Mato Grosso:** R$ 715,91/t em 04/12 (+0,15% no dia; +0,15% na semana; +0,15% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton)
 - **Caroço de Algodão — Oeste da Bahia:** R$ 953,33/t em 04/12 (0,00% no dia; +1,42% na semana; -0,35% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton)
 
 Notícias que embasam a análise:
@@ -194,7 +194,7 @@ Notícias que embasam a análise:
 - **Café Arábica B3 (ICF) — 1º vencimento:** US$ 331,00/sc em 03/12 (+2,21% no dia; -0,96% na semana; +1,33% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Café Conilon B3 (CNL) — 1º vencimento:** R$ 876,48/sc em 03/12 (-0,26% no dia; +0,22% na semana; -0,31% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Café arábica — Sul de Minas-MG:** R$ 1.760,00/sc em 03/12 (0,00% no dia; -2,76% na semana; -2,76% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/)
-- **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.613,00/sc em 04/12 (0,00% no dia; -2,77% na semana; -2,77% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
+- **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.660,00/sc em 04/12 (+2,91% no dia; +0,06% na semana; +0,06% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
 - **Boi gordo — São Paulo-SP:** R$ 400,00/@ em 03/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/)
 - **Boi Gordo B3 (BGI) — 1º vencimento:** R$ 401,35/@ em 03/12 (-0,64% no dia; +1,15% na semana; +1,16% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 
@@ -241,10 +241,10 @@ Notícias que embasam a análise:
 | Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,6065 | +1,02% | No acumulado de dezembro, a PTAX registra variação positiva de +1,02% desde 30/11. |
 | Petróleo WTI | US$ 82,77/bbl | US$ 86,72/bbl | +4,77% | O WTI apresenta alta acumulada de +4,77% em dezembro desde 30/11. |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 167,00/sc | -0,60% | No acumulado do mês desde 30/11, a soja em Paranaguá apresenta variação de -0,60% (-R$ 1,00/sc), acompanhando os ajustes pontuais do mercado físico. |
-| Soja Uberlândia-MG | R$ 158,00/sc | R$ 155,00/sc | -1,90% | No mês: de R$ 158,00/sc (30/11) para R$ 155,00/sc (-1,90%). |
+| Soja Uberlândia-MG | R$ 158,00/sc | R$ 155,00/sc | -1,90% | A soja em Uberlândia acumula variação mensal de -2,53% (-R$ 4,00/sc) desde 30/11, refletindo a retração nas negociações locais. |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 68,00/sc | -0,73% | No acumulado do mês desde 30/11, o milho em Campinas recuou -0,73% (−R$ 0,50/sc). |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | O trigo em Ponta Grossa operou estável com variação de 0,00% (R$ 0,00/t) no mês. |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.613,00/sc | -2,77% | O café em Manhuaçu acumula variação mensal de -2,77% (−R$ 46,00/sc) desde 30/11, acompanhando o movimento de retração regional. |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.660,00/sc | +0,06% | No mês: de R$ 1.659,00/sc (30/11) para R$ 1.660,00/sc (+0,06%). |
 | Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | O boi gordo em São Paulo registra variação mensal de 0,00% (R$ 0,00/@) desde 30/11, sustentado pelas escalas de abate ajustadas. |
 
 _Série diária dos últimos 21 pregões no painel (gráfico mensal). Pregões sem cotação ficam em branco — nada é interpolado._
@@ -294,4 +294,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 42 usadas de 149 coletadas; 11 fontes responderam, 1 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 04/12/2026 10:47 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 04/12/2026 12:07 BRT._
