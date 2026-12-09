@@ -1,11 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Meio do Dia de Quarta-Feira — 09/12/2026**
 
-- **Data e hora da varredura:** 09/12/2026 13:47 BRT
+- **Data e hora da varredura:** 09/12/2026 15:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Câmbio recua a R$ 5,6853 sob expectativa fiscal; commodities mistas com soja em alta e boi gordo pressionado. Foco no relatório do USDA e Copom.
-- **Atualização do monitor:** cotações conferidas às 13:47; o texto da análise foi escrito às 13:17 (turno Meio do Dia).
+- **Atualização do monitor:** cotações conferidas às 15:27; o texto da análise foi escrito às 13:17 (turno Meio do Dia).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×7)
 
 ---
@@ -23,8 +23,8 @@ Bom dia. É 09/12, 13:17. Iniciamos o giro de mercado da Germinare Agro. No cen�
 | Dólar PTAX (USD/BRL) | R$ 5,6853 | -1,51% | -0,14% | +2,44% | [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes) (09/12) | ok |
 | Dólar Futuro B3 | 5.748,39 pts | +0,96% | +0,52% | +3,57% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (08/12) | ok |
 | Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (09/12) | ok |
-| Petróleo WTI | US$ 86,72/bbl | +4,77% | 0,00% | +4,77% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO) (01/12) | ok |
-| Petróleo Brent | US$ 98,28/bbl | -0,86% | 0,00% | -0,86% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU) (01/12) | ok |
+| Petróleo WTI | US$ 84,21/bbl | +0,75% | -1,10% | +1,74% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO) (08/12) | ok |
+| Petróleo Brent | US$ 101,36/bbl | +6,48% | +4,61% | +2,25% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU) (08/12) | ok |
 | Soja CBOT | US$ 12,6451/bu | +0,78% | +0,51% | +0,28% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (08/12) | ok |
 | Farelo CBOT | US$ 357,69/t curta | -0,58% | +0,53% | -1,89% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (08/12) | ok |
 | Óleo de Soja CBOT | 57,89 ¢/lb | +0,99% | -2,36% | -0,96% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (08/12) | ok |
@@ -71,8 +71,8 @@ Bom dia. É 09/12, 13:17. Iniciamos o giro de mercado da Germinare Agro. No cen�
 - **Dólar PTAX (venda) — Banco Central:** R$ 5,6853 em 09/12 (-1,51% no dia; -0,14% na semana; +2,44% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
 - **Dólar Futuro B3 (DOL) — 1º vencimento:** 5.748,39 pts em 08/12 (+0,96% no dia; +0,52% na semana; +3,57% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Taxa Selic meta — Banco Central:** 13,75% a.a. em 09/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
-- **Petróleo WTI — spot Cushing (EIA):** US$ 86,72/bbl em 01/12 (+4,77% no dia; 0,00% na semana; +4,77% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO)
-- **Petróleo Brent — spot Europa (EIA):** US$ 98,28/bbl em 01/12 (-0,86% no dia; 0,00% na semana; -0,86% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU)
+- **Petróleo WTI — spot Cushing (EIA):** US$ 84,21/bbl em 08/12 (+0,75% no dia; -1,10% na semana; +1,74% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO)
+- **Petróleo Brent — spot Europa (EIA):** US$ 101,36/bbl em 08/12 (+6,48% no dia; +4,61% na semana; +2,25% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU)
 
 Notícias que embasam a análise:
 - [Copom deve manter Selic em 13,75%](https://www.agrolink.com.br/noticias/copom-deve-manter-selic-em-13-75--na-ultima-reuniao-do-ano_522102.html) — Agrolink (09/12 09:15)
@@ -221,7 +221,7 @@ Notícias que embasam a análise:
 | Ativo | Ref. abertura da semana | Atual | Variação (WTD) | Destaque |
 |---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,6934 | R$ 5,6853 | -0,14% | O dólar PTAX registrou variação semanal de -0,14% (−R$ 0,0081) desde 04/12, refletindo ajustes no mercado de câmbio. |
-| Petróleo WTI | US$ 86,72/bbl | US$ 86,72/bbl | 0,00% | O petróleo WTI apresentou variação semanal de 0,00% (US$ 0,00/bbl) desde 01/12, mantendo estabilidade no período. |
+| Petróleo WTI | US$ 85,15/bbl | US$ 84,21/bbl | -1,10% | De US$ 85,15/bbl (04/12) para US$ 84,21/bbl (-1,10% na semana). |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 167,00/sc | -0,60% | Queda de 0,60% refletindo a pressão nos embarques e ajuste de preços locais. |
 | Soja CBOT | US$ 12,5804/bu | US$ 12,6451/bu | +0,51% | Alta de 0,51% impulsionada por movimentos técnicos e recuperação após perdas anteriores. |
 | Milho Campinas-SP | R$ 67,00/sc | R$ 67,00/sc | 0,00% | Estabilidade semanal (0,00%) refletindo a ausência de novos vetores de pressão no físico. |
@@ -237,9 +237,9 @@ Notícias que embasam a análise:
 | Ativo | Ref. início do mês | Atual | Variação (MTD) | Leitura |
 |---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,6853 | +2,44% | No acumulado do mês, o dólar PTAX apresenta alta de +2,44% (+R$ 0,1352) desde 30/11. |
-| Petróleo WTI | US$ 82,77/bbl | US$ 86,72/bbl | +4,77% | O petróleo WTI acumula alta de +4,77% (+US$ 3,95/bbl) desde 30/11. |
+| Petróleo WTI | US$ 82,77/bbl | US$ 84,21/bbl | +1,74% | No mês: de US$ 82,77/bbl (30/11) para US$ 84,21/bbl (+1,74%). |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 167,00/sc | -0,60% | Acumula queda de 0,60%, pressionada pela dinâmica de exportação. |
-| Soja Uberlândia-MG | R$ 158,00/sc | R$ 155,00/sc | -1,90% | No mês: de R$ 158,00/sc (30/11) para R$ 155,00/sc (-1,90%). |
+| Soja Uberlândia-MG | R$ 158,00/sc | R$ 155,00/sc | -1,90% | Recuo de 2,22% no mês, refletindo a pressão sazonal e de mercado. |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 67,00/sc | -2,19% | Acumula queda de 2,19% no mês, pressionado pela dinâmica de oferta. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | Estabilidade de 0,00% no mês, sem oscilações verificadas no período. |
 | Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.644,00/sc | -0,90% | Recuo de 0,90% no acumulado do mês, pressionado pelo cenário de mercado. |
@@ -256,7 +256,7 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 | Ativo | Base atual | Alvo curto prazo / auditoria | Cenário base (mês) | Altista / Baixista | Gatilho |
 |---|---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,6853 (Banco Central do Brasil, 09/12) · Track record: 5/10 bandas acertadas (50,0%) | R$ 5,5082 – R$ 5,8681 até 16/12 (banda ±1,0σ) · Última aferição (09/12): 5,6853 ✅ dentro da banda 5,5098–5,8428 | R$ 5,6853 (30/12) | 📈 R$ 5,9830 (+1,0σ) / 📉 R$ 5,4025 (−1,0σ) | Avanço ou frustração nas negociações do pacote fiscal no Congresso e sinalizações externas sobre juros. · Método: banda de volatilidade (σ diário 1,42%, 55 pregões no histórico). |
-| Petróleo WTI | US$ 86,72/bbl (FRED (Fed de St. Louis), 01/12) · Track record em formação (1ª aferição em 02/12) | US$ 77,41/bbl – US$ 97,15/bbl até 16/12 (banda ±1,0σ) | US$ 86,72/bbl (30/12) | 📈 US$ 100,68/bbl (+1,0σ) / 📉 US$ 74,70/bbl (−1,0σ) | Mudanças na demanda global e novos relatórios de estoques de energia nos Estados Unidos. · Método: banda de volatilidade (σ diário 3,42%, 68 pregões no histórico). |
+| Petróleo WTI | US$ 84,21/bbl (FRED (Fed de St. Louis), 08/12) · Track record: 0/1 bandas acertadas (0,0%) | US$ 78,97/bbl – US$ 89,80/bbl até 16/12 (banda ±1,0σ) · Última aferição (02/12): 87,39 ❌ fora da banda 72,90–85,61 | US$ 84,21/bbl (30/12) | 📈 US$ 92,90/bbl (+1,0σ) / 📉 US$ 76,33/bbl (−1,0σ) | Mudanças na demanda global e novos relatórios de estoques de energia nos Estados Unidos. · Método: banda de volatilidade (σ diário 2,62%, 73 pregões no histórico). |
 | Soja Paranaguá-PR | R$ 167,00/sc (Canal Rural, 08/12) · Track record: 3/4 bandas acertadas (75,0%) | R$ 163,98/sc – R$ 170,07/sc até 16/12 (banda ±1,0σ) · Última aferição (07/12): 168,00 ✅ dentro da banda 161,88–174,36 | R$ 167,00/sc (30/12) | 📈 R$ 171,72/sc (+1,0σ) / 📉 R$ 162,41/sc (−1,0σ) | Mudança significativa no ritmo de embarques ou alteração brusca no câmbio PTAX de R$ 5,6853. · Método: banda de volatilidade (σ diário 0,74%, 13 pregões no histórico). |
 | Milho Campinas-SP | R$ 67,00/sc (Canal Rural, 08/12) · Track record: 2/4 bandas acertadas (50,0%) | R$ 65,57/sc – R$ 67,48/sc até 16/12 (banda ±1,0σ, viés de baixa) · Última aferição (07/12): 67,00 ❌ fora da banda 67,68–69,33 | R$ 66,27/sc (30/12) | 📈 R$ 67,74/sc (+1,0σ) / 📉 R$ 64,84/sc (−1,0σ) | Alterações na política de exportação de proteínas e custos de frete. · Método: banda de volatilidade (σ diário 0,59%, 13 pregões no histórico). |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t (Canal Rural, 08/12) · Track record em formação (1ª aferição em 10/12) | R$ 1.552,92/t – R$ 1.567,11/t até 16/12 (banda ±1,0σ) | R$ 1.560,00/t (30/12) | 📈 R$ 1.570,87/t (+1,0σ) / 📉 R$ 1.549,20/t (−1,0σ) | Mudanças na paridade de importação e fluxo de oferta argentina. · Método: banda de volatilidade (σ diário 0,19%, 13 pregões no histórico). |
@@ -264,7 +264,7 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 | Café Sul de Minas | R$ 1.765,00/sc (Canal Rural, 08/12) · Track record: 4/4 bandas acertadas (100,0%) | R$ 1.710,28/sc – R$ 1.821,47/sc até 16/12 (banda ±1,0σ) · Última aferição (07/12): 1.790,00 ✅ dentro da banda 1.705,34–1.846,30 | R$ 1.765,00/sc (30/12) | 📈 R$ 1.851,99/sc (+1,0σ) / 📉 R$ 1.682,10/sc (−1,0σ) | Mudança drástica nas condições climáticas que afete o enchimento dos grãos. · Método: banda de volatilidade (σ diário 1,29%, 13 pregões no histórico). |
 | Boi gordo SP | R$ 400,00/@ (Canal Rural, 08/12) · Track record: 2/4 bandas acertadas (50,0%) | R$ 394,70/@ – R$ 401,78/@ até 16/12 (banda ±1,0σ, viés de baixa) · Última aferição (07/12): 400,00 ✅ dentro da banda 398,45–404,68 | R$ 397,29/@ (30/12) | 📈 R$ 402,73/@ (+1,0σ) / 📉 R$ 391,93/@ (−1,0σ) | Reação na demanda interna ou alteração significativa no fluxo de exportação. · Método: banda de volatilidade (σ diário 0,36%, 13 pregões no histórico). |
 
-**Track record geral:** 16/26 bandas de curto prazo acertadas (61,5%); viés direcional certo em 6/16.
+**Track record geral:** 16/27 bandas de curto prazo acertadas (59,3%); viés direcional certo em 6/17.
 
 
 ---
@@ -292,4 +292,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 44 usadas de 161 coletadas; 12 fontes responderam, 0 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 09/12/2026 13:47 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 09/12/2026 15:27 BRT._
