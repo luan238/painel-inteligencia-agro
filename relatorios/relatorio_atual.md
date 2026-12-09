@@ -1,10 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Meio do Dia de Quarta-Feira — 09/12/2026**
 
-- **Data e hora da varredura:** 09/12/2026 13:17 BRT
+- **Data e hora da varredura:** 09/12/2026 13:47 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Câmbio recua a R$ 5,6853 sob expectativa fiscal; commodities mistas com soja em alta e boi gordo pressionado. Foco no relatório do USDA e Copom.
+- **Atualização do monitor:** cotações conferidas às 13:47; o texto da análise foi escrito às 13:17 (turno Meio do Dia).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×7)
 
 ---
@@ -29,7 +30,7 @@ Bom dia. É 09/12, 13:17. Iniciamos o giro de mercado da Germinare Agro. No cen�
 | Óleo de Soja CBOT | 57,89 ¢/lb | +0,99% | -2,36% | -0,96% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (08/12) | ok |
 | Soja Paranaguá-PR | R$ 167,00/sc | -0,60% | -0,60% | -0,60% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (08/12) | ok |
 | Soja Cascavel-PR | R$ 156,00/sc | -0,64% | -0,64% | -0,64% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (08/12) | ok |
-| Soja Uberlândia-MG | R$ 154,50/sc | 0,00% | -0,32% | -2,22% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (09/12) | ok |
+| Soja Uberlândia-MG | R$ 155,00/sc | +0,32% | 0,00% | -1,90% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (09/12) | ok |
 | Soja B3 | US$ 27,88/sc | +0,78% | +0,52% | +0,28% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (08/12) | ok |
 | Soja Rosario (BCR) | ARS 575.000/t | 0,00% | 0,00% | +0,88% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (04/12) | ok |
 | Milho CBOT | US$ 4,3700/bu | -1,41% | -1,69% | -0,80% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (08/12) | ok |
@@ -52,7 +53,7 @@ Bom dia. É 09/12, 13:17. Iniciamos o giro de mercado da Germinare Agro. No cen�
 **Spreads calculados:**
 
 - Spread Caroço de Algodão BA − MT: **R$ 237,42/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 715,91 (09/12 vs 04/12)
-- Diferencial Soja Paranaguá − Uberlândia: **R$ 12,50/sc** — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 154,50 (08/12 vs 09/12)
+- Diferencial Soja Paranaguá − Uberlândia: **R$ 12,00/sc** — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 155,00 (08/12 vs 09/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,38/sc** — Milho B3 (2º venc.) 73,25 − Milho B3 68,87 (08/12)
 - Diferencial Café Sul de Minas − Manhuaçu: **R$ 121,00/sc** — Café Sul de Minas 1.765,00 − Café Manhuaçu-MG (Matas de Minas) 1.644,00 (08/12 vs 09/12)
 
@@ -103,7 +104,7 @@ Notícias que embasam a análise:
 - **Óleo de Soja CBOT — 1º vencimento:** 57,89 ¢/lb em 08/12 (+0,99% no dia; -2,36% na semana; -0,96% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 167,00/sc em 08/12 (-0,60% no dia; -0,60% na semana; -0,60% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Cascavel-PR (mercado físico):** R$ 156,00/sc em 08/12 (-0,64% no dia; -0,64% na semana; -0,64% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
-- **Soja — Uberlândia-MG (mercado físico):** R$ 154,50/sc em 09/12 (0,00% no dia; -0,32% na semana; -2,22% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
+- **Soja — Uberlândia-MG (mercado físico):** R$ 155,00/sc em 09/12 (+0,32% no dia; 0,00% na semana; -1,90% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 27,88/sc em 08/12 (+0,78% no dia; +0,52% na semana; +0,28% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Soja — Pizarra Rosario (BCR, Argentina):** ARS 575.000/t em 04/12 (0,00% no dia; 0,00% na semana; +0,88% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
@@ -238,7 +239,7 @@ Notícias que embasam a análise:
 | Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,6853 | +2,44% | No acumulado do mês, o dólar PTAX apresenta alta de +2,44% (+R$ 0,1352) desde 30/11. |
 | Petróleo WTI | US$ 82,77/bbl | US$ 86,72/bbl | +4,77% | O petróleo WTI acumula alta de +4,77% (+US$ 3,95/bbl) desde 30/11. |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 167,00/sc | -0,60% | Acumula queda de 0,60%, pressionada pela dinâmica de exportação. |
-| Soja Uberlândia-MG | R$ 158,00/sc | R$ 154,50/sc | -2,22% | Recuo de 2,22% no mês, refletindo a pressão sazonal e de mercado. |
+| Soja Uberlândia-MG | R$ 158,00/sc | R$ 155,00/sc | -1,90% | No mês: de R$ 158,00/sc (30/11) para R$ 155,00/sc (-1,90%). |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 67,00/sc | -2,19% | Acumula queda de 2,19% no mês, pressionado pela dinâmica de oferta. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | Estabilidade de 0,00% no mês, sem oscilações verificadas no período. |
 | Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.644,00/sc | -0,90% | Recuo de 0,90% no acumulado do mês, pressionado pelo cenário de mercado. |
@@ -291,4 +292,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 44 usadas de 161 coletadas; 12 fontes responderam, 0 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 09/12/2026 13:17 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 09/12/2026 13:47 BRT._
