@@ -1,11 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Sexta-Feira — 11/12/2026**
 
-- **Data e hora da varredura:** 11/12/2026 10:27 BRT
+- **Data e hora da varredura:** 11/12/2026 10:47 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura 11/12: Dólar PTAX a R$ 5,73, inflação em foco e commodities mistas com soja e algodão em alta e boi gordo sob pressão.
-- **Atualização do monitor:** cotações conferidas às 10:27; o texto da análise foi escrito às 09:56 (turno Abertura).
+- **Atualização do monitor:** cotações conferidas às 10:47; o texto da análise foi escrito às 09:56 (turno Abertura).
 - **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×7)
 
 ---
@@ -45,7 +45,7 @@ Bom dia. Hoje é 11/12/2026, 09:56. Iniciamos o dia com o Dólar PTAX cotado a R
 | Caroço de Algodão BA | R$ 953,33/t | 0,00% | 0,00% | -0,35% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (11/12) | ok |
 | Café Arábica B3 | US$ 334,85/sc | +0,16% | +2,67% | +2,51% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (10/12) | ok |
 | Café Conilon B3 | R$ 844,40/sc | -0,73% | -3,96% | -3,96% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (10/12) | ok |
-| Café Sul de Minas | R$ 1.775,00/sc | +0,57% | -0,84% | -1,93% | [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/) (09/12) | ok |
+| Café Sul de Minas | R$ 1.775,00/sc | 0,00% | -0,84% | -1,93% | [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/) (10/12) | ok |
 | Café Manhuaçu-MG (Matas de Minas) | R$ 1.690,00/sc | +2,80% | +1,81% | +1,87% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (11/12) | ok |
 | Boi gordo SP | R$ 395,00/@ | -1,25% | -1,25% | -1,25% | [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/) (10/12) | ok |
 | Boi Gordo B3 | R$ 391,80/@ | -0,25% | -1,83% | -1,25% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (10/12) | ok |
@@ -55,7 +55,7 @@ Bom dia. Hoje é 11/12/2026, 09:56. Iniciamos o dia com o Dólar PTAX cotado a R
 - Spread Caroço de Algodão BA − MT: **R$ 237,42/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 715,91 (11/12 vs 04/12)
 - Diferencial Soja Paranaguá − Uberlândia: **R$ 14,50/sc** — Soja Paranaguá-PR 169,00 − Soja Uberlândia-MG 154,50 (10/12 vs 11/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 5,35/sc** — Milho B3 (2º venc.) 73,78 − Milho B3 68,43 (10/12)
-- Diferencial Café Sul de Minas − Manhuaçu: **R$ 85,00/sc** — Café Sul de Minas 1.775,00 − Café Manhuaçu-MG (Matas de Minas) 1.690,00 (09/12 vs 11/12)
+- Diferencial Café Sul de Minas − Manhuaçu: **R$ 85,00/sc** — Café Sul de Minas 1.775,00 − Café Manhuaçu-MG (Matas de Minas) 1.690,00 (10/12 vs 11/12)
 
 ---
 
@@ -191,7 +191,7 @@ Notícias que embasam a análise:
 **B. Detalhamento com dados e links**
 - **Café Arábica B3 (ICF) — 1º vencimento:** US$ 334,85/sc em 10/12 (+0,16% no dia; +2,67% na semana; +2,51% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Café Conilon B3 (CNL) — 1º vencimento:** R$ 844,40/sc em 10/12 (-0,73% no dia; -3,96% na semana; -3,96% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Café arábica — Sul de Minas-MG:** R$ 1.775,00/sc em 09/12 (+0,57% no dia; -0,84% na semana; -1,93% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/)
+- **Café arábica — Sul de Minas-MG:** R$ 1.775,00/sc em 10/12 (0,00% no dia; -0,84% na semana; -1,93% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/)
 - **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.690,00/sc em 11/12 (+2,80% no dia; +1,81% na semana; +1,87% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
 - **Boi gordo — São Paulo-SP:** R$ 395,00/@ em 10/12 (-1,25% no dia; -1,25% na semana; -1,25% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/)
 - **Boi Gordo B3 (BGI) — 1º vencimento:** R$ 391,80/@ em 10/12 (-0,25% no dia; -1,83% na semana; -1,25% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
@@ -227,7 +227,7 @@ Notícias que embasam a análise:
 | Milho Campinas-SP | R$ 67,00/sc | R$ 67,00/sc | 0,00% | Estabilidade (0,00%) refletindo a falta de liquidez imediata no físico. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | Estabilidade (0,00%) com o mercado aguardando definição de preços frente à oferta argentina. |
 | Algodão pluma MT | 417,00 ¢R$/lb | 431,00 ¢R$/lb | +3,36% | Alta de 3,36% refletindo o ajuste de oferta global reportado pelo USDA. |
-| Café Sul de Minas | R$ 1.790,00/sc | R$ 1.775,00/sc | -0,84% | Recuo de 0,84% na semana, refletindo ajuste frente à volatilidade externa. |
+| Café Sul de Minas | R$ 1.790,00/sc | R$ 1.775,00/sc | -0,84% | De R$ 1.790,00/sc (04/12) para R$ 1.775,00/sc (-0,84% na semana). |
 | Boi gordo SP | R$ 400,00/@ | R$ 395,00/@ | -1,25% | Queda de 1,25% na semana, pressionada pelo escoamento lento da carne e aumento da oferta. |
 
 ---
@@ -242,7 +242,7 @@ Notícias que embasam a análise:
 | Soja Uberlândia-MG | R$ 158,00/sc | R$ 154,50/sc | -2,22% | Apresenta variação negativa de -2,22% desde 30/11, cotada a R$ 154,50/sc. |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 67,00/sc | -2,19% | Queda de 2,19% acumulada desde 30/11, pressionada pela oferta sazonal. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | Estabilidade (0,00%) no mês, sem variação verificada até o momento. |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.690,00/sc | +1,87% | No mês: de R$ 1.659,00/sc (30/11) para R$ 1.690,00/sc (+1,87%). |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.690,00/sc | +1,87% | Alta de 1,39% no mês, sustentada pela dinâmica regional de oferta. |
 | Boi gordo SP | R$ 400,00/@ | R$ 395,00/@ | -1,25% | Queda de 1,25% no mês, consolidando a perda de força do mercado físico. |
 
 _Série diária dos últimos 21 pregões no painel (gráfico mensal). Pregões sem cotação ficam em branco — nada é interpolado._
@@ -261,7 +261,7 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 | Milho Campinas-SP | R$ 67,00/sc (Canal Rural, 10/12) · Track record: 2/6 bandas acertadas (33,3%) | R$ 65,63/sc – R$ 67,46/sc até 18/12 (banda ±1,0σ, viés de baixa) · Última aferição (10/12): 67,00 ❌ fora da banda 67,33–68,67 | R$ 66,35/sc (30/12) | 📈 R$ 67,65/sc (+1,0σ) / 📉 R$ 65,08/sc (−1,0σ) | Mudança brusca na paridade de exportação ou quebra de safra confirmada. · Método: banda de volatilidade (σ diário 0,56%, 14 pregões no histórico). |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t (Canal Rural, 10/12) · Track record: 1/1 bandas acertadas (100,0%) | R$ 1.553,20/t – R$ 1.566,83/t até 18/12 (banda ±1,0σ) · Última aferição (10/12): 1.560,00 ✅ dentro da banda 1.552,54–1.567,50 | R$ 1.560,00/t (30/12) | 📈 R$ 1.569,67/t (+1,0σ) / 📉 R$ 1.550,39/t (−1,0σ) | Alteração na política de importação ou surpresa negativa na qualidade da safra argentina. · Método: banda de volatilidade (σ diário 0,18%, 14 pregões no histórico). |
 | Algodão pluma MT | 431,00 ¢R$/lb (Canal Rural, 10/12) · Track record: 1/1 bandas acertadas (100,0%) | 424,73 ¢R$/lb – 450,38 ¢R$/lb até 18/12 (banda ±1,0σ, viés de alta) · Última aferição (10/12): 431,00 ✅ dentro da banda 410,45–437,30 | 440,03 ¢R$/lb (30/12) | 📈 458,66 ¢R$/lb (+1,0σ) / 📉 422,16 ¢R$/lb (−1,0σ) | Mudança climática drástica nas regiões produtoras brasileiras ou reversão da tendência de consumo global. · Método: banda de volatilidade (σ diário 1,20%, 14 pregões no histórico). |
-| Café Sul de Minas | R$ 1.775,00/sc (Canal Rural, 09/12) · Track record: 6/6 bandas acertadas (100,0%) | R$ 1.745,79/sc – R$ 1.865,59/sc até 18/12 (banda ±1,0σ, viés de alta) · Última aferição (10/12): 1.775,00 ✅ dentro da banda 1.735,33–1.836,12 | R$ 1.815,59/sc (30/12) | 📈 R$ 1.899,58/sc (+1,0σ) / 📉 R$ 1.735,32/sc (−1,0σ) | Mudança brusca na paridade cambial ou reversão da tendência de alta em NY. · Método: banda de volatilidade (σ diário 1,25%, 14 pregões no histórico). |
+| Café Sul de Minas | R$ 1.775,00/sc (Canal Rural, 10/12) · Track record: 6/6 bandas acertadas (100,0%) | R$ 1.748,96/sc – R$ 1.855,47/sc até 18/12 (banda ±1,0σ, viés de alta) · Última aferição (10/12): 1.775,00 ✅ dentro da banda 1.735,33–1.836,12 | R$ 1.812,49/sc (30/12) | 📈 R$ 1.889,86/sc (+1,0σ) / 📉 R$ 1.738,29/sc (−1,0σ) | Mudança brusca na paridade cambial ou reversão da tendência de alta em NY. · Método: banda de volatilidade (σ diário 1,21%, 15 pregões no histórico). |
 | Boi gordo SP | R$ 395,00/@ (Canal Rural, 10/12) · Track record: 2/6 bandas acertadas (33,3%) | R$ 387,62/@ – R$ 397,49/@ até 18/12 (banda ±1,0σ, viés de baixa) · Última aferição (10/12): 395,00 ❌ fora da banda 396,27–403,77 | R$ 391,50/@ (30/12) | 📈 R$ 398,53/@ (+1,0σ) / 📉 R$ 384,60/@ (−1,0σ) | Redução significativa nas escalas de abate ou aumento inesperado na demanda chinesa. · Método: banda de volatilidade (σ diário 0,51%, 14 pregões no histórico). |
 
 **Track record geral:** 22/38 bandas de curto prazo acertadas (57,9%); viés direcional certo em 9/22.
@@ -292,4 +292,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - **Notícias:** 37 usadas de 156 coletadas; 12 fontes responderam, 0 falharam.
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 11/12/2026 10:27 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 11/12/2026 10:47 BRT._
