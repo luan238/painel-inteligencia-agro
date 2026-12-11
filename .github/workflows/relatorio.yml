@@ -73,6 +73,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+          USDA_FAS_API_KEY: ${{ secrets.USDA_FAS_API_KEY }}   # opcional: dados oficiais do USDA
           TURNO: ${{ inputs.turno }}
           SEM_IA: ${{ inputs.sem_ia }}
         run: |

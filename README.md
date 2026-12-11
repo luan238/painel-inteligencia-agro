@@ -122,7 +122,7 @@ O painel fica atualizado de três formas, sem ninguém precisar colar JSON:
 | Como | Quando | O que faz | Tempo |
 |---|---|---|---|
 | **Monitor de cotações** (automático, pelo Plantão) | a cada 20 min, seg–sex, das 9h07 às 19h47 | Confere **só as cotações**. Se alguma mudou, republica os números. A análise escrita continua com o horário em que foi feita. Se nada mudou, não publica nada. | 1–2 min |
-| **Boletim completo** (automático, pelo Plantão) | 08:41, 13:17, 19:43 e domingo 17:11 | Cotações + notícias + análise da IA verificada | 5–40 min* |
+| **Boletim completo** (automático, pelo Plantão) | seg–sex a cada 3 h (07:41, 10:41, 13:41, 16:41, 19:43) e domingo 17:11 | Cotações + notícias + análise da IA verificada | 5–40 min* |
 | **Botão 🔄 Atualizar agora** (no painel) | quando você quiser | **Completo**: o boletim inteiro. **Rápido**: só as cotações (monitor). Acompanha o progresso e recarrega o painel sozinho | 2–40 min* |
 
 \* 4–8 min com a fila de APIs gratuitas; 20–40 min quando a análise é escrita pela IA local (sem limite).
@@ -155,8 +155,8 @@ Para revogar, apague a chave no GitHub.
 
 | Turno | Quando |
 |---|---|
-| Abertura | seg–sex 08:41 |
-| Meio do dia | seg–sex 13:17 (PTAX publicada) |
+| Abertura | seg–sex 07:41 e 10:41 |
+| Meio do dia | seg–sex 13:41 e 16:41 (PTAX publicada) |
 | Fechamento | seg–sex 19:43 (Cepea, B3 e Chicago fechados) |
 | Balanço da semana | domingo 17:11 |
 | Monitor de cotações | seg–sex, a cada 20 min, 09:07–19:47 |
@@ -172,7 +172,7 @@ cumpre a agenda é o **Plantão** (`.github/workflows/plantao.yml`):
 - só existe um plantão por vez: um chamado que encontra outro ativo encerra em segundos (aparece como
   ✅ curto na aba Actions — é normal).
 
-Os horários ficam em `config/configuracoes.yaml → agenda` (sempre entre aspas, ex.: `"13:17"`).
+Os horários ficam em `config/configuracoes.yaml → agenda` (sempre entre aspas, ex.: `"13:41"`). As projeções só são registradas no fechamento.
 O botão **🔄 Atualizar agora** do painel também acorda o Plantão, caso ele esteja parado.
 
 ---
@@ -232,10 +232,12 @@ Com duas fontes para o mesmo indicador, a primeira vale e a segunda faz a **chec
 |---|---|
 | `boletim_atual.json` | O que o painel lê: as mesmas chaves de antes, mais `audio_script`, `ndf_parameters`, `data_quality` e `trusted_sources` |
 | `relatorios/relatorio_atual.md` | Relatório completo nas 8 seções (🎧 versão para ouvir, 📈 panorama, 🌱 análise por complexo, 📅 WTD, 🗓️ MTD, 🎯 projeções, 💡 pílula, 💻 payload) e mais a seção 🛡️ qualidade |
-| `relatorios/arquivo/AAAA/MM/` | Cópia de todos os boletins (auditoria) |
+| `relatorios/arquivo/AAAA/MM/` | Cópia de todos os boletins (auditoria); com mais de 30 dias vão para `relatorios/arquivo/AAAA-MM.zip` |
 | `data/historico.csv` | Toda cotação coletada, com fonte, link, horário e status |
 | `data/projecoes.jsonl` | Cada projeção registrada e o resultado da aferição |
-| `data/noticias/AAAA-MM-DD.json` | Notícias coletadas e status de cada fonte |
+| `data/noticias/AAAA-MM-DD.json` | Notícias coletadas, status de cada fonte e dos dados oficiais; com mais de 30 dias vão para `data/noticias/AAAA-MM.zip` |
+| `data/argentina_estimativas.json` | Resumo das estimativas oficiais de safra da Argentina (renovado a cada 7 dias) |
+| `data/conab.json` | Preços semanais da Conab por estado (gravado pelo runner do seu computador) |
 | `data/ultima_analise.json` | Última análise verificada (o monitor a reaproveita entre os turnos) |
 | `data/estado_cotacoes.json` | Cotações do último boletim publicado (é com ele que o monitor detecta mudança) |
 
@@ -247,6 +249,30 @@ Com duas fontes para o mesmo indicador, a primeira vale e a segunda faz a **chec
 - Gráfico mensal **sem interpolação**: antes, o painel desenhava uma curva inventada quando faltava histórico.
 - Os links das notícias citadas no texto são clicáveis.
 - Botão **🔄 Atualizar agora** e recarga automática quando sai boletim novo.
+- Aba **⏱️ Cotações ao vivo**: dólar comercial (AwesomeAPI, a cada minuto) e gráficos gratuitos do TradingView
+  com CBOT, ICE e B3 no atraso de cada bolsa. Ficam só na tela; o boletim segue com os dados conferidos.
+- Celulares pequenos (até 480 px) com layout próprio.
+
+## Dados oficiais gratuitos no boletim (`config/configuracoes.yaml → fundamentos`)
+
+Entram como "notícias de dados", com os números no resumo, para a IA citar e o verificador conferir.
+
+| Dado | Fonte | O que você precisa fazer |
+|---|---|---|
+| Oferta e demanda (PSD) e Export Sales semanais, com a China | API do USDA FAS | Criar a chave grátis em api.data.gov/signup e salvar no secret `USDA_FAS_API_KEY`. Sem ela, o USDA é pulado |
+| Chuva dos últimos 7 dias e previsão nas regiões produtoras | Open-Meteo | Nada |
+| Estimativas de safra da Argentina | MAGyP (dados abertos) | Nada |
+| Preços semanais ao produtor por estado | Conab | Instalar um runner no seu computador (abaixo) |
+| Indicadores Cepea direto na fonte (checagem cruzada) | CEPEA | Rodar **Checar fontes** uma vez |
+
+**Conab pelo seu computador:** os sites gov.br não respondem aos servidores do GitHub. Em
+*Settings → Actions → Runners → New self-hosted runner*, siga os passos para o seu sistema e deixe o
+runner ligado. Depois crie a variável `RUNNER_LOCAL` = `true` em *Settings → Secrets and variables →
+Actions → Variables*. O workflow **Conab (computador local)** roda nos dias úteis às 08:17 e grava
+`data/conab.json`. Sem a variável, ele é pulado e nada fica na fila.
+
+**Testes automáticos:** cada push em `main` roda `pytest` (workflow **Testes**), e o Dependabot propõe
+atualizações das actions e das bibliotecas uma vez por mês.
 
 ---
 

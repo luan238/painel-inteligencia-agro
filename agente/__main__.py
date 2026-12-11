@@ -289,6 +289,12 @@ def _publicar(cfg: Config, *, agora, turno, modo, metricas, spreads, ndf, saca_u
         shutil.copy(destino, arquivo / f"{base}.json")
         (arquivo / f"{base}.md").write_text(md, encoding="utf-8")
     cfg.caminho("estado_cotacoes").write_text(json.dumps(valores, ensure_ascii=False, indent=1), encoding="utf-8")
+    if modo == "completo" and cfg.geral.get("compactar_apos_dias"):
+        from .compactar import compactar_pasta
+        dias = cfg.geral["compactar_apos_dias"]
+        n = sum(compactar_pasta(cfg.caminho(c), agora.date(), dias) for c in ("arquivo_dir", "noticias_dir"))
+        if n:
+            log(f"  {n} arquivo(s) com mais de {dias} dias compactado(s) em .zip mensal")
     log(f"✔ Boletim publicado ({modo}): {destino} · {validos}/{len(metricas)} indicadores")
     return 0
 
@@ -321,13 +327,19 @@ def executar(cfg: Config, agora: datetime | None = None, turno: str | None = Non
             st = coletor.status[-1]
             log(f"  notícias {st['status']:<9} {fonte['nome'][:34]:<34} {st['itens_na_janela']:>3} na janela ({st['modo'] or '—'})")
     prioridades = {f["nome"]: f.get("prioridade", 3) for f in cfg.fontes}
+    status_dados = []
+    if g.get("fundamentos", {}).get("ativo"):
+        from .coletores import fundamentos
+        dados_oficiais, status_dados = fundamentos.coletar(cliente, g["fundamentos"], cfg.raiz, agora, log=log)
+        todas += dados_oficiais
+        prioridades.update({f: 1 for f in fundamentos.FONTES})
     por_bloco = selecionar(todas, cfg.blocos, prioridades, g["noticias"].get("max_por_bloco", 10), agora)
     selecionadas = list({n.id: n for lista in por_bloco.values() for n in lista}.values())
     coletor.completar_resumos(selecionadas)
     pasta_not = cfg.caminho("noticias_dir")
     pasta_not.mkdir(parents=True, exist_ok=True)
     (pasta_not / f"{hoje.isoformat()}.json").write_text(json.dumps(
-        {"gerado_em": agora.isoformat(), "status_fontes": coletor.status,
+        {"gerado_em": agora.isoformat(), "status_fontes": coletor.status, "status_dados_oficiais": status_dados,
          "noticias": [n.como_dict() for n in todas]}, ensure_ascii=False, indent=1), encoding="utf-8")
     checagem["feeds"] = {**checagem.get("feeds", {}), **coletor.feeds}
     cfg.caminho("checagem_fontes").parent.mkdir(parents=True, exist_ok=True)
@@ -578,6 +590,7 @@ def main(argv=None) -> int:
     sub.add_parser("checar-fontes", help="testa todas as fontes")
     sub.add_parser("validar-config", help="confere os arquivos de configuração")
     sub.add_parser("testar-ia", help="testa cada API gratuita da fila (chaves e modelos)")
+    sub.add_parser("conab", help="baixa os preços semanais da Conab para data/conab.json (runner local)")
     a = sub.add_parser("adicionar-fonte", help="inclui um site em config/fontes.yaml")
     a.add_argument("--nome", required=True)
     a.add_argument("--url", required=True)
@@ -597,6 +610,9 @@ def main(argv=None) -> int:
         return checar_fontes(cfg)
     if comando == "testar-ia":
         return testar_ia(cfg)
+    if comando == "conab":
+        from .coletores.fundamentos import baixar_conab
+        return baixar_conab(cfg.geral.get("fundamentos", {}).get("conab", {}), cfg.raiz, Cliente(cfg.geral["coleta"]))
     if comando == "monitorar":
         if not cfg.problemas():
             from .calendario import eh_dia_util

@@ -1,0 +1,32 @@
+name: Conab (computador local)
+
+# Os sites gov.br da Conab não respondem aos servidores do GitHub. Este workflow roda num
+# "self-hosted runner" instalado no seu computador (rede brasileira), baixa os preços
+# semanais por estado e grava data/conab.json, que o boletim lê nas execuções seguintes.
+# Só roda depois de criar a variável do repositório RUNNER_LOCAL = true (Settings →
+# Secrets and variables → Actions → Variables); sem ela, o job é pulado e nada fica na fila.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 11 * * 1-5"     # dias úteis 08:17 BRT (o computador precisa estar ligado)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: conab
+  cancel-in-progress: false
+
+jobs:
+  conab:
+    if: vars.RUNNER_LOCAL == 'true'
+    runs-on: self-hosted
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m agente conab
+      - run: python scripts/salvar_no_git.py data/conab.json "Conab: preços semanais por UF"

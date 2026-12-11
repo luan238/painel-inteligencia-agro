@@ -109,7 +109,7 @@ class Cliente:
 
     # --------------------------------------------------------------- acesso
     def obter(self, url: str, *, ignorar_robots: bool = False, metodo: str = "GET",
-              dados: dict | None = None) -> Resposta:
+              dados: dict | None = None, cabecalhos: dict | None = None) -> Resposta:
         if not ignorar_robots and not self.permitido(url):
             self.log.append({"url": url, "status": "robots"})
             raise BloqueadoPorRobots(f"robots.txt de {urlparse(url).netloc} não permite ler {url}")
@@ -121,7 +121,7 @@ class Cliente:
         if self._falhas_host.get(host, 0) >= 1:
             raise ErroColeta(f"{host} fora do alcance nesta execução (falhas de conexão repetidas)")
         try:
-            resp = self._baixar(url, metodo, dados)
+            resp = self._baixar(url, metodo, dados, cabecalhos)
         except ErroColeta as e:
             self._falhas_host[host] = self._falhas_host.get(host, 0) + 1
             self._falhas_url[url] = e
@@ -136,18 +136,18 @@ class Cliente:
             raise erro
         return resp
 
-    def _baixar(self, url: str, metodo: str, dados: dict | None) -> Resposta:
+    def _baixar(self, url: str, metodo: str, dados: dict | None, cabecalhos: dict | None = None) -> Resposta:
         if _transporte is not None:
-            return _transporte(url, metodo, dados, {})
+            return _transporte(url, metodo, dados, dict(cabecalhos or {}))
         host = urlparse(url).netloc
         espera = self.pausa - (time.monotonic() - self._ultimo_acesso.get(host, 0))
         if espera > 0:
             time.sleep(espera)
         try:
             if metodo == "POST":
-                r = self.sessao.post(url, data=dados, timeout=(8, self.timeout))
+                r = self.sessao.post(url, data=dados, headers=cabecalhos, timeout=(8, self.timeout))
             else:
-                r = self.sessao.get(url, timeout=(8, self.timeout))
+                r = self.sessao.get(url, headers=cabecalhos, timeout=(8, self.timeout))
         except requests.RequestException as e:
             raise ErroColeta(f"falha de conexão em {url}: {type(e).__name__}: {e}") from e
         finally:

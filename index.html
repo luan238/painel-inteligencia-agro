@@ -192,6 +192,8 @@
       word-break: break-word;
     }
 
+    .tv-caixa { width: 100%; min-height: 560px; border-radius: 10px; overflow: hidden; }
+    .tv-caixa iframe { width: 100% !important; }
     .nutre-card {
       background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: 10px;
       padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between;
@@ -371,6 +373,7 @@
         <button class="tab-btn" onclick="trocarAba('aba-noticias', this)">Central de Notícias</button>
         <button class="tab-btn" onclick="trocarAba('aba-ndf', this)">Câmbio (NDF)</button>
         <button class="tab-btn" onclick="trocarAba('aba-base', this)">Projeções</button>
+        <button class="tab-btn" onclick="trocarAba('aba-aovivo', this); abrirAoVivo()">⏱️ Cotações ao vivo</button>
         <button class="tab-btn" onclick="trocarAba('aba-clima', this); carregarClima()">🌦️ Clima & Câmbio ao vivo</button>
         <button class="tab-btn" id="btn-aba-fontes" onclick="trocarAba('aba-fontes', this)">🌐 Fontes & Qualidade</button>
       </div>
@@ -449,6 +452,15 @@
       </section>
 
       <!-- ABA FONTES & QUALIDADE (gerada pelo agente automático) -->
+      <section id="aba-aovivo" class="tab-panel">
+        <div class="section-divider-title">Dólar comercial ao vivo (AwesomeAPI)</div>
+        <div class="ref-box">Lido direto no seu navegador e atualizado a cada minuto enquanto esta aba estiver aberta. Não faz parte do boletim nem da análise da IA. <span id="aovivo-hora"></span></div>
+        <div class="cards-grid-3" id="grid-moedas-vivo"></div>
+        <div class="section-divider-title" style="margin-top:20px;">Bolsas: CBOT, ICE e B3 (gráficos gratuitos do TradingView)</div>
+        <div class="ref-box">Preços com o atraso de cada bolsa (cerca de 10 a 15 minutos). Se um contrato aparecer vazio, a bolsa não libera esse dado no gráfico gratuito.</div>
+        <div id="tv-cotacoes" class="tv-caixa"></div>
+      </section>
+
       <section id="aba-clima" class="tab-panel">
         <div class="section-divider-title">Clima nas praças produtoras (Open-Meteo) e câmbio ao vivo (Frankfurter)</div>
         <div class="ref-box">Dados de APIs públicas gratuitas, lidas direto no seu navegador. Não fazem parte do boletim nem da análise da IA.</div>
@@ -1192,6 +1204,62 @@
           `<div class="nutre-card"><label class="card-top-label">USD / ${esc(m)}</label><div style="font-size:22px;font-weight:700;">${Number(v).toFixed(4)}</div>
            <div style="font-size:12px;">Referência de ${esc(c.date)}</div></div>`).join('');
       } catch (e) { document.getElementById('grid-cambio-vivo').innerHTML = '<div class="ref-box">Câmbio indisponível agora.</div>'; }
+    }
+
+
+    // ---- Cotações ao vivo: dólar (AwesomeAPI, a cada 60 s) e widget gratuito do TradingView (atraso da bolsa)
+    const MOEDAS_VIVO = ['USD-BRL', 'EUR-BRL', 'CNY-BRL', 'USD-ARS'];
+    const SIMBOLOS_TV = [
+      { name: 'Grãos (CBOT)', symbols: [
+        { name: 'CBOT:ZS1!', displayName: 'Soja' }, { name: 'CBOT:ZM1!', displayName: 'Farelo de soja' },
+        { name: 'CBOT:ZL1!', displayName: 'Óleo de soja' }, { name: 'CBOT:ZC1!', displayName: 'Milho' },
+        { name: 'CBOT:ZW1!', displayName: 'Trigo' }] },
+      { name: 'Softs e boi (ICE / CME)', symbols: [
+        { name: 'ICEUS:KC1!', displayName: 'Café arábica' }, { name: 'ICEUS:CT1!', displayName: 'Algodão' },
+        { name: 'CME:LE1!', displayName: 'Boi (Chicago)' }] },
+      { name: 'B3', symbols: [
+        { name: 'BMFBOVESPA:CCM1!', displayName: 'Milho B3' }, { name: 'BMFBOVESPA:BGI1!', displayName: 'Boi gordo B3' },
+        { name: 'BMFBOVESPA:SJC1!', displayName: 'Soja B3' }, { name: 'BMFBOVESPA:ICF1!', displayName: 'Café B3' },
+        { name: 'BMFBOVESPA:DOL1!', displayName: 'Dólar futuro B3' }] }
+    ];
+    let timerAoVivo = null, tvCarregado = false;
+    async function carregarMoedasVivo() {
+      const grid = document.getElementById('grid-moedas-vivo');
+      try {
+        const r = await fetch('https://economia.awesomeapi.com.br/json/last/' + MOEDAS_VIVO.join(','));
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const c = await r.json();
+        grid.innerHTML = MOEDAS_VIVO.map(k => c[k.replace('-', '')]).filter(Boolean).map(m => {
+          const pct = Number(m.pctChange), cor = pct > 0 ? 'var(--green)' : (pct < 0 ? '#ff5252' : 'inherit');
+          return `<div class="nutre-card"><label class="card-top-label">${esc(m.code)} / ${esc(m.codein)}</label>
+            <div style="font-size:22px;font-weight:700;">${Number(m.bid).toFixed(4)}</div>
+            <div style="font-size:13px;color:${cor};">${pct > 0 ? '+' : ''}${pct.toFixed(2)}% no dia</div>
+            <div style="font-size:12px;">Máx. ${Number(m.high).toFixed(4)} · Mín. ${Number(m.low).toFixed(4)}<br>${esc(m.create_date)}</div></div>`;
+        }).join('');
+        document.getElementById('aovivo-hora').textContent = 'Última leitura: ' + new Date().toLocaleTimeString('pt-BR');
+      } catch (e) {
+        grid.innerHTML = '<div class="ref-box">Dólar indisponível agora (' + esc(e.message) + '). Nova tentativa em 1 minuto.</div>';
+      }
+    }
+    function carregarTradingView() {
+      if (tvCarregado) return;
+      tvCarregado = true;
+      const caixa = document.getElementById('tv-cotacoes');
+      caixa.innerHTML = '<div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>';
+      const sc = document.createElement('script');
+      sc.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js';
+      sc.async = true;
+      sc.text = JSON.stringify({ width: '100%', height: 560, symbolsGroups: SIMBOLOS_TV, showSymbolLogo: false,
+                                 colorTheme: 'dark', isTransparent: true, locale: 'br' });
+      sc.onerror = () => { caixa.innerHTML = '<div class="ref-box">Os gráficos do TradingView não carregaram agora.</div>'; };
+      caixa.firstChild.appendChild(sc);
+    }
+    function abrirAoVivo() {
+      carregarTradingView();
+      carregarMoedasVivo();
+      if (!timerAoVivo) timerAoVivo = setInterval(() => {
+        if (document.getElementById('aba-aovivo').classList.contains('active') && !document.hidden) carregarMoedasVivo();
+      }, 60 * 1000);
     }
 
     window.addEventListener('DOMContentLoaded', () => carregarBoletim());

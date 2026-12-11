@@ -34,6 +34,9 @@ saidas:
   ultima_analise: data/ultima_analise.json     # última análise verificada (o monitor reaproveita)
   estado_cotacoes: data/estado_cotacoes.json   # cotações do último boletim publicado
 
+# cópias de boletins e notícias brutas com mais de N dias vão para um .zip por mês (0 = desliga)
+compactar_apos_dias: 30
+
 coleta:
   tempo_limite_s: 25
   tentativas: 3
@@ -125,3 +128,30 @@ llm:
     tempo_limite_s: 1500          # sem placa de vídeo cada resposta leva alguns minutos
     max_tokens: 3000
     espera_preparo_s: 900         # no GitHub a IA local é instalada em segundo plano; espera até isso se precisar dela
+
+# Dados oficiais gratuitos levados ao boletim como "notícias de dados" (agente/coletores/fundamentos.py)
+fundamentos:
+  ativo: true
+  usda:                                    # api.fas.usda.gov — chave grátis do api.data.gov no secret USDA_FAS_API_KEY
+    chave_env: USDA_FAS_API_KEY            # sem a chave, o USDA é pulado sem erro
+    produtos: {soja: "2222000", milho: "0440000", farelo de soja: "0813100", trigo: "0410000"}   # PSD
+    esr: {soja: "801", milho: "401", farelo de soja: "901", trigo: "107"}                          # Export Sales
+  clima:                                   # Open-Meteo (sem chave): [latitude, longitude]
+    regioes:
+      Sorriso (MT): [-12.55, -55.72]
+      Rio Verde (GO): [-17.80, -50.93]
+      Cascavel (PR): [-24.96, -53.46]
+      Passo Fundo (RS): [-28.26, -52.41]
+      Pergamino (Argentina): [-33.89, -60.57]
+      Des Moines (Iowa, EUA): [41.59, -93.62]
+      Champaign (Illinois, EUA): [40.12, -88.24]
+  argentina:                               # MAGyP, dados abertos (CSV grande: resumo em cache)
+    recurso_id: 95d066e6-8a0f-4a80-b59d-6f28f88eacd5
+    cache: data/argentina_estimativas.json
+    atualizar_dias: 7
+  conab:                                   # gravado pelo runner local (workflow "Conab (computador local)")
+    url: https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt
+    arquivo: data/conab.json
+    validade_dias: 10
+    ufs: [MT, PR, GO, RS, MS]
+    produtos: [soja, milho]
