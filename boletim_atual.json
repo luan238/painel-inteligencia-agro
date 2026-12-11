@@ -2,7 +2,7 @@
   "metadata": {
     "target_regions": "Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3",
     "scope": "Abertura 11/12: Dólar PTAX a R$ 5,73, inflação em foco e commodities mistas com soja e algodão em alta e boi gordo sob pressão.",
-    "timestamp": "11/12/2026 10:47 BRT — cotações atualizadas pelo monitor · análise do Abertura das 09:56",
+    "timestamp": "11/12/2026 12:27 BRT — cotações atualizadas pelo monitor · análise do Abertura das 09:56",
     "analyst": "Analista Sênior e Estrategista de Derivativos - Germinare Agro"
   },
   "executive_summary": {
@@ -27,10 +27,10 @@
       "oleo_soja_cbot": "58,15 ¢/lb [Dic-26] (+0,89% no dia · -1,92% na semana) — BCR – Bolsa de Comercio de Rosario, 10/12",
       "soja_paranagua": "R$ 169,00/sc (0,00% no dia · +0,60% na semana) — Canal Rural, 10/12",
       "soja_parana": "R$ 158,00/sc (0,00% no dia · +0,64% na semana) — Canal Rural, 10/12",
-      "soja_uberlandia": "R$ 154,50/sc [Soja em Grão Sc 60Kg] (-0,32% no dia · -0,32% na semana) — Agrolink, 11/12",
+      "soja_uberlandia": "R$ 155,00/sc [Soja em Grão Sc 60Kg] (0,00% no dia · 0,00% na semana) — Agrolink, 11/12",
       "soja_b3": "US$ 28,04/sc (+0,20% no dia · +1,11% na semana) — B3 Agro, 10/12",
       "soja_rosario": "ARS 570.000/t [Soja] (-0,87% no dia · -0,87% na semana) — BCR – Bolsa de Comercio de Rosario, 10/12",
-      "spread_soja_porto_uberlandia": "R$ 14,50/sc — Soja Paranaguá-PR 169,00 − Soja Uberlândia-MG 154,50 (10/12 vs 11/12)"
+      "spread_soja_porto_uberlandia": "R$ 14,00/sc — Soja Paranaguá-PR 169,00 − Soja Uberlândia-MG 155,00 (10/12 vs 11/12)"
     },
     "complexo_milho_e_ddgs": {
       "milho_cbot": "US$ 4,3174/bu [Dic-26] (-1,71% no dia · -2,87% na semana) — BCR – Bolsa de Comercio de Rosario, 10/12",
@@ -704,7 +704,7 @@
         "sunday_open_ref": 1790.0,
         "current_value": 1775.0,
         "weekly_change_pct": -0.84,
-        "weekly_driver": "De R$ 1.790,00/sc (04/12) para R$ 1.775,00/sc (-0,84% na semana)."
+        "weekly_driver": "Recuo de 0,84% na semana, refletindo ajuste frente à volatilidade externa."
       },
       {
         "asset": "Boi gordo SP",
@@ -845,9 +845,9 @@
         "unit": "R$/sc",
         "month_open_value": 158.0,
         "mid_month_10_oct": 159.0,
-        "current_value": 154.5,
-        "mtd_change_pct": -2.22,
-        "monthly_narrative": "Apresenta variação negativa de -2,22% desde 30/11, cotada a R$ 154,50/sc.",
+        "current_value": 155.0,
+        "mtd_change_pct": -1.9,
+        "monthly_narrative": "No mês: de R$ 158,00/sc (30/11) para R$ 155,00/sc (-1,90%).",
         "daily_history": [
           null,
           null,
@@ -869,7 +869,7 @@
           154.5,
           155.0,
           155.0,
-          154.5
+          155.0
         ]
       },
       {
@@ -1109,12 +1109,12 @@
     "saca_usd": 28.04
   },
   "data_quality": {
-    "gerado_em": "2026-12-11T10:47-03:00",
+    "gerado_em": "2026-12-11T12:27-03:00",
     "turno": "abertura",
     "versao_agente": "1.0.0",
     "modo_atualizacao": "cotacoes",
     "analise_gerada_em": "2026-12-11T09:56-03:00",
-    "cotacoes_atualizadas_em": "2026-12-11T10:47-03:00",
+    "cotacoes_atualizadas_em": "2026-12-11T12:27-03:00",
     "indicadores": {
       "total": 29,
       "ok": 29,
@@ -1305,12 +1305,19 @@
         "data": "2026-12-10",
         "fonte": "Canal Rural",
         "url": "https://www.canalrural.com.br/cotacoes/soja/",
-        "mensagens": [],
+        "mensagens": [
+          "confirmado por 2 fontes (diferença 1,00%)"
+        ],
         "fontes": [
           {
             "fonte": "Canal Rural",
             "status": "ok",
             "mensagem": "1 valor(es); último 169.0 em 10/12/2026 · regex 'Paranagu[aá]\\s+PR\\s+[^$]{0,40}?R\\$\\s*([\\'"
+          },
+          {
+            "fonte": "CEPEA / ESALQ",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 167.33 em 10/12/2026 · regex '\\d{2}/\\d{2}/\\d{4}\\s+([\\d.]+,\\d{2})'"
           }
         ]
       },
@@ -1339,7 +1346,7 @@
         "nome_curto": "Soja Uberlândia-MG",
         "bloco": "complexo_soja",
         "status": "ok",
-        "valor": "R$ 154,50/sc",
+        "valor": "R$ 155,00/sc",
         "data": "2026-12-11",
         "fonte": "Agrolink",
         "url": "https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes",
@@ -1348,7 +1355,7 @@
           {
             "fonte": "Agrolink",
             "status": "ok",
-            "mensagem": "1 valor(es); último 154.5 em 11/12/2026 · tabela '' · linha 'Soja em Grão Sc 60Kg' · coluna 'Preço (R$)'"
+            "mensagem": "1 valor(es); último 155.0 em 11/12/2026 · tabela '' · linha 'Soja em Grão Sc 60Kg' · coluna 'Preço (R$)'"
           }
         ]
       },
@@ -1419,12 +1426,19 @@
         "data": "2026-12-10",
         "fonte": "Canal Rural",
         "url": "https://www.canalrural.com.br/cotacoes/milho/",
-        "mensagens": [],
+        "mensagens": [
+          "confirmado por 2 fontes (diferença 0,87%)"
+        ],
         "fontes": [
           {
             "fonte": "Canal Rural",
             "status": "ok",
             "mensagem": "1 valor(es); último 67.0 em 10/12/2026 · regex 'Campinas\\s+SP\\s+[^$]{0,40}?R\\$\\s*([\\d.]+'"
+          },
+          {
+            "fonte": "CEPEA / ESALQ",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 66.42 em 10/12/2026 · regex '\\d{2}/\\d{2}/\\d{4}\\s+([\\d.]+,\\d{2})'"
           }
         ]
       },
@@ -1666,12 +1680,19 @@
         "data": "2026-12-10",
         "fonte": "Canal Rural",
         "url": "https://www.canalrural.com.br/cotacoes/boi/",
-        "mensagens": [],
+        "mensagens": [
+          "confirmado por 2 fontes (diferença 0,34%)"
+        ],
         "fontes": [
           {
             "fonte": "Canal Rural",
             "status": "ok",
             "mensagem": "1 valor(es); último 395.0 em 10/12/2026 · regex 'S[aã]o Paulo\\s+SP\\s+arroba\\s+R\\$\\s*([\\d.'"
+          },
+          {
+            "fonte": "CEPEA / ESALQ",
+            "status": "ok",
+            "mensagem": "1 valor(es); último 396.35 em 10/12/2026 · regex '\\d{2}/\\d{2}/\\d{4}\\s+([\\d.]+,\\d{2})'"
           }
         ]
       },
@@ -1760,7 +1781,7 @@
   "trusted_sources": {
     "repo": "luan238/painel-inteligencia-agro",
     "arquivo": "config/fontes.yaml",
-    "gerado_em": "2026-12-11T10:47-03:00",
+    "gerado_em": "2026-12-11T12:27-03:00",
     "regioes": [
       {
         "regiao": "Brasil",
@@ -1902,11 +1923,11 @@
             "url": "https://www.cepea.esalq.usp.br/",
             "tipo": "cotacoes",
             "idioma": "pt",
-            "prioridade": 1,
-            "ativa": false,
-            "observacao": "Desativada. Os indicadores Cepea chegam via Notícias Agrícolas.",
-            "status": "desativada",
-            "detalhe": "fora do uso (ativa: false)"
+            "prioridade": 3,
+            "ativa": true,
+            "observacao": "Religada em 11/12/2026 como checagem cruzada (soja Paranaguá, milho Campinas e boi SP), lendo o Cepea direto. A Notícias Agrícolas recusa robôs. O agente respeita o robots.txt; rode Checar fontes para confirmar.",
+            "status": "ok",
+            "detalhe": "cotações: 3/3 leituras ok"
           }
         ]
       },
