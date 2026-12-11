@@ -49,7 +49,7 @@ jobs:
           echo "OLLAMA_EM_PREPARO=1" >> "$GITHUB_ENV"
           echo "IA_LOCAL_STATUS=$RUNNER_TEMP/ia_local_status" >> "$GITHUB_ENV"
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
