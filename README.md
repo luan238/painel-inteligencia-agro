@@ -260,8 +260,8 @@ Entram como "notícias de dados", com os números no resumo, para a IA citar e o
 | Dado | Fonte | O que você precisa fazer |
 |---|---|---|
 | Oferta e demanda (PSD) e Export Sales semanais, com a China | API do USDA FAS | Criar a chave grátis em api.data.gov/signup e salvar no secret `USDA_FAS_API_KEY`. Sem ela, o USDA é pulado |
-| Chuva dos últimos 7 dias e previsão nas regiões produtoras | Open-Meteo | Nada |
-| Estimativas de safra da Argentina | MAGyP (dados abertos) | Nada |
+| Chuva prevista para 7 dias nas regiões produtoras | MET Norway (o robots.txt da API do Open-Meteo proíbe robôs) | Nada |
+| Estimativas de safra da Argentina | MAGyP (dados abertos; lê a página do conjunto, pois o robots.txt proíbe /api/) | Nada |
 | Preços semanais ao produtor por estado | Conab | Instalar um runner no seu computador (abaixo) |
 | Indicadores Cepea direto na fonte (checagem cruzada) | CEPEA | Rodar **Checar fontes** uma vez |
 

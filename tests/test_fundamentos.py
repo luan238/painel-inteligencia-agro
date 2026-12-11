@@ -11,7 +11,7 @@ AGORA = datetime(2026, 12, 11, 10, 0, tzinfo=ZoneInfo("America/Sao_Paulo"))
 CFG = {
     "usda": {"produtos": {"soja": "2222000"}, "esr": {"soja": "801"}},
     "clima": {"regioes": {"Sorriso (MT)": [-12.55, -55.72], "Des Moines": [41.59, -93.62]}},
-    "argentina": {"cache": "data/arg.json", "recurso_id": "r1"},
+    "argentina": {"cache": "data/arg.json", "recurso_id": "r1", "pausa_s": 0},
     "conab": {"arquivo": "data/conab.json"},
 }
 CSV_ARG = ("cultivo,anio,campania,provincia,superficie_sembrada_ha,produccion_tm\n"
@@ -50,13 +50,19 @@ class Web:
                        "weeklyExports": 1, "currentMYTotalCommitment": 1}])
         if "/esr/" in url:
             return j([])
-        if "api.open-meteo.com" in url:
-            dia = {"time": ["2026-12-08", "2026-12-10", "2026-12-11", "2026-12-12"],
-                   "precipitation_sum": [10, 5.4, 20, None], "temperature_2m_max": [30, 31, 33, 34]}
-            return j([{"daily": dia}, {"daily": dia}])
-        if "package_show" in url:
-            return j({"result": {"resources": [{"id": "r1", "url": "https://datos.magyp.gob.ar/x.csv", "format": "CSV"}]}})
-        if url == "https://datos.magyp.gob.ar/x.csv":
+        if "api.met.no" in url:
+            serie = [{"time": f"2026-12-11T{h:02d}:00:00Z", "data": {"instant": {"details": {"air_temperature": 30 + h / 10}},
+                      "next_1_hours": {"details": {"precipitation_amount": 1.0}},
+                      "next_6_hours": {"details": {"precipitation_amount": 9.0}}}} for h in range(0, 3)]
+            serie += [{"time": f"2026-12-{d:02d}T{h:02d}:00:00Z", "data": {"instant": {"details": {"air_temperature": 28}},
+                       "next_6_hours": {"details": {"precipitation_amount": 2.0}}}} for d in range(12, 20) for h in (0, 6, 12, 18)]
+            return j({"properties": {"timeseries": serie}})
+        if url == "https://datos.magyp.gob.ar/dataset/estimaciones-agricolas":
+            return Resposta(url, 200, b'<a href="https://datos.magyp.gob.ar/dataset/abc/resource/r1/download/estimaciones-2026-03.csv">CSV</a>',
+                            encoding="utf-8")
+        if "/api/" in url and "magyp" in url:
+            raise AssertionError("o robots.txt do MAGyP proíbe /api/")
+        if url == "https://datos.magyp.gob.ar/dataset/abc/resource/r1/download/estimaciones-2026-03.csv":
             return Resposta(url, 200, CSV_ARG.encode(), encoding="utf-8")
         if url == f.CONAB_URL:
             return Resposta(url, 200, CONAB.encode("latin-1"), encoding="latin-1")
@@ -106,7 +112,8 @@ def test_clima_argentina_e_conab(tmp_path):
     finally:
         rede.definir_transporte(None)
     clima = next(n for n in itens if n.fonte == f.FONTE_CLIMA)
-    assert "Sorriso (MT): 15 mm nos últimos 7 dias, previsão de 20 mm e máxima de até 34 °C" in clima.resumo
+    # 11/12 00h usa o bloco de 6 h (9 mm) e pula 01h/02h; de 12 a 17/12, 4 blocos de 2 mm por dia: 9 + 48 = 57
+    assert "Sorriso (MT): previsão de 57 mm em 7 dias, máxima de até 30 °C" in clima.resumo
     arg = next(n for n in itens if n.fonte == f.FONTE_ARG)
     assert "soja 2025/26: 7,5 mi t em 2,1 mi ha (safra anterior 7,0 mi t)" in arg.resumo   # usa "soja total"
     assert "milho 2025/26: 15,0 mi t" in arg.resumo

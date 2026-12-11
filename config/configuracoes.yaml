@@ -136,7 +136,7 @@ fundamentos:
     chave_env: USDA_FAS_API_KEY            # sem a chave, o USDA é pulado sem erro
     produtos: {soja: "2222000", milho: "0440000", farelo de soja: "0813100", trigo: "0410000"}   # PSD
     esr: {soja: "801", milho: "401", farelo de soja: "901", trigo: "107"}                          # Export Sales
-  clima:                                   # Open-Meteo (sem chave): [latitude, longitude]
+  clima:                                   # MET Norway (sem chave; o robots.txt do Open-Meteo proíbe robôs): [lat, lon]
     regioes:
       Sorriso (MT): [-12.55, -55.72]
       Rio Verde (GO): [-17.80, -50.93]
@@ -148,6 +148,7 @@ fundamentos:
   argentina:                               # MAGyP, dados abertos (CSV grande: resumo em cache)
     recurso_id: 95d066e6-8a0f-4a80-b59d-6f28f88eacd5
     cache: data/argentina_estimativas.json
+    pausa_s: 10                            # Crawl-Delay do robots.txt do MAGyP
     atualizar_dias: 7
   conab:                                   # gravado pelo runner local (workflow "Conab (computador local)")
     url: https://portaldeinformacoes.conab.gov.br/downloads/arquivos/PrecosSemanalUF.txt

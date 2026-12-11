@@ -6,8 +6,8 @@ IA possa citá-los e o verificador encontre esses números no material entregue.
 * USDA FAS (api.fas.usda.gov) — PSD (oferta e demanda) e Export Sales semanais, com
   a fatia da China. Chave gratuita do api.data.gov no secret USDA_FAS_API_KEY
   (enviada no cabeçalho X-Api-Key, nunca na URL). Sem chave, a etapa é pulada.
-* Open-Meteo — chuva dos últimos 7 dias e previsão dos próximos 7 nas regiões
-  produtoras (sem chave).
+* MET Norway — chuva prevista para os próximos 7 dias nas regiões produtoras (sem
+  chave; o robots.txt da API do Open-Meteo proíbe robôs).
 * MAGyP (Argentina) — estimativas oficiais de safra, dados abertos (CKAN). O CSV é
   grande e muda pouco, então o resumo fica em cache e é renovado a cada N dias.
 * Conab — os sites gov.br não respondem aos servidores do GitHub; um runner no
@@ -21,6 +21,7 @@ import io
 import json
 import os
 import re
+import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -29,7 +30,7 @@ from ..rede import Cliente, ErroColeta
 from .noticias import Noticia
 
 FONTE_USDA = "USDA FAS (API)"
-FONTE_CLIMA = "Open-Meteo"
+FONTE_CLIMA = "MET Norway (previsão)"
 FONTE_ARG = "MAGyP Argentina (dados abertos)"
 FONTE_CONAB = "Conab (preços semanais)"
 FONTES = (FONTE_USDA, FONTE_CLIMA, FONTE_ARG, FONTE_CONAB)
@@ -141,41 +142,59 @@ def usda_vendas(cliente: Cliente, cfg: dict, chave: str, agora: datetime) -> lis
 
 
 # ------------------------------------------------------------------ clima
-def clima(cliente: Cliente, cfg: dict, agora: datetime) -> list[Noticia]:
-    regioes = cfg.get("regioes", {})
-    if not regioes:
-        return []
-    nomes = list(regioes)
-    lat = ",".join(str(regioes[n][0]) for n in nomes)
-    lon = ",".join(str(regioes[n][1]) for n in nomes)
-    url = ("https://api.open-meteo.com/v1/forecast?latitude=" + lat + "&longitude=" + lon
-           + "&daily=precipitation_sum,temperature_2m_max&past_days=7&forecast_days=8"
-           "&timezone=America%2FSao_Paulo")
-    dados = cliente.obter(url).json()
-    if isinstance(dados, dict):
-        dados = [dados]
-    hoje = agora.date().isoformat()
-    partes = []
-    for nome, d in zip(nomes, dados):
-        dia = d.get("daily", {})
-        datas, chuva, tmax = dia.get("time", []), dia.get("precipitation_sum", []), dia.get("temperature_2m_max", [])
-        passado = [c or 0 for t, c in zip(datas, chuva) if t < hoje]
-        futuro = [c or 0 for t, c in zip(datas, chuva) if t >= hoje]
-        tfut = [x for t, x in zip(datas, tmax) if t >= hoje and x is not None]
-        if not datas:
+# MET Norway (api.met.no): previsão global gratuita, e o robots.txt libera robôs.
+# (o robots.txt da API do Open-Meteo proíbe robôs; o painel continua usando o Open-Meteo no navegador)
+MET_URL = "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat={lat:.4f}&lon={lon:.4f}"
+
+
+def resumir_previsao(dados: dict, dias: int = 7) -> tuple[float, float | None]:
+    """Soma a chuva prevista (mm) e a máxima de temperatura nos próximos `dias`."""
+    serie = dados.get("properties", {}).get("timeseries", [])
+    if not serie:
+        raise ValueError("previsão vazia")
+    inicio = datetime.fromisoformat(serie[0]["time"].replace("Z", "+00:00"))
+    fim = inicio + timedelta(days=dias)
+    chuva, coberto, tmax = 0.0, inicio, None
+    for item in serie:
+        t = datetime.fromisoformat(item["time"].replace("Z", "+00:00"))
+        if t >= fim:
+            break
+        d = item.get("data", {})
+        temp = d.get("instant", {}).get("details", {}).get("air_temperature")
+        if temp is not None:
+            tmax = temp if tmax is None else max(tmax, temp)
+        if t < coberto:
             continue
-        partes.append(f"{nome}: {fmt(sum(passado), 0)} mm nos últimos 7 dias, previsão de {fmt(sum(futuro), 0)} mm"
-                      + (f" e máxima de até {fmt(max(tfut), 0)} °C" if tfut else ""))
+        for chave, horas in (("next_6_hours", 6), ("next_1_hours", 1)):
+            mm = d.get(chave, {}).get("details", {}).get("precipitation_amount")
+            if mm is not None:
+                chuva += mm
+                coberto = t + timedelta(hours=horas)
+                break
+    return chuva, tmax
+
+
+def clima(cliente: Cliente, cfg: dict, agora: datetime) -> list[Noticia]:
+    partes = []
+    for nome, (lat, lon) in cfg.get("regioes", {}).items():
+        try:
+            chuva, tmax = resumir_previsao(cliente.obter(MET_URL.format(lat=lat, lon=lon)).json())
+        except (ErroColeta, ValueError, KeyError):
+            continue
+        partes.append(f"{nome}: previsão de {fmt(chuva, 0)} mm em 7 dias"
+                      + (f", máxima de até {fmt(tmax, 0)} °C" if tmax is not None else ""))
     if not partes:
+        if cfg.get("regioes"):
+            raise ErroColeta("nenhuma região respondeu na previsão do MET Norway")
         return []
-    resumo = ("Chuva acumulada e previsão (Open-Meteo, modelos meteorológicos) nas regiões produtoras de soja e milho: "
-              + "; ".join(partes) + ".")
-    return [_noticia("Clima nas regiões produtoras de soja e milho: chuva recente e previsão de 7 dias",
-                     "https://open-meteo.com/en/docs?origem=regioes-produtoras", FONTE_CLIMA, "Internacional", agora, resumo)]
+    resumo = ("Chuva prevista para os próximos 7 dias nas regiões produtoras de soja e milho "
+              "(MET Norway, modelo global): " + "; ".join(partes) + ".")
+    return [_noticia("Clima nas regiões produtoras de soja e milho: chuva prevista para 7 dias",
+                     "https://www.yr.no/en", FONTE_CLIMA, "Internacional", agora, resumo)]
 
 
 # ------------------------------------------------------------------ Argentina (MAGyP)
-ARG_PACOTE = "https://datos.magyp.gob.ar/api/3/action/package_show?id=estimaciones-agricolas"
+ARG_PAGINA = "https://datos.magyp.gob.ar/dataset/estimaciones-agricolas"   # o robots.txt proíbe /api/
 ARG_CULTIVOS = {"soja": "soja", "maiz": "milho", "trigo": "trigo", "girasol": "girassol", "sorgo": "sorgo"}
 
 
@@ -214,22 +233,29 @@ def argentina(cliente: Cliente, cfg: dict, raiz: Path, agora: datetime) -> list[
     velho = True
     if dados.get("atualizado_em"):
         velho = agora - datetime.fromisoformat(dados["atualizado_em"]) > timedelta(days=cfg.get("atualizar_dias", 7))
+    erro = ""
     if velho:
         try:
-            pacote = cliente.obter(ARG_PACOTE).json()["result"]
-            recursos = pacote.get("resources", [])
-            rec = next((r for r in recursos if r.get("id") == cfg.get("recurso_id")), None) or next(
-                (r for r in recursos if str(r.get("format", "")).lower() == "csv"), None)
-            if rec:
+            html = cliente.obter(ARG_PAGINA).texto
+            time.sleep(cfg.get("pausa_s", 10))     # Crawl-Delay: 10 no robots.txt do MAGyP
+            rid = re.escape(cfg.get("recurso_id", ""))
+            achado = re.search(r'href="(https://datos\.magyp\.gob\.ar/dataset/[^"]*/resource/' + rid
+                               + r'/download/[^"]+\.csv)"', html)
+            rec = {"url": achado.group(1), "last_modified": achado.group(1).rsplit("/", 1)[-1]} if achado else None
+            if not rec:
+                erro = "link do CSV não encontrado na página do conjunto de dados"
+            else:
                 resumo = resumir_csv_argentina(cliente.obter(rec["url"]).texto)
                 if resumo:
                     dados = {"atualizado_em": agora.isoformat(), "fonte_atualizada": rec.get("last_modified", ""),
                              "cultivos": resumo}
                     cache.parent.mkdir(parents=True, exist_ok=True)
                     cache.write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
-        except (ErroColeta, ValueError, KeyError):
-            pass                                   # segue com o cache anterior, se houver
+        except (ErroColeta, ValueError, KeyError) as e:
+            erro = str(e)                          # segue com o cache anterior, se houver
     cultivos = dados.get("cultivos") or {}
+    if not cultivos and erro:
+        raise ErroColeta(erro)
     partes = []
     for chave, nome in ARG_CULTIVOS.items():
         serie = cultivos.get(chave) or []
@@ -344,12 +370,14 @@ def coletar(cliente: Cliente, cfg: dict, raiz: Path, agora: datetime, env=None, 
     etapas = [
         ("USDA PSD", FONTE_USDA, lambda: usda_psd(cliente, cfg["usda"], chave, agora) if chave else None),
         ("USDA Export Sales", FONTE_USDA, lambda: usda_vendas(cliente, cfg["usda"], chave, agora) if chave else None),
-        ("Clima", FONTE_CLIMA, lambda: clima(cliente, cfg.get("clima", {}), agora)),
+        ("Clima", FONTE_CLIMA, lambda: clima(cliente, cfg["clima"], agora)),
         ("Argentina", FONTE_ARG, lambda: argentina(cliente, cfg.get("argentina", {}), raiz, agora)),
         ("Conab", FONTE_CONAB, lambda: conab(cfg.get("conab", {}), raiz, agora)),
     ]
     for nome, fonte, func in etapas:
-        if nome.startswith("USDA") and "usda" not in cfg:
+        chave_cfg = {"USDA PSD": "usda", "USDA Export Sales": "usda", "Clima": "clima", "Argentina": "argentina",
+                     "Conab": "conab"}[nome]
+        if chave_cfg not in cfg:
             continue
         try:
             novos = func()
