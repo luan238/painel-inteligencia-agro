@@ -1,0 +1,30 @@
+# Roda os testes (internet e IA simuladas) a cada mudança no código ou na configuração.
+name: Testes
+
+on:
+  push:
+    branches: [main]
+    paths: ["agente/**", "config/**", "prompts/**", "scripts/**", "tests/**", "requirements.txt", ".github/workflows/**"]
+  pull_request:
+    paths: ["agente/**", "config/**", "prompts/**", "scripts/**", "tests/**", "requirements.txt", ".github/workflows/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: testes-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q

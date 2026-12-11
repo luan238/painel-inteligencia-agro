@@ -1,0 +1,9 @@
+# Atualiza sozinho as versões das actions e das bibliotecas Python (grátis).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: monthly}
+  - package-ecosystem: pip
+    directory: /
+    schedule: {interval: monthly}

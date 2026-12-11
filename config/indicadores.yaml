@@ -228,6 +228,12 @@ indicadores:
         regex: 'Paranagu[aá]\s+PR\s+[^$]{0,40}?R\$\s*([\d.]+,\d{2})'
         regex_data: 'Fechamento de\s*(\d{1,2}/\d{1,2}/\d{4})'
         verificado: false
+      - fonte: CEPEA / ESALQ                 # checagem cruzada direto no Cepea (respeita o robots.txt)
+        tipo: regex_pagina
+        url: https://www.cepea.esalq.usp.br/br/indicador/soja.aspx
+        regex: '\d{2}/\d{2}/\d{4}\s+([\d.]+,\d{2})'      # 1ª linha da tabela = dia mais recente
+        regex_data: '(\d{2}/\d{2}/\d{4})\s+[\d.]+,\d{2}'
+        verificado: false
 
   - id: soja_parana
     nome: "Soja — Cascavel-PR (mercado físico)"
@@ -341,6 +347,12 @@ indicadores:
         url: https://www.canalrural.com.br/cotacoes/milho/
         regex: 'Campinas\s+SP\s+[^$]{0,40}?R\$\s*([\d.]+,\d{2})'
         regex_data: 'Fechamento de\s*(\d{1,2}/\d{1,2}/\d{4})'
+        verificado: false
+      - fonte: CEPEA / ESALQ                 # checagem cruzada direto no Cepea (respeita o robots.txt)
+        tipo: regex_pagina
+        url: https://www.cepea.esalq.usp.br/br/indicador/milho.aspx
+        regex: '\d{2}/\d{2}/\d{4}\s+([\d.]+,\d{2})'      # 1ª linha da tabela = dia mais recente
+        regex_data: '(\d{2}/\d{2}/\d{4})\s+[\d.]+,\d{2}'
         verificado: false
 
   - id: milho_b3
@@ -611,6 +623,12 @@ indicadores:
         url: https://www.canalrural.com.br/cotacoes/boi/
         regex: 'S[aã]o Paulo\s+SP\s+arroba\s+R\$\s*([\d.]+,\d{2})'
         regex_data: 'Fechamento de\s*(\d{1,2}/\d{1,2}/\d{4})'
+        verificado: false
+      - fonte: CEPEA / ESALQ                 # checagem cruzada direto no Cepea (respeita o robots.txt)
+        tipo: regex_pagina
+        url: https://www.cepea.esalq.usp.br/br/indicador/boi-gordo.aspx
+        regex: '\d{2}/\d{2}/\d{4}\s+([\d.]+,\d{2})'      # 1ª linha da tabela = dia mais recente
+        regex_data: '(\d{2}/\d{2}/\d{4})\s+[\d.]+,\d{2}'
         verificado: false
 
   - id: boi_b3

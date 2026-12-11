@@ -14,7 +14,8 @@ relatorio:
 # que atrasa e descarta execuções. Horários de Brasília, SEMPRE entre aspas.
 agenda:
   relatorios:                       # boletim completo (notícias + IA)
-    dias_uteis: {"08:41": abertura, "13:17": meio_dia, "19:43": fechamento}
+    # a cada 3 horas nos dias úteis (as projeções só são registradas no fechamento)
+    dias_uteis: {"07:41": abertura, "10:41": abertura, "13:41": meio_dia, "16:41": meio_dia, "19:43": fechamento}
     domingo: {"17:11": fim_de_semana}
   monitor:                          # só cotações, sem IA (dias úteis)
     inicio: "09:07"
