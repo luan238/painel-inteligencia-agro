@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T09:56:15.374906-03:00",
+ "gerado_em": "2026-12-11T13:17:12.831270-03:00",
  "status_fontes": [
   {
    "nome": "Farmnews",
@@ -7,7 +7,7 @@
    "modo": "rss",
    "feed": "https://www.farmnews.com.br/feed/",
    "itens_lidos": 7,
-   "itens_na_janela": 6,
+   "itens_na_janela": 7,
    "sem_data": 0,
    "status": "ok",
    "mensagem": ""
@@ -40,7 +40,7 @@
    "modo": "rss",
    "feed": "https://globorural.globo.com/rss/globorural",
    "itens_lidos": 30,
-   "itens_na_janela": 28,
+   "itens_na_janela": 30,
    "sem_data": 0,
    "status": "ok",
    "mensagem": ""
@@ -106,7 +106,7 @@
    "modo": "rss",
    "feed": "https://farmdocdaily.illinois.edu/feed",
    "itens_lidos": 10,
-   "itens_na_janela": 1,
+   "itens_na_janela": 2,
    "sem_data": 0,
    "status": "ok",
    "mensagem": ""
@@ -139,8 +139,8 @@
    "modo": "pagina",
    "feed": "",
    "itens_lidos": 10,
-   "itens_na_janela": 5,
-   "sem_data": 1,
+   "itens_na_janela": 8,
+   "sem_data": 2,
    "status": "ok",
    "mensagem": ""
   },
@@ -156,7 +156,53 @@
    "mensagem": ""
   }
  ],
+ "status_dados_oficiais": [
+  {
+   "etapa": "USDA PSD",
+   "fonte": "USDA FAS (API)",
+   "status": "sem_chave",
+   "mensagem": "secret USDA_FAS_API_KEY não configurado"
+  },
+  {
+   "etapa": "USDA Export Sales",
+   "fonte": "USDA FAS (API)",
+   "status": "sem_chave",
+   "mensagem": "secret USDA_FAS_API_KEY não configurado"
+  },
+  {
+   "etapa": "Clima",
+   "fonte": "Open-Meteo",
+   "status": "falha",
+   "mensagem": "robots.txt de api.open-meteo.com não permite ler https://api.open-meteo.com/v1/forecast?latitude=-12.55,-17.8,-24.96,-28.26,-33.89,41.59,40.12&longitude=-55.72,"
+  },
+  {
+   "etapa": "Argentina",
+   "fonte": "MAGyP Argentina (dados abertos)",
+   "status": "sem_itens",
+   "itens": 0
+  },
+  {
+   "etapa": "Conab",
+   "fonte": "Conab (preços semanais)",
+   "status": "sem_itens",
+   "itens": 0
+  }
+ ],
  "noticias": [
+  {
+   "titulo": "Preço futuro do boi gordo para janeiro de 2027: menor patamar desde outubro",
+   "url": "https://www.farmnews.com.br/mercado/preco-futuro-do-boi-gordo-para-janeiro-de-2027-menor-patamar-desde-outubro/",
+   "fonte": "Farmnews",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T11:45-03:00",
+   "resumo": "O preço futuro do boi gordo para janeiro de 2027 segue em queda e voltou a ficar abaixo de R$400,0 por arroba, o que não era observado desde o final de outubro. Pois é, o mercado futuro do boi gordo se mantém mais pressionado em dezembro, pelo menos na primeira parte do mês, influenciado pela […] O post Preço futuro do boi gordo para janeiro de 2027: menor patamar desde outubro apareceu primeiro em Farmnews .",
+   "blocos": [
+    "complexo_cafe"
+   ],
+   "pontuacao": 7.67,
+   "id": "N32"
+  },
   {
    "titulo": "Negócios na B3 sobe para o milho e cai para o boi gordo em dezembro",
    "url": "https://www.farmnews.com.br/mercado/negocios-na-b3-sobe-para-o-milho-e-cai-para-o-boi-gordo-em-dezembro/",
@@ -169,8 +215,8 @@
     "complexo_cafe",
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 6.71,
-   "id": "N23"
+   "pontuacao": 6.43,
+   "id": "N36"
   },
   {
    "titulo": "Ágio do bezerro: após máxima de 2026, indicador volta a cair em dezembro",
@@ -183,8 +229,8 @@
    "blocos": [
     "complexo_cafe"
    ],
-   "pontuacao": 7.53,
-   "id": "N32"
+   "pontuacao": 7.26,
+   "id": "N34"
   },
   {
    "titulo": "Exportação de bovinos vivos do Brasil: novo recorde em novembro de 2026",
@@ -209,8 +255,8 @@
    "blocos": [
     "complexo_cafe"
    ],
-   "pontuacao": 4.94,
-   "id": "N35"
+   "pontuacao": 4.8,
+   "id": "N39"
   },
   {
    "titulo": "Preço do milho, em 2026, volta a ficar abaixo de 2024 e 2025 em dezembro",
@@ -237,6 +283,30 @@
    "blocos": [
     "complexo_cafe"
    ],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Eurochem, dona da Fertilizantes Heringer, pede à Justiça 60 dias de proteção contra cobranças",
+   "url": "https://agfeed.com.br/negocios/eurochem-dona-da-fertilizantes-heringer-pede-a-justica-60-dias-de-protecao-contra-cobrancas",
+   "fonte": "AgFeed",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T12:44-03:00",
+   "resumo": "A Eurochem Comércio de Produtos Químicos, controladora indireta da Fertilizantes Heringer, pediu à Justiça de São Paulo a suspensão por 60 dias da cobrança dos créditos que começou a negociar com credores. A medida foi protocolada na quinta-feira, 10 de dezembro, no Juízo Titular I da Vara Regional de Competência Empresarial e de Conflitos Relacionados […] O post Eurochem, dona da Fertilizantes Heringer, pede à Justiça 60 dias de proteção contra cobranças apareceu primeiro em AgFeed .",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "ARTIGO – Transição energética sem soluções únicas: o papel estratégico dos biocombustíveis brasileiros",
+   "url": "https://agfeed.com.br/campo-das-ideias/artigo-transicao-energetica-sem-solucoes-unicas-o-papel-estrategico-dos-biocombustiveis-brasileiros",
+   "fonte": "AgFeed",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T11:01-03:00",
+   "resumo": "Na COP31, realizada em Antalya, na Turquia, um aspecto das discussões sobre o futuro da energia me chamou a atenção: o protagonismo da eletrificação. Veículos elétricos, baterias, redes inteligentes e geração renovável ganharam destaque, refletindo uma transformação que já está em curso na economia mundial. A eletrificação é fundamental para reduzir a dependência de combustíveis […] O post ARTIGO – Transição energética sem soluções únicas: o papel estratégico dos biocombustíveis brasileiros apareceu primeiro em AgFeed .",
+   "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
@@ -337,151 +407,258 @@
    "id": ""
   },
   {
-   "titulo": "Copersucar coloca biometano na rota para tornar o etanol marítimo ainda mais verde",
-   "url": "https://agfeed.com.br/esg/copersucar-coloca-biometano-na-rota-para-tornar-o-etanol-maritimo-ainda-mais-verde",
-   "fonte": "AgFeed",
+   "titulo": "Um só agro, uma liderança, a missão!",
+   "url": "https://www.canalrural.com.br/opiniao-noticias/um-so-agro-uma-lideranca-a-missao/",
+   "fonte": "Canal Rural",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-10T10:09-03:00",
-   "resumo": "A Copersucar fez mais um movimento estratégico para se posicionar como um forte competidor em um potencial mercado de etanol destinado ao transporte marítimo. A companhia anunciou nesta quinta-feira, 10 de dezembro, que começou a transportar etanol com caminhões movidos a biometano no trajeto entre suas usinas associadas e o Porto de Santos, onde o […] O post Copersucar coloca biometano na rota para tornar o etanol marítimo ainda mais verde apareceu primeiro em AgFeed .",
+   "publicado_em": "2026-12-11T12:43-03:00",
+   "resumo": "Integração das cadeias produtivas e liderança estratégica são caminhos para fortalecer o agronegócio brasileiro e ampliar seu papel no desenvolvimento do país O post Um só agro, uma liderança, a missão! apareceu primeiro em Canal Rural .",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Projeto de R$ 1,1 bilhão prevê construir 10 fábricas de fertilizantes verdes “on farm” até 2031",
-   "url": "https://agfeed.com.br/negocios/projeto-de-r-11-bilhao-preve-construir-10-fabricas-de-fertilizantes-verdes-on-farm-ate-2031",
-   "fonte": "AgFeed",
+   "titulo": "Restrição da UE ao frango brasileiro pode gerar perdas de US$ 40 milhões por mês",
+   "url": "https://www.canalrural.com.br/aves-e-suinos/restricao-da-ue-ao-frango-brasileiro-pode-gerar-perdas-de-us-40-milhoes-por-mes/",
+   "fonte": "Canal Rural",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-10T07:28-03:00",
-   "resumo": "Com investimentos individuais entre US$ 15 milhões e US$ 20 milhões (em torno de R$ 85 milhões a R$ 110 milhões no câmbio do dia) cada, pequenas fábricas de fertilizantes verdes nitrogenados poderão passar a integrar a infraestrutura de grandes propriedades rurais e polos agrícolas brasileiros a partir do próximo ano. A proposta é da […] O post Projeto de R$ 1,1 bilhão prevê construir 10 fábricas de fertilizantes verdes “on farm” até 2031 apareceu primeiro em AgFeed .",
+   "publicado_em": "2026-12-11T12:32-03:00",
+   "resumo": "Segundo o analista Fernando Iglesias, adiamento da retomada das exportações representa uma medida protecionista e pode provocar aumento dos preços da carne na Europa. O post Restrição da UE ao frango brasileiro pode gerar perdas de US$ 40 milhões por mês apareceu primeiro em Canal Rural .",
    "blocos": [
-    "cambio_e_energia"
+    "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 0.0,
-   "id": ""
+   "pontuacao": 5.54,
+   "id": "N23"
   },
   {
-   "titulo": "Podcast destaca autonomia de comunidades tradicionais no acordo do Rio Doce",
-   "url": "https://www.canalrural.com.br/politica/podcast-destaca-autonomia-de-comunidades-tradicionais-no-acordo-do-rio-doce/",
+   "titulo": "Brasil apresenta cadeia da cachaça ao mercado da África do Sul",
+   "url": "https://www.canalrural.com.br/economia/brasil-apresenta-cadeia-da-cachaca-ao-mercado-da-africa-do-sul/",
    "fonte": "Canal Rural",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-11T09:28-03:00",
-   "resumo": "Sétimo episódio da série produzida por BNDES e Presidência aborda a gestão de recursos e a definição de projetos produtivos, culturais e territoriais. O post Podcast destaca autonomia de comunidades tradicionais no acordo do Rio Doce apareceu primeiro em Canal Rural .",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "IBC-Br sobe 0,12% em outubro, com queda do indicador da agropecuária no mês",
-   "url": "https://www.canalrural.com.br/economia/ibc-br-sobe-012-em-outubro-com-queda-do-indicador-da-agropecuaria-no-mes/",
-   "fonte": "Canal Rural",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T09:27-03:00",
-   "resumo": "Índice de atividade do Banco Central avançou ante setembro, enquanto o recorte agropecuário recuou 0,07% na série com ajuste sazonal. O post IBC-Br sobe 0,12% em outubro, com queda do indicador da agropecuária no mês apareceu primeiro em Canal Rural .",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Calor persistente deve levar máximas a 40 °C em seis municípios da Bahia",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ba/calor-persistente-deve-levar-maximas-a-40-c-em-seis-municipios-da-bahia/",
-   "fonte": "Canal Rural",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T09:26-03:00",
-   "resumo": "Segundo a Climatempo, as temperaturas máximas devem permanecer elevadas por três dias seguidos e superar a normal climatológica no estado. O post Calor persistente deve levar máximas a 40 °C em seis municípios da Bahia apareceu primeiro em Canal Rural .",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Calor deve levar máximas a 35 °C em cinco municípios de Mato Grosso",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/mt/calor-deve-levar-maximas-a-35-c-em-cinco-municipios-de-mato-grosso/",
-   "fonte": "Canal Rural",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T09:24-03:00",
-   "resumo": "Previsão para segunda-feira (14) aponta temperaturas máximas de 34 °C a 35 °C, com desvios de até 6,9 °C sobre a normal climatológica. O post Calor deve levar máximas a 35 °C em cinco municípios de Mato Grosso apareceu primeiro em Canal Rural .",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Arroba do boi gordo tem ligeira alta em São Paulo, aponta Cepea",
-   "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-ligeira-alta-em-sao-paulo-aponta-cepea/",
-   "fonte": "Canal Rural",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T09:23-03:00",
-   "resumo": "Após sequências de quedas, o preço do boi gordo apresentou alta de 0,14% em SP no fechamento da quinta-feira O post Arroba do boi gordo tem ligeira alta em São Paulo, aponta Cepea apareceu primeiro em Canal Rural .",
+   "publicado_em": "2026-12-11T12:27-03:00",
+   "resumo": "Seminário em Pretória reuniu hotelaria e gastronomia e integrou ações de promoção comercial do Ministério da Agricultura e Pecuária. O post Brasil apresenta cadeia da cachaça ao mercado da África do Sul apareceu primeiro em Canal Rural .",
    "blocos": [
     "complexo_cafe"
    ],
-   "pontuacao": 9.55,
-   "id": "N30"
+   "pontuacao": 5.53,
+   "id": "N38"
   },
   {
-   "titulo": "Calor deve levar máximas a 38°C em três municípios do Piauí",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/pi/calor-deve-levar-maximas-a-38c-em-tres-municipios-do-piaui/",
+   "titulo": "USDA registra venda de 106 mil toneladas de soja dos EUA para a China",
+   "url": "https://www.canalrural.com.br/agricultura/usda-registra-venda-de-106-mil-toneladas-de-soja-dos-eua-para-a-china/",
    "fonte": "Canal Rural",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-11T09:23-03:00",
-   "resumo": "Previsão da Climatempo para domingo (13) indica calor persistente em Corrente, Parnaguá e São Raimundo Nonato, com valores acima da normal climatológica. O post Calor deve levar máximas a 38°C em três municípios do Piauí apareceu primeiro em Canal Rural .",
+   "publicado_em": "2026-12-11T12:17-03:00",
+   "resumo": "Volume será entregue no ano comercial 2026/27, segundo o Departamento de Agricultura dos Estados Unidos. O post USDA registra venda de 106 mil toneladas de soja dos EUA para a China apareceu primeiro em Canal Rural .",
+   "blocos": [
+    "complexo_soja"
+   ],
+   "pontuacao": 5.52,
+   "id": "N13"
+  },
+  {
+   "titulo": "Encontro em Palmeira das Missões reúne propostas para a cadeia da erva-mate",
+   "url": "https://www.canalrural.com.br/agricultura/encontro-em-palmeira-das-missoes-reune-propostas-para-a-cadeia-da-erva-mate/",
+   "fonte": "Canal Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T12:09-03:00",
+   "resumo": "Evento integrou a construção do plano estadual voltado à qualificação e ao desenvolvimento estratégico do mate gaúcho. O post Encontro em Palmeira das Missões reúne propostas para a cadeia da erva-mate apareceu primeiro em Canal Rural .",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Onda de calor deve manter máximas de até 36°C em Rondônia até quarta-feira (16)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/ro/onda-de-calor-deve-manter-maximas-de-ate-36c-em-rondonia-ate-quarta-feira-16/",
+   "titulo": "Brasil avança com Argélia em negociação para exportação de ovinos",
+   "url": "https://www.canalrural.com.br/pecuaria/brasil-avanca-com-argelia-em-negociacao-para-exportacao-de-ovinos/",
    "fonte": "Canal Rural",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-11T09:21-03:00",
-   "resumo": "Previsão da Climatempo indica calor persistente em 12 municípios, com temperaturas máximas entre 34°C e 36°C por três dias seguidos. O post Onda de calor deve manter máximas de até 36°C em Rondônia até quarta-feira (16) apareceu primeiro em Canal Rural .",
+   "publicado_em": "2026-12-11T12:05-03:00",
+   "resumo": "Missão em Argel discutiu o fornecimento de animais para o próximo Ramadã e uma parceria comercial de longo prazo para a ovinocultura brasileira. O post Brasil avança com Argélia em negociação para exportação de ovinos apareceu primeiro em Canal Rural .",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Chuva forte deve levar acumulado a 107 mm em Santa Catarina até terça-feira (15)",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/sc/chuva-forte-deve-levar-acumulado-a-107-mm-em-santa-catarina-ate-terca-feira-15/",
+   "titulo": "Programa Café Seguro realiza dia de campo sobre LMRs no conilon em Linhares",
+   "url": "https://www.canalrural.com.br/agricultura/programa-cafe-seguro-realiza-dia-de-campo-sobre-lmrs-no-conilon-em-linhares/",
    "fonte": "Canal Rural",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-11T09:18-03:00",
-   "resumo": "Previsão da Climatempo atinge Dionísio Cerqueira, Campo Erê e São José do Cedro entre segunda-feira (14) e terça-feira (15). O post Chuva forte deve levar acumulado a 107 mm em Santa Catarina até terça-feira (15) apareceu primeiro em Canal Rural .",
+   "publicado_em": "2026-12-11T11:59-03:00",
+   "resumo": "Encontro promovido pelo Cecafé reuniu técnicos multiplicadores para discutir boas práticas, manejo agronômico e tecnologia de aplicação na cafeicultura O post Programa Café Seguro realiza dia de campo sobre LMRs no conilon em Linhares apareceu primeiro em Canal Rural .",
+   "blocos": [
+    "complexo_cafe"
+   ],
+   "pontuacao": 9.49,
+   "id": "N31"
+  },
+  {
+   "titulo": "Copersucar passa a usar biometano no transporte de etanol ao Porto de Santos",
+   "url": "https://www.canalrural.com.br/economia/copersucar-passa-a-usar-biometano-no-transporte-de-etanol-ao-porto-de-santos/",
+   "fonte": "Canal Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T11:57-03:00",
+   "resumo": "Iniciativa amplia a BioRota para a logística do combustível destinado ao abastecimento marítimo e reduz a intensidade de carbono dessa etapa do transporte. O post Copersucar passa a usar biometano no transporte de etanol ao Porto de Santos apareceu primeiro em Canal Rural .",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Inflação acelera a 0,36% em novembro com avanço de alimentação e bebidas",
-   "url": "https://www.canalrural.com.br/economia/inflacao-acelera-a-036-em-novembro-com-avanco-de-alimentacao-e-bebidas/",
+   "titulo": "USDA mantém projeções para soja e milho dos EUA e eleva estoques de milho e trigo",
+   "url": "https://www.canalrural.com.br/agricultura/usda-mantem-projecoes-para-soja-e-milho-dos-eua-e-eleva-estoques-de-milho-e-trigo/",
    "fonte": "Canal Rural",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-11T09:10-03:00",
-   "resumo": "Grupo subiu 1,70% no mês e respondeu pelo maior impacto no IPCA, com destaque para tomate, carnes e cebola. O post Inflação acelera a 0,36% em novembro com avanço de alimentação e bebidas apareceu primeiro em Canal Rural .",
+   "publicado_em": "2026-12-11T11:36-03:00",
+   "resumo": "Relatório mensal preserva estimativas de produção e produtividade para a safra 2026/27 e traz ajustes em estoques e exportações. O post USDA mantém projeções para soja e milho dos EUA e eleva estoques de milho e trigo apareceu primeiro em Canal Rural .",
+   "blocos": [
+    "complexo_milho_e_ddgs",
+    "complexo_soja"
+   ],
+   "pontuacao": 9.46,
+   "id": "N14"
+  },
+  {
+   "titulo": "Soja: Chicago tem preços mistos com demanda americana e queda do petróleo",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-chicago-tem-precos-mistos-com-demanda-americana-e-queda-do-petroleo/",
+   "fonte": "Canal Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T11:31-03:00",
+   "resumo": "Boa procura pela oleaginosa dos Estados Unidos sustenta as cotações, enquanto recuo do petróleo e redução das tensões geopolíticas pressionam o mercado O post Soja: Chicago tem preços mistos com demanda americana e queda do petróleo apareceu primeiro em Canal Rural .",
+   "blocos": [
+    "cambio_e_energia",
+    "complexo_soja"
+   ],
+   "pontuacao": 7.45,
+   "id": "N2"
+  },
+  {
+   "titulo": "Trigo recua em Chicago, pressionado por baixa demanda e oferta positiva",
+   "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/trigo-recua-em-chicago-pressionado-por-baixa-demanda-e-oferta-positiva.ghtml",
+   "fonte": "Globo Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T15:07-03:00",
+   "resumo": "O preço do trigo opera em baixa nesta sexta-feira (11/12) na bolsa de Chicago. Os contratos com entrega para março de 2027 caem 0,71%, cotado a US$ 5,6275 o bushel. O preço do cereal cai devido à falta de interesse dos fundos de investimento e ao bom andamento da colheita e das vendas na Austrália e na Argentina, segundo a Granar. Milho O milho opera em alta nesta sessão. Os contratos com entrega para março de 2027, de maior volume negociado, avançam 0,11%, cotado a US$ 4,47 o bushel. Soja Por fim, a soja tem leve avanço. Os contratos para março de 2027 sobem 0,14%, cotados a US$ 12,70 o bushel. +Veja mais cotações na ferramenta da Globo Rural",
+   "blocos": [
+    "complexo_milho_e_ddgs",
+    "complexo_soja"
+   ],
+   "pontuacao": 7.8,
+   "id": "N19"
+  },
+  {
+   "titulo": "Algodão brasileiro ganha o mundo; ouça o comentário",
+   "url": "https://globorural.globo.com/podcasts/cbn-agro/noticia/2026/12/algodao-brasileiro-ganha-o-mundo-ouca-o-comentario.ghtml",
+   "fonte": "Globo Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T15:04-03:00",
+   "resumo": "A Associação Nacional dos Exportadores de Algodão(Anea) estima que as exportações de algodão vão crescer 14% neste ano em relação a 2025, tornando o Brasil o maior exportador mundial da fibra. Mas para continuar avançando, o setor precisa enfrentar um desafio que vai além da capacidade de produzir e exportar, que é aumentar o consumo mundial da pluma. Ouça o comentário de Cassiano Ribeiro. Dê o play e ouça o comentário Saiba mais: Algodão brasileiro busca novo recorde nas exportações Estimativa de produção e estoque mundial de algodão em 2026/27 do USDA é reduzida *Ouça o CBN Agro de segunda a sexta-feira, por volta de 5h50, no CBN Primeiras Notícias, e às terças-feiras, por volta de 13h10, no CBN Brasil.",
+   "blocos": [
+    "complexo_algodao"
+   ],
+   "pontuacao": 7.8,
+   "id": "N26"
+  },
+  {
+   "titulo": "Por que o tomate é o 'vilão da inflação' em 2026?",
+   "url": "https://globorural.globo.com/economia/noticia/2026/12/por-que-o-tomate-e-o-vilao-da-inflacao-em-2026.ghtml",
+   "fonte": "Globo Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T15:01-03:00",
+   "resumo": "O tomate é o alimento que mais pesou no bolso do consumidor em 2026. Entre janeiro e novembro, acumulou alta de 172,04%, segundo o Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta sexta-feira (11/12). O aumento ganhou força principalmente no segundo semestre do ano. Depois de registrar quedas expressivas em julho (-29,09%) e agosto (-10,94%), o item voltou a encarecer em setembro, quando subiu 37,76%. Em outubro, a alta foi um pouco menor, de 19,57%, mas voltou a disparar em novembro, com avanço de 43,36%, mais que o dobro do registrado no mês anterior. Além de pesar no bolso de quem costuma incluir o alimento nas refeições, a disparada contribuiu para pressionar, em novembro, o grupo “Alimentação e bebidas”, que registrou alta de 1,70%, a maior desde abril de 2022. No geral, o índice da inflação avançou 0,3",
    "blocos": [
     "cambio_e_energia"
    ],
-   "pontuacao": 6.54,
-   "id": "N4"
+   "pontuacao": 5.8,
+   "id": "N6"
   },
   {
-   "titulo": "China aposta no mercado interno e pode consumir mais alimentos",
-   "url": "https://www.canalrural.com.br/opiniao-noticias/china-aposta-no-mercado-interno-e-pode-consumir-mais-alimentos/",
-   "fonte": "Canal Rural",
+   "titulo": "China habilita três novas plantas de carne bovina do Brasil",
+   "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/12/china-habilita-tres-novas-plantas-de-carne-bovina-do-brasil.ghtml",
+   "fonte": "Globo Rural",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-11T08:54-03:00",
-   "resumo": "A prioridade de Pequim para o consumo e o emprego em 2027 abre oportunidades ao agro brasileiro, mas exige uma estratégia de agregação de valor O post China aposta no mercado interno e pode consumir mais alimentos apareceu primeiro em Canal Rural .",
+   "publicado_em": "2026-12-11T14:46-03:00",
+   "resumo": "O governo chinês habilitou três novas plantas frigoríficas de carne bovina do Brasil para exportar ao seu mercado, segundo informações da Administração-Geral de Alfândegas da China (GACC, na sigla em inglês). As plantas são a unidade da Minerva em Mirassol D’Oeste (MT), da Masterboi em Nova Olinda (TO) e da Frialto em Ji-Paraná (RO), de acordo com os dados do sistema da GACC. No fim de setembro, a China já havia autorizado outros dois frigoríficos de carne bovina a exportar para o país, um da Supremo Carnes em Carlos Chagas (MG) e outro também da Masterboi, em Canhotinho (PE). Na ocasião, o governo chinês também habilitou duas plantas de produção de frango, da Avivar Alimentos em São Sebastião do Oeste (MG) e a da Cooperativa Dália Alimentos, em Arroio do Meio (RS). Com as novas habilitações, o Brasil passa a ter 72 plantas frigoríficas de carne bovina habilitadas a exportar para a China",
+   "blocos": [
+    "complexo_cafe"
+   ],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Projeto de R$ 12 bilhões prevê fábrica de ureia e metanol no RS com gás argentino",
+   "url": "https://globorural.globo.com/insumos/noticia/2026/12/projeto-de-r-12-bilhes-prev-fbrica-de-ureia-e-metanol-no-rs-com-gs-argentino.ghtml",
+   "fonte": "Globo Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T14:42-03:00",
+   "resumo": "Empresa brasileira sediada em Porto Alegre, a Gas Bridge Chemicals negocia a entrada de investidores em um projeto de R$ 12 bilhões para produzir ureia e metanol em Uruguaiana (RS), a partir do gás natural da Argentina. O complexo gás-químico foi batizado como Fertilis Gas. Segundo o sócio-diretor Marco Tavares, há conversas avançadas com dois grandes grupos brasileiros interessados em assumir o empreendimento. O início da operação está previsto para 2031, com capacidade prevista de 1,2 milhão de toneladas anuais de ureia e 500 mil toneladas de metanol. O gás natural é a principal matéria-prima da ureia, utilizada na fabricação de fertilizantes nitrogenados. Uruguaiana está situada na fronteira com a Argentina, por isso a localização do complexo é considerada estratégica. O gás natural virá de Vaca Muerta, no país vizinho. A empresa negocia contratos de fornecimento e transporte com dura",
+   "blocos": [
+    "cambio_e_energia"
+   ],
+   "pontuacao": 4.8,
+   "id": "N10"
+  },
+  {
+   "titulo": "Preços do café e do cacau abrem bolsa de Nova York em baixa",
+   "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/precos-do-cafe-e-do-cacau-abrem-bolsa-de-nova-york-em-baixa.ghtml",
+   "fonte": "Globo Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T14:18-03:00",
+   "resumo": "O preço do café opera em baixa nesta manhã de sexta-feira (11/12) na bolsa de Nova York. Os lotes com entrega para março de 2027 caem 2%, cotados a US$ 2,70 a libra-peso. Segundo a Barchart, o aumento da oferta de café proveniente do Brasil tem impacto negativo sobre os preços. Na quarta-feira (9/12), o Conselho dos Exportadores de Café do Brasil (Cecafé), informou que as exportações de café do Brasil em novembro aumentaram 22% na comparação anual. Cacau O cacau também tem baixas nesta manhã, ainda pressionado pela oferta abundante. Os contratos da amêndoa com vencimento em março de 2027 recuam 1,15%, cotados a US$ 5.155 a tonelada. Açúcar Já o açúcar opera em alta na bolsa de Nova York. Os contratos com vencimento em outubro de 2026 sobem 1,66%, negociados a US$ 17,73 a libra-peso. Algodão O algodão opera em queda. Os papéis da pluma com entrega para dezembro de 2026 recuam 0,69%, cotad",
+   "blocos": [
+    "complexo_cafe"
+   ],
+   "pontuacao": 6.8,
+   "id": "N35"
+  },
+  {
+   "titulo": "Preço do tomate voltou a disparar: quais alimentos ficaram mais caros ou baratos em novembro?",
+   "url": "https://globorural.globo.com/economia/noticia/2026/12/preco-do-tomate-voltou-a-disparar-quais-alimentos-ficaram-mais-caros-ou-baratos-em-novembro.ghtml",
+   "fonte": "Globo Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T13:15-03:00",
+   "resumo": "No mês de novembro, o preço do tomate disparou 43,36% no Brasil, enquanto a morango obteve uma redução de preço de 17,12% nas prateleiras dos supermercados. É o que mostra o Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), nesta sexta-feira (11/12). O grupo “Alimentação e bebidas” registrou inflação de 1,70%. O preço do tomate teve forte reversão em setembro, quando subiu 37,76%, e manteve o movimento de alta em outubro, com 19,57%. O cenário é ainda mais expressivo quando considerada a variação acumulada no ano: 172,04%. Leia também: Preço do tomate subiu 23% em outubro nas Ceasas Vilão da inflação, tomate foi item de decoração antes de virar estrela da culinária italiana Veja os alimentos que ficaram mais caros em novembro: Tomate: 43,36% Cebola: 18,40% Inhame: 10,59% Pimentão: 10,50% Laranja-lima: 9,73% Mandio",
+   "blocos": [
+    "cambio_e_energia"
+   ],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Exportações de suco de laranja crescem no acumulado da safra, mas receita cai",
+   "url": "https://globorural.globo.com/agricultura/laranja/noticia/2026/12/exportacoes-de-suco-de-laranja-crescem-no-acumulado-da-safra-mas-receita-cai.ghtml",
+   "fonte": "Globo Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T12:24-03:00",
+   "resumo": "As exportações brasileiras de suco de laranja aumentaram em volume nos cinco primeiros meses da safra 2026/27, enquanto a receita recuou. Segundo dados da Secretaria de Comércio Exterior (Secex), os embarques somaram 352,95 mil toneladas em equivalente de suco concentrado e congelado (FCOJ) entre julho e novembro, avanço de 2,1% frente ao mesmo período de 2025. Já a receita caiu 37,74%. De acordo com pesquisadores do Centro de Estudos Avançados em Economia Aplicada (Cepea), apesar do crescimento no acumulado da temporada, o volume exportado permanece abaixo dos patamares de safras anteriores, limitando a redução dos estoques brasileiros de suco. O ritmo lento das vendas externas mantém a cautela nas negociações de laranja para a próxima safra. No mercado europeu, segundo o Cepea, os preços do suco concentrado brasileiro recuaram, diante da demanda enfraquecida, e a redução dos preços tem",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Preços da tilápia caíram em novembro com demanda menor",
+   "url": "https://globorural.globo.com/pecuaria/peixe/noticia/2026/12/precos-da-tilapia-cairam-em-novembro-com-demanda-menor.ghtml",
+   "fonte": "Globo Rural",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T12:21-03:00",
+   "resumo": "As cotações da tilápia recuaram em novembro nas regiões acompanhadas pelo Centro de Estudos Avançados em Economia Aplicada (Cepea), diante da baixa procura. As quedas foram observadas tanto no Paraná quanto em São Paulo e Minas Gerais. Segundo o Cepea, no oeste do Paraná, o preço médio da tilápia em novembro ficou em R$ 8,63 o quilo, queda de 0,92% em relação a outubro. Na região dos Grandes Lagos (divisa de São Paulo e Mato Grosso do Sul), a cotação foi de R$ 9,36 o quilo, recuo mensal de 0,85%. Já no Triângulo Mineiro, o preço registrado era de R$ 9,26 o quilo, 0,54% menor do que a média do mês anterior. Após dois meses consecutivos de crescimento, os embarques brasileiros de tilápia e produtos secundários diminuíram em novembro. Dados da Secretaria de Comércio Exterior (Secex) indicam que o volume exportado somou 977 toneladas, quedas de 34,7% em relação a outubro e de 5,2% na compara",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
@@ -510,8 +687,8 @@
     "cambio_e_energia",
     "complexo_soja"
    ],
-   "pontuacao": 4.73,
-   "id": "N6"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Jornalistas da Globo Rural são reconhecidos no Prêmio Abag/RP",
@@ -528,7 +705,7 @@
    "id": ""
   },
   {
-   "titulo": "Parque Maeda inicia temporada de colheita de lichias",
+   "titulo": "Parque Maeda inicia temporada de colheita de lichias, em Itu",
    "url": "https://globorural.globo.com/agricultura/hortifruti/noticia/2026/12/parque-maeda-inicia-temporada-de-colheita-de-lichias.ghtml",
    "fonte": "Globo Rural",
    "regiao": "Brasil",
@@ -551,8 +728,8 @@
     "complexo_soja",
     "cambio_e_energia"
    ],
-   "pontuacao": 4.65,
-   "id": "N9"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Rastrear gado em toda a cadeia ainda é entrave para frigoríficos, diz estudo",
@@ -577,8 +754,8 @@
    "blocos": [
     "cambio_e_energia"
    ],
-   "pontuacao": 3.64,
-   "id": "N10"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Crédito rural com recursos controlados passará por verificação ambiental",
@@ -591,8 +768,8 @@
    "blocos": [
     "cambio_e_energia"
    ],
-   "pontuacao": 4.64,
-   "id": "N7"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Antaq avalia que governo pode fazer nova prorrogação de contrato da JBS em Itajaí",
@@ -692,8 +869,8 @@
     "complexo_cafe",
     "cambio_e_energia"
    ],
-   "pontuacao": 7.64,
-   "id": "N31"
+   "pontuacao": 7.36,
+   "id": "N33"
   },
   {
    "titulo": "Soja sobe na bolsa de Chicago após novas estimativas de demanda do grão dos EUA",
@@ -706,8 +883,8 @@
    "blocos": [
     "complexo_soja"
    ],
-   "pontuacao": 3.64,
-   "id": "N17"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Governo pede suspensão do leilão rodoviário da Rota Agro Central após questionamentos no Senado",
@@ -758,96 +935,97 @@
    "id": ""
   },
   {
-   "titulo": "USDA eleva previsão de estoques mundiais de soja",
-   "url": "https://globorural.globo.com/agricultura/noticia/2026/12/usda-eleva-previsao-de-estoques-mundiais-de-soja.ghtml",
-   "fonte": "Globo Rural",
+   "titulo": "CBS de 10,5% muda a formação de preços em 2027",
+   "url": "https://www.agrolink.com.br/noticias/cbs-de-10-5--muda-a-formacao-de-precos-em-2027_522219.html",
+   "fonte": "Agrolink",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-10T17:40-03:00",
-   "resumo": "O Departamento de Agricultura dos Estados Unidos (USDA, na sigla em inglês) elevou a previsão de estoques mundiais de soja para o fim da safra 2026/27. O número passou de 123,5 milhões para 124,06 milhões de toneladas. A instituição manteve as projeções de colheita dos Estados Unidos, Brasil e Argentina no relatório mensal de oferta e demanda mundial, que divulgou nesta quinta-feira (10/12). Os técnicos do governo americano ajustaram a previsão de colheita mundial de 442,5 milhões para 442,82 milhões de toneladas. O consumo global de soja passou de 442,8 milhões para 442,69 milhões de toneladas e as exportações, de 192,55 milhões para 193,11 milhões de toneladas no atual ciclo. \"As previsões de oferta e demanda global de soja para 2026/27 incluem aumento de produção, redução do processamento e elevação de estoques finais\", resume o USDA, no relatório. O governo dos Estados Unidos prevê q",
-   "blocos": [
-    "complexo_soja"
-   ],
+   "publicado_em": "2026-12-11T11:22-03:00",
+   "resumo": "A definição da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) traz novos elementos para o planejamento financeiro das empresas em 2027. Segundo Jonas Siqueira, profissional com experiência em auditoria e consultoria de tributos indiretos, a diferença entre a nova tributação e a cobrança atual de PIS e Cofins é menor do que sugere a comparação direta dos percentuais",
+   "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Aplicativo do governo pretende acelerar solicitação de crédito rural",
-   "url": "https://globorural.globo.com/tecnologia-e-inovacao/noticia/2026/12/aplicativo-do-governo-pretende-acelerar-solicitacao-de-credito-rural.ghtml",
-   "fonte": "Globo Rural",
+   "titulo": "Dólar ganha destaque no mercado da soja após relatório do USDA",
+   "url": "https://www.agrolink.com.br/noticias/dolar-ganha-destaque-no-mercado-da-soja-apos-relatorio-do-usda_522218.html",
+   "fonte": "Agrolink",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-10T17:34-03:00",
-   "resumo": "Uma nova versão da plataforma Meu Imóvel Rural promete facilitar e acelerar o processo de solicitação de financiamentos rurais. O modelo 2.0 do aplicativo do governo federal usará credenciais verificáveis e permitirá ao produtor enviar os documentos digitais exigidos às instituições financeiras nas propostas de empréstimos. A nova funcionalidade foi anunciada pela ministra da Gestão e da Inovação em Serviços Públicos (MGI), Esther Dweck, nesta quinta-feira (10/12), durante reunião do Conselho de Desenvolvimento Econômico Social Sustentável, o Conselhão, em Brasília. Os produtores têm acesso ao Meu Imóvel Rural pela conta do Gov.br. O aplicativo permite encaminhar aos bancos documentos como o Cadastro Ambiental Rural (CAR), o Cadastro Nacional da Agricultura Familiar (CAF) e o Certificado de Cadastro de Imóvel Rural (CCIR), emitido pelo Instituto Nacional de Colonização e Reforma Agrária ",
+   "publicado_em": "2026-12-11T10:59-03:00",
+   "resumo": "O Departamento de Agricultura dos Estados Unidos (USDA) manteve as estimativas para as safras de soja do Brasil e da Argentina no relatório divulgado na quinta-feira (10). Segundo Grainsights, a inteligência de mercado da Grão Direto, a decisão concentra as atenções na revisão de janeiro, quando a colheita brasileira já estará em andamento. Até lá, o câmbio deve continuar como principal fator de influência sobre os preços no Brasil.",
+   "blocos": [
+    "cambio_e_energia",
+    "complexo_soja"
+   ],
+   "pontuacao": 9.41,
+   "id": "N1"
+  },
+  {
+   "titulo": "Mostra de Comunicação do Agro ABMRA premia os melhores cases da 24ª edição e reforça rigor na avaliação",
+   "url": "https://www.agrolink.com.br/noticias/mostra-de-comunicacao-do-agro-abmra-premia-os-melhores-cases-da-24--edicao-e-reforca-rigor-na-avaliacao_522217.html",
+   "fonte": "Agrolink",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T10:39-03:00",
+   "resumo": "A 24ª edição da Mostra de Comunicação do Agro ABMRA reconheceu nesta quinta-feira, 10 de dezembro, os principais trabalhos de publicidade, marketing e comunicação desenvolvidos para o agronegócio brasileiro. A cerimônia reuniu agências, anunciantes e profissionais do setor para celebrar os projetos vencedores nas 17 categorias da iniciativa, a única do mercado dedicada exclusivamente a premiar cases de comunicação voltados ao Agro.",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "ABPA prevê alta para frango, suínos e ovos",
+   "url": "https://www.agrolink.com.br/noticias/abpa-projeta-alta-na-producao-e-no-consumo-de-frango--carne-suina-e-ovos-em-2026-e-2027_522216.html",
+   "fonte": "Agrolink",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T10:36-03:00",
+   "resumo": "A produção e o consumo per capita de carne de frango, carne suína e ovos devem encerrar 2026 acima dos níveis de 2025 e voltar a crescer em 2027, segundo as projeções da Associação Brasileira de Proteína Animal (ABPA), apresentadas nesta quarta-feira (9), durante a tradicional coletiva de imprensa de fim de ano da entidade.",
+   "blocos": [
+    "complexo_milho_e_ddgs"
+   ],
+   "pontuacao": 7.38,
+   "id": "N20"
+  },
+  {
+   "titulo": "Poder de compra de fertilizantes piora com alta do dólar",
+   "url": "https://www.agrolink.com.br/noticias/poder-de-compra-de-fertilizantes-piora-com-alta-do-dolar_522215.html",
+   "fonte": "Agrolink",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T10:23-03:00",
+   "resumo": "Mesmo com a queda nos preços dos fertilizantes, o produtor rural brasileiro perdeu poder de compra em novembro. A valorização do dólar frente ao real e a desvalorização dos produtos agrícolas tornaram menos favorável a relação entre o custo dos insumos e a receita obtida no campo. O Índice de Poder de Compra de Fertilizantes (IPCF), divulgado mensalmente pela Mosaic, encerrou novembro de 2026 em 1,22, com alta de 6,5% em relação a outubro, quando o indicador ficou em 1,14.",
    "blocos": [
     "cambio_e_energia"
    ],
-   "pontuacao": 0.0,
-   "id": ""
+   "pontuacao": 7.36,
+   "id": "N3"
   },
   {
-   "titulo": "Estimativa de produção e estoque mundial de algodão em 2026/27 do USDA é reduzida",
-   "url": "https://globorural.globo.com/agricultura/algodao/noticia/2026/12/estimativa-de-producao-e-estoque-mundial-de-algodao-em-202627-do-usda-e-reduzida.ghtml",
-   "fonte": "Globo Rural",
+   "titulo": "Brasil exportou quase 2 mil toneladas de ovos em novembro",
+   "url": "https://www.agrolink.com.br/noticias/brasil-exportou-quase-2-mil-toneladas-de-ovos-em-novembro_522214.html",
+   "fonte": "Agrolink",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-10T17:30-03:00",
-   "resumo": "O Departamento de Agricultura dos Estados Unidos (USDA) reduziu nesta quinta-feira (10/12) sua previsão para a produção mundial de algodão na safra 2026/27 de 25,58 milhões de toneladas estimadas em novembro para 25,23 milhões de toneladas, queda de 1,3%. Em relação à safra 2025/26, quando a produção foi estimada em 26,52 milhões de toneladas, a projeção atual representa recuo de 4,9%. A estimativa de consumo mundial, por outro lado, foi elevada para 26,76 milhões de toneladas, ante 26,73 milhões de toneladas na previsão anterior, crescimento de 0,1%. Na comparação com a safra passada, quando a demanda foi estimada em 26,46 milhões de toneladas, o avanço é de 1,1%, segundo o USDA. As exportações globais foram projetadas em 9,89 milhões de toneladas, alta de 1,4% em relação às 9,76 milhões de toneladas previstas em novembro. O volume, porém, é 1,2% inferior às 10,01 milhões de toneladas e",
-   "blocos": [
-    "complexo_algodao"
-   ],
-   "pontuacao": 5.43,
-   "id": "N28"
-  },
-  {
-   "titulo": "Produtores de frango cobram ação mais contundente de governo com UE",
-   "url": "https://globorural.globo.com/pecuaria/aves/noticia/2026/12/produtores-de-frango-cobram-acao-mais-contundente-de-governo-com-ue.ghtml",
-   "fonte": "Globo Rural",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-10T17:22-03:00",
-   "resumo": "Associações e sindicatos que representam produtores de frango manifestaram preocupação e indignação com o adiamento pelo Comitê Permanente de Plantas, Animais, Alimentos e Rações da União Europeia (Scopaff) da União Europeia de decidir sobre o retorno do Brasil à lista de países autorizados a exportar carnes de aves e mel ao bloco. As exportações desses produtos estão suspensas desde 3 de setembro. A Organização Avícola do Rio Grande do Sul (O.A.RS), um dos três principais estados produtores de frango do Brasil, afirmou em nota entender “ser urgente uma atuação mais contundente” do governo brasileiro. A entidade pede que o governo busque “assegurar condições equilibradas, transparentes e isonômicas de comércio” entre o Brasil e a União Europeia. A O.A.RS lembrou que a suspensão das exportações brasileiras de carnes ao bloco decorreu de questionamentos relacionados às garantias oficiais q",
+   "publicado_em": "2026-12-11T10:05-03:00",
+   "resumo": "O Brasil enviou 1,98 mil toneladas de ovos ao exterior em novembro de 2026, um crescimento de 4,8% em relação ao mesmo mês do ano passado. O volume, que inclui ovos in natura e processados, contribuiu para que o país alcançasse o quarto melhor resultado para o período de janeiro a novembro desde 1997, quando teve início a série histórica.",
    "blocos": [
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 0.0,
-   "id": ""
+   "pontuacao": 5.33,
+   "id": "N24"
   },
   {
-   "titulo": "Setor de proteína animal endurece o tom contra europeus; ouça o comentário",
-   "url": "https://globorural.globo.com/podcasts/cbn-agro/noticia/2026/12/setor-de-proteina-animal-endurece-o-tom-contra-europeus-ouca-o-comentario.ghtml",
-   "fonte": "Globo Rural",
+   "titulo": "OVOS: Embarques recuam, mas acumulado de 2026 é o quarto maior da série",
+   "url": "https://www.agrolink.com.br/noticias/ovos--embarques-recuam--mas-acumulado-de-2026-e-o-quarto-maior-da-serie_522213.html",
+   "fonte": "Agrolink",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-10T17:08-03:00",
-   "resumo": "Cassiano Ribeiro destaca que, depois de meses de negociações, o setor de proteína animal do Brasil decidiu mudar a postura com a União Europeia, que mais uma vez adiou a decisão de reabrir o mercado para carnes de frango e outros produtos de origem animal do Brasil. Por isso, a mensagem muda de tom. Em vez de continuar apenas negociando e tentando demonstrar que cumpre as regras, a indústria pede que o governo brasileiro endureça a posição e use instrumentos de reciprocidade comercial. Ouça. Dê o play e ouça o comentário Saiba mais: Setor de proteínas animais pediu uso de reciprocidade contra UE ao governo brasileiro *Ouça o CBN Agro de segunda a sexta-feira, por volta de 5h50, no CBN Primeiras Notícias, e às terças-feiras, por volta de 13h10, no CBN Brasil.",
+   "publicado_em": "2026-12-11T09:54-03:00",
+   "resumo": "As exportações brasileiras de ovos in natura e processados recuaram pelo segundo mês consecutivo em novembro, refletindo a desaceleração dos embarques aos principais parceiros comerciais. Segundo o Cepea, apesar da queda mensal, o volume exportado de janeiro a novembro de 2026 é o quarto maior para o período na série histórica da Secex, iniciada em 1997.",
    "blocos": [
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Projeção para safra de laranja aumenta e frutos devem ser mais pesados",
-   "url": "https://globorural.globo.com/agricultura/laranja/noticia/2026/12/projecao-para-safra-de-laranja-aumenta-e-frutos-devem-ser-mais-pesados.ghtml",
-   "fonte": "Globo Rural",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-10T15:20-03:00",
-   "resumo": "A segunda reestimativa da safra de laranja 2026/27 do cinturão citrícola de São Paulo e Triângulo/Sudoeste Mineiro aponta uma produção de 267,45 milhões de caixas de 40,8 quilos. Os dados foram divulgados pelo Fundo de Defesa da Citricultura (Fundecitrus) nesta quinta-feira (10/12). Em relação à primeira estimativa, divulgada em maio, o volume representa um aumento de 12,25 milhões de caixas, equivalente a 4,8%. Já na comparação com a reestimativa de setembro, que projetava 263,15 milhões de caixas, o aumento é de 1,6%, ou 4,3 milhões de caixas. Deste total, estima-se que cerca de 28,14 milhões de caixas serão produzidas no Triângulo Mineiro. Segundo a Fundecitrus, a revisão para cima é justificada exclusivamente pelo maior peso dos frutos, que foram favorecidos pelas chuvas volumosas que ajudaram no enchimento das laranjas. Esse efeito também foi beneficiado pela permanência prolongada ",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Italac adquire ativos industriais da Laticínios Rezende",
-   "url": "https://globorural.globo.com/negocios/noticia/2026/12/italac-adquire-ativos-industriais-da-laticinios-rezende.ghtml",
-   "fonte": "Globo Rural",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-10T15:17-03:00",
-   "resumo": "Uma das principais indústrias brasileiras de lácteos, a goiana Italac anunciou ao mercado a aquisição de ativos operacionais da Laticínios Rezende Ltda. A operação envolve parte das atividades da empresa, incluindo a unidade industrial de Muribeca (SE), a estrutura de captação de leite e as marcas Sabe e Sabidinho. Segundo a companhia, a aquisição é estratégica para consolidar sua presença industrial no mercado nacional. O negócio também permitirá ampliar a capacidade produtiva e expandir o portfólio da Italac, conforme comunicado divulgado nesta quinta-feira (10/12). A conclusão da operação depende da aprovação do Conselho Administrativo de Defesa Econômica (Cade) e do cumprimento das demais condições previstas em contrato. Até que todas as exigências sejam atendidas e o negócio seja efetivado, as duas empresas permanecerão independentes, com operações inalteradas. O valor da transação ",
-   "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
@@ -858,12 +1036,12 @@
    "regiao": "Brasil",
    "idioma": "pt",
    "publicado_em": "2026-12-11T09:50-03:00",
-   "resumo": "As exportações brasileiras de carne de frango diminuíram em novembro frente a outubro, mas o volume acumulado de janeiro a novembro de 2026 já supera o registrado em todo o ano de 2025. Volume acumulado de janeiro a novembro de 2026 já supera o registrado em todo o ano",
+   "resumo": "As exportações brasileiras de carne de frango diminuíram em novembro frente a outubro, mas o volume acumulado de janeiro a novembro de 2026 já supera o registrado em todo o ano de 2025.",
    "blocos": [
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 5.59,
-   "id": "N21"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Resíduos de herbicidas podem comprometer soja e milho",
@@ -877,8 +1055,8 @@
     "complexo_soja",
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 5.59,
-   "id": "N12"
+   "pontuacao": 5.31,
+   "id": "N15"
   },
   {
    "titulo": "Por que o Brasil exporta mais suco de laranja e ganha menos?",
@@ -929,8 +1107,8 @@
    "blocos": [
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 7.41,
-   "id": "N19"
+   "pontuacao": 7.13,
+   "id": "N21"
   },
   {
    "titulo": "Milho reage no RS, mas compradores seguem afastados",
@@ -958,8 +1136,8 @@
     "cambio_e_energia",
     "complexo_soja"
    ],
-   "pontuacao": 7.34,
-   "id": "N1"
+   "pontuacao": 7.06,
+   "id": "N4"
   },
   {
    "titulo": "Algodão amplia área, mas enfrenta riscos na Bahia",
@@ -972,8 +1150,8 @@
    "blocos": [
     "complexo_algodao"
    ],
-   "pontuacao": 7.31,
-   "id": "N26"
+   "pontuacao": 7.03,
+   "id": "N27"
   },
   {
    "titulo": "Estrutura da fazenda pode reduzir estresse do gado",
@@ -998,8 +1176,8 @@
    "blocos": [
     "complexo_algodao"
    ],
-   "pontuacao": 6.98,
-   "id": "N27"
+   "pontuacao": 6.7,
+   "id": "N28"
   },
   {
    "titulo": "IA ajuda produtor a elevar produtividade da soja",
@@ -1012,8 +1190,8 @@
    "blocos": [
     "complexo_soja"
    ],
-   "pontuacao": 4.96,
-   "id": "N14"
+   "pontuacao": 4.68,
+   "id": "N17"
   },
   {
    "titulo": "Erros na mistura de defensivos podem gerar perdas",
@@ -1052,8 +1230,8 @@
    "blocos": [
     "complexo_soja"
    ],
-   "pontuacao": 4.36,
-   "id": "N15"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Granizo pode atrasar ciclo produtivo da mandioca em áreas gaúchas",
@@ -1106,8 +1284,8 @@
    "blocos": [
     "complexo_cafe"
    ],
-   "pontuacao": 10.33,
-   "id": "N29"
+   "pontuacao": 10.06,
+   "id": "N30"
   },
   {
    "titulo": "Dólar fecha em alta de 1,71%",
@@ -1120,7 +1298,7 @@
    "blocos": [
     "cambio_e_energia"
    ],
-   "pontuacao": 6.32,
+   "pontuacao": 6.04,
    "id": "N5"
   },
   {
@@ -1147,7 +1325,7 @@
     "complexo_milho_e_ddgs",
     "complexo_soja"
    ],
-   "pontuacao": 8.3,
+   "pontuacao": 8.02,
    "id": "N18"
   },
   {
@@ -1165,333 +1343,313 @@
    "id": ""
   },
   {
-   "titulo": "Boi gordo em SP perde força e negócios a R$ 400/@ recuam",
-   "url": "https://www.agrolink.com.br/noticias/boi-gordo-em-sp-perde-forca-e-negocios-a-r--400---recuam_522189.html",
-   "fonte": "Agrolink",
+   "titulo": "Banco do Brasil (BBSA3) esclarece notícia sobre possível troca de comando",
+   "url": "https://www.moneytimes.com.br/banco-do-brasil-bbsa3-esclarece-noticia-sobre-possivel-troca-de-comando/",
+   "fonte": "Money Times Agro",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-10T17:22-03:00",
-   "resumo": "O mercado do boi gordo em São Paulo perdeu força nos últimos dias, pressionado pelo escoamento mais lento da carne bovina e pelo aumento da oferta de animais. Segundo dados divulgados pela Scot Consultoria, no informativo Tem Boi na Linha, as escalas de abate chegaram à média de dez dias no estado, enquanto negócios próximos de R$ 400/@ perderam força, especialmente para o boi China.",
+   "publicado_em": "2026-12-11T13:00-03:00",
+   "resumo": "O Banco do Brasil (BBSA3) disse, em comunicado enviado à CVM na noite da última quinta-feira (10), que, até o momento, não recebeu nenhuma manifestação do presidente Luiz Inácio Lula da Silva sobre uma possível troca no comando da instituição. Na última terça-feira (8), vários veículos noticiaram a saída da atual presidente, Tarciana Medeiros, e [&#8230;]",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Copersucar adota biometano no transporte de etanol marítimo",
+   "url": "https://www.moneytimes.com.br/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/",
+   "fonte": "Money Times Agro",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T12:51-03:00",
+   "resumo": "A Copersucar informou, em nota, que começou a utilizar caminhões movidos a biometano no transporte de etanol de usinas associadas ao Porto de Santos (SP), ampliando a iniciativa BioRota para a logística do combustível destinado ao abastecimento marítimo. A operação reduz em dez vezes a intensidade de carbono dessa etapa do transporte, para 0,1 grama [&#8230;]",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "China habilita três novos frigoríficos do Brasil para exportação de carne bovina",
+   "url": "https://www.moneytimes.com.br/china-habilita-tres-novos-frigorificos-do-brasil-para-exportacao-de-carne-bovina/",
+   "fonte": "Money Times Agro",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T12:46-03:00",
+   "resumo": "A China habilitou três frigoríficos brasileiros para exportação de carne bovina ao país asiático. São eles: unidade da Minerva, de Mirassol D&#8217;Oeste (MT); unidade da Masterboi, de Nova Olinda (TO); e unidade da Prima Foods (Vale Grande Indústria e Comércio de Alimentos, antigo Frialto), de Ji-Paraná (RO). As novas habilitações constam no sistema de registro [&#8230;]",
    "blocos": [
     "complexo_cafe"
    ],
-   "pontuacao": 7.22,
-   "id": "N33"
-  },
-  {
-   "titulo": "Baixa pressão no Paraguai leva chuva forte ao Sul, com até 78 mm na sexta (11/12)",
-   "url": "https://www.agrolink.com.br/agrotempo/noticia/baixa-pressao-no-paraguai-leva-chuva-forte-ao-sul--com-ate-78-mm-na-sexta--11-12-_522184.html",
-   "fonte": "Agrolink",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-10T16:37-03:00",
-   "resumo": "A chuva pode chegar a 78 mm em Cunhataí, no oeste de Santa Catarina, na sexta (11/12), segundo a análise Agrotempo. Em Pelotas, no sul gaúcho, o tempo fica sem chuva. Ar quente e úmido e uma área de baixa pressão sobre o Paraguai alimentam os temporais.",
-   "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Abafamento forma pancadas no AM e oeste do Pará tem calor severo na sexta (11/12)",
-   "url": "https://www.agrolink.com.br/agrotempo/noticia/abafamento-forma-pancadas-no-am-e-oeste-do-para-tem-calor-severo-na-sexta--11-12-_522183.html",
-   "fonte": "Agrolink",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-10T16:36-03:00",
-   "resumo": "O Amazonas deve ter pancadas e o oeste do Pará, calor severo na sexta (11/12), indica a análise Agrotempo. Em Boa Vista (RR), o tempo fica sem chuva. O ar quente e úmido alimenta as pancadas, que podem somar 65 mm em Jutaí (AM).",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Calor severo no sul do Piauí e ar seco no oeste da Bahia na sexta (11/12)",
-   "url": "https://www.agrolink.com.br/agrotempo/noticia/calor-severo-no-sul-do-piaui-e-ar-seco-no-oeste-da-bahia-na-sexta--11-12-_522182.html",
-   "fonte": "Agrolink",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-10T16:35-03:00",
-   "resumo": "O sul do Piauí terá calor severo na sexta (11/12), com 38 °C em Cristino Castro, aponta a análise Agrotempo. O oeste da Bahia fica sem chuva significativa, enquanto o ar quente e úmido alimenta pancadas no Maranhão.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Ar quente da Amazônia alimenta temporais no sul de MS; Pantanal vai a 38 °C em 11/12",
-   "url": "https://www.agrolink.com.br/agrotempo/noticia/ar-quente-da-amazonia-alimenta-temporais-no-sul-de-ms--pantanal-vai-a-38--c-em-11-12_522181.html",
-   "fonte": "Agrolink",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-10T16:34-03:00",
-   "resumo": "O sul de Mato Grosso do Sul deve ter risco de temporais na sexta (11/12), segundo a análise Agrotempo. Em Brasília, a chuva tende a ser fraca, com máxima de 31 °C. O ar quente e úmido vindo da Amazônia alimenta as pancadas.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Ar quente e úmido pode levar temporais a SP; norte de MG deve ter calor severo em 11/12",
-   "url": "https://www.agrolink.com.br/agrotempo/noticia/ar-quente-e-umido-pode-levar-temporais-a-sp--norte-de-mg-deve-ter-calor-severo-em-11-12_522180.html",
-   "fonte": "Agrolink",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-10T16:34-03:00",
-   "resumo": "A sexta (11/12) pode ter temporais no sul de São Paulo e calor severo no norte de Minas Gerais, segundo a análise Agrotempo. O ar quente e úmido deve alimentar as pancadas, enquanto o norte mineiro tende a ficar com sol e tempo seco.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Cadeia leiteira gaúcha teme impactos da reforma tributária",
-   "url": "https://www.agrolink.com.br/noticias/cadeia-leiteira-gaucha-teme-impactos-da-reforma-tributaria_522185.html",
-   "fonte": "Agrolink",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-10T16:32-03:00",
-   "resumo": "As mudanças previstas para a cadeia produtiva do leite em 2027 estiveram no centro das discussões durante a comemoração dos 20 anos do Conseleite/RS. A extinção do Programa Mais Leite Saudável, decorrente da reforma tributária, foi apontada pelo Sindilat/RS como um dos fatores de preocupação para o futuro da atividade.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Bitcoin (BTC) cai e amplia queda da semana para quase 10%; veja preços das criptomoedas nesta sexta-feira (11)",
-   "url": "https://www.moneytimes.com.br/bitcoin-btc-cai-e-amplia-queda-da-semana-para-quase-10-veja-precos-das-criptomoedas-nesta-sexta-feira-11-rens/",
+   "titulo": "PT pede a Lula comando do Ministério do Meio Ambiente, contrariando ala que apoia Marina Silva",
+   "url": "https://www.moneytimes.com.br/pt-escancara-disputa-por-meio-ambiente-e-pede-a-lula-comando-de-ministerio/",
    "fonte": "Money Times Agro",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-11T09:42-03:00",
-   "resumo": "O bitcoin (BTC) é negociado em queda de mais de 2% nas últimas 24 horas, cotado a US$ 46.927,00. As demais criptomoedas do mercado também operam no vermelho: ethereum (ETH) recua 0,24%, solana (SOL) cai 3,59%, XRP perde 2,07% e o tether (USDT) tem leve baixa de 0,02%. A pressão sobre o bitcoin continua ligada [&#8230;]",
+   "publicado_em": "2026-12-11T12:38-03:00",
+   "resumo": "O PT escancarou a disputa pelo comando do Ministério do Meio Ambiente em uma articulação que tem contrariado aliados da ex-ministra Marina Silva (Rede-SP). Um documento aprovado na noite desta quinta-feira, 10, pela Secretaria Nacional de Meio Ambiente do PT diz que o quarto mandato do presidente Luiz Inácio Lula da Silva é a &#8220;oportunidade&#8221; [&#8230;]",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Ambev (ABEV3) anuncia R$ 6,4 bilhões em novos proventos; veja quanto será pago por ação",
-   "url": "https://www.moneytimes.com.br/ambev-abev3-anuncia-r-64-bilhoes-em-novos-proventos-veja-quanto-sera-pago-por-acao/",
+   "titulo": "Clima pressiona inflação de alimentos, que tem maior alta desde 2022, mostra IBGE",
+   "url": "https://www.moneytimes.com.br/clima-pressiona-inflacao-de-alimentos-que-tem-maior-alta-desde-2022-mostra-ibge/",
    "fonte": "Money Times Agro",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-11T09:38-03:00",
-   "resumo": "A Ambev (ABEV3) aprovou uma nova distribuição de R$ 6,4 bilhões em proventos aos acionistas, entre juros sobre capital próprio (JCP) e dividendos. Os pagamentos foram anunciados após reunião do Conselho de Administração realizada nesta quinta-feira (10) e estão previstos para 30 de dezembro de 2026. A maior fatia virá dos juros sobre capital próprio. [&#8230;]",
+   "publicado_em": "2026-12-11T12:34-03:00",
+   "resumo": "A inflação de alimentos foi responsável por praticamente toda a alta de 0,36% do Índice Nacional de Preços ao Consumidor Amplo (IPCA) em novembro. O grupo Alimentação e Bebidas registrou avanço de 1,70% no mês, a maior variação desde abril de 2022, quando subiu 2,06%. O segmento também teve o maior impacto sobre o índice [&#8230;]",
    "blocos": [
     "cambio_e_energia"
    ],
-   "pontuacao": 3.77,
+   "pontuacao": 5.74,
+   "id": "N7"
+  },
+  {
+   "titulo": "Santander vê virada no agro, eleva recomendação de JBS (JBSS32), mas elege outra ação como sua favorita para 2027",
+   "url": "https://www.moneytimes.com.br/otimista-com-o-agronegocio-santander-eleva-recomendacao-de-jbs-jbss32-mas-elege-outra-acao-como-sua-favorita-para-2027-mlem/",
+   "fonte": "Money Times Agro",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T12:19-03:00",
+   "resumo": "O Santander acredita ver uma virada para o setor de agronegócio, alimentos e bebidas nas Américas em 2027. Nesse cenário, o banco elevou sua recomendação para JBS (JBSS32) de neutra para Outperform, equivalente a compra. O preço-alvo também aumentou, de US$ 15 para US$ 19,50 por ação. Considerando a cotação de US$ 12,53 utilizada no [&#8230;]",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Julgamento sobre escala 5×2 será retomado pelo STF na segunda-feira (14)",
+   "url": "https://www.moneytimes.com.br/stf-vai-retomar-julgamento-sobre-escala-5x2-na-segunda-feira-dia-14-mazv/",
+   "fonte": "Money Times Agro",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T12:00-03:00",
+   "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, pautou para a próxima segunda-feira (14) o julgamento sobre a implementação da escala de trabalho 5&#215;2. A análise será realizada no plenário virtual até as 23h59 da terça-feira (15). Já há quatro votos para confirmar a liminar do ministro Flávio Dino que buscou facilitar a adaptação [&#8230;]",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Inadimplência cresce e agora atinge 45% dos adultos no Brasil",
+   "url": "https://www.moneytimes.com.br/brasil-tem-7593-milhoes-de-inadimplentes-45-da-populacao-adulta-diz-pesquisa-da-spc-mazv/",
+   "fonte": "Money Times Agro",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T11:50-03:00",
+   "resumo": "Quase metade da população brasileira adulta estava inadimplente em novembro, mostra pesquisa mensal do birô de crédito SPC Brasil, divulgada nesta sexta-feira (11). Segundo o levantamento, o número de pessoas físicas negativadas atingiu 75,93 milhões, um crescimento de 6,53% em relação a igual mês do ano passado e 0,6% ante outubro. O volume significa que [&#8230;]",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Wall Street opera sem direção única após derrocada da véspera com temor sobre IA",
+   "url": "https://www.moneytimes.com.br/wall-street-10-12-26-lils/",
+   "fonte": "Money Times Agro",
+   "regiao": "Brasil",
+   "idioma": "pt",
+   "publicado_em": "2026-12-11T11:45-03:00",
+   "resumo": "Os índices de Wall Street operam sem direção única nesta sexta-feira (11), na tentativa de recuperar as perdas da véspera, em meio à incertezas sobre o setor de tecnologia focada em inteligência artificial e ao alívio nos preços do petróleo. Em destaque, os contratos mais líquidos do Brent caem mais de 5%, após a derrota [&#8230;]",
+   "blocos": [
+    "cambio_e_energia"
+   ],
+   "pontuacao": 5.67,
    "id": "N8"
   },
   {
-   "titulo": "Day trade: Compre Embraer (EMBJ3) e venda Santander (SANB11) para ganhar até 1,4% hoje (11), segundo a Ágora",
-   "url": "https://www.moneytimes.com.br/day-trade-compre-embraer-embj3-e-venda-santander-sanb11-para-ganhar-ate-14-hoje-11-segundo-a-agora/",
+   "titulo": "Quanto vale o império Marvel? O impacto financeiro dos Vingadores no multiverso de filmes, produtos e além",
+   "url": "https://www.moneytimes.com.br/vingadores-doutor-destino-estreia-marvel-rsgp/",
    "fonte": "Money Times Agro",
    "regiao": "Brasil",
    "idioma": "pt",
-   "publicado_em": "2026-12-11T09:35-03:00",
-   "resumo": "Embraer (EMBJ3) é uma das recomendações de compra em day trade da Ágora Investimentos para esta sexta-feira (11). As ações da empresa fecharam a sessão da última quinta-feira (10) cotadas a R$ 111,20. O potencial de ganho é de 1,44% e o stop sugerido é de R$ 110,68. Recomendações day trade &#8211; compra Empresa Ticker [&#8230;]",
+   "publicado_em": "2026-12-11T11:44-03:00",
+   "resumo": "Há mais de seis décadas, os heróis criados por Stan Lee, Jack Kirby, Steve Ditko e companhia habitam o imaginário de gerações. Homem-Aranha, Hulk e Homem de Ferro são alguns dos personagens que nasceram nos quadrinhos e se tornaram verdadeiros fenômenos da cultura pop. Mas foi no cinema que ganharam uma dimensão digna de seus [&#8230;]",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Itaú (ITUB4), Petrobras (PETR4), Banco do Brasil (BBAS3) e outros destaques desta sexta-feira (11)",
-   "url": "https://www.moneytimes.com.br/itau-itub4-petrobras-petr4-banco-do-brasil-bbas3-e-outros-destaques-desta-sexta-feira-mlem/",
-   "fonte": "Money Times Agro",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T09:17-03:00",
-   "resumo": "Aprovação para Itaú (ITUB4) criar banco nos EUA, pagamento de R$ 15,3 bilhões em dividendos e JCP pela Petrobras (PETR4) e decisão do Senado que deve beneficiar o Banco do Brasil (BBAS3) são alguns dos destaques corporativos desta sexta-feira (11). Confira detalhes Itaú (ITUB4) recebe aprovação de fundo garantidor e avança na criação de banco [&#8230;]",
+   "titulo": "El sector energético genera 840 mil puestos de trabajo directos e indirectos",
+   "url": "https://www.clarin.com/energia-y-mineria/sector-energetico-genera-840-mil-puestos-trabajo-directos-indirectos_0_tWqSKwyuGn.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:54-03:00",
+   "resumo": "Así lo indica un informe de la consultora EyE para la CADE. Destaca que el empleo directo explica 7% de la masa salarial total de los trabajadores registrados del sector privado.",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "IBC-Br: Prévia do PIB cresce 0,1% em outubro, em linha com o esperado",
-   "url": "https://www.moneytimes.com.br/ibc-br-previa-do-pib-cresce-01-em-outubro-em-linha-com-o-esperado-jcav/",
-   "fonte": "Money Times Agro",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T09:14-03:00",
-   "resumo": "O indicador mensal de atividade econômica (IBC-Br) registrou alta de 0,1% em outubro, mostra dado divulgado pelo Banco Central nesta sexta-feira (11). O dado vem em linha com a pesquisa do Broadcast. A prévia do Produto Interno Bruto (PIB) teve alta de 1,3% no acumulado em 12 meses. No trimestre encerrado em outubro de 2026 [&#8230;]",
+   "titulo": "Huawei Pura X Max: cómo es el nuevo celular con formato pasaporte que desafía al iPhone Duo en Argentina",
+   "url": "https://www.clarin.com/tecnologia/huawei-pura-x-max-nuevo-celular-formato-pasaporte-desafia-iphone-duo-argentina_0_zIvfqszQQv.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:50-03:00",
+   "resumo": "La tecnológica anunció el lanzamiento internacional de un modelo que hasta ahora se vendía exclusivamente en China. Este nuevo formato apuesta por dispositivos más anchos y compactos que se convierten en pequeñas tablets. Qué otras marcas preparan el desembarco de sus plegables en el país.",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Operação Compliance Zero: Fachin devolve a André Mendonça relatoria do Caso Master no STF",
-   "url": "https://www.moneytimes.com.br/operacao-compliance-zero-fachin-devolve-a-andre-mendonca-relatoria-do-caso-master-no-stf-mlem/",
-   "fonte": "Money Times Agro",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T09:11-03:00",
-   "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou, nessa quinta-feira (10), a devolução da investigação principal da Operação Compliance Zero (que apura fraudes ligadas ao Banco Master) ao relator original, ministro André Mendonça. O despacho saiu um dia antes do encerramento do prazo máximo de 90 dias que Fachin havia fixado para [&#8230;]",
+   "titulo": "Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabricar dos tractores y pagar sueldos atrasados",
+   "url": "https://www.clarin.com/rural/mes-medio-paralizada-pauny-reanudo-actividades-manera-temporal-fabricar-tractores-pagar-sueldos-atrasados_0_sMbpggS59j.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:50-03:00",
+   "resumo": "El martes comenzaron con los trabajos de pintura y ensamblaje de las unidades, labores que culminaron este viernes a la madrugada. Los ingresos por las futuras ventas servirán para cancelar parte de la deuda salarial que la empresa mantiene con sus 460 empleados.",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "IPCA acelera alta em novembro e fica acima do teto da meta da inflação nos 12 meses",
-   "url": "https://www.moneytimes.com.br/ipca-acelera-em-novembro-11-12-2026-jcav/",
-   "fonte": "Money Times Agro",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T09:09-03:00",
-   "resumo": "O Índice Nacional de Preços ao Consumidor Amplo (IPCA) acelerou no comparativo mensal. A inflação oficial do Brasil avançou 0,36% em novembro, segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta sexta-feira (11). Em outubro, o índice de preços havia subido 0,14% no mês. No acumulado dos 12 meses, a inflação subiu [&#8230;]",
+   "titulo": "Paula Chaves no deja que su hija Olivia tenga redes sociales y fue tajante: \"No quiero que vea lo que yo veo\"",
+   "url": "https://www.clarin.com/fama/paula-chaves-deja-hija-olivia-redes-sociales-tajante-quiero-vea-veo_0_93EbHs08qM.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:48-03:00",
+   "resumo": "La conductora contó cómo maneja este tema con su hija de 13 años. Sin embargo, reconoció que podría equivocarse con esta decisión.",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "River vs Rosario Central: el VAR semiautomático tendrá su estreno en el fútbol argentino",
+   "url": "https://www.clarin.com/deportes/river-vs-rosario-central-var-semiautomatico-estreno-futbol-argentino_0_QiL5r7bPiw.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:48-03:00",
+   "resumo": "Funciona mediante entre 10 y 12 cámaras distribuidas en el estadio, que rastrean hasta 29 puntos de referencia de cada cuerpo, unas 50 veces por segundo. La pelota también incorpora un sensor interno que transmite información sobre los contactos.",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Milei completa três anos de mandato e busca reeleição",
+   "url": "https://www.clarin.com/clarin-em-portugues/milei-completa-anos-mandato-busca-reeleicao_0_h71AhHgHsp.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:48-03:00",
+   "resumo": "A eleição presidencial argentina será em outubro de 2027. Com Milei inflação caiu, mas custo de vida, desemprego e perda salarial preocupam. O que dizem eleitores com quem conversamos.",
    "blocos": [
     "cambio_e_energia"
    ],
-   "pontuacao": 6.73,
-   "id": "N2"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
-   "titulo": "B3 (B3SA3) prepara recompra de até 195 milhões de ações e prevê distribuir até 110% do lucro em 2027",
-   "url": "https://www.moneytimes.com.br/b3-b3sa3-prepara-recompra-de-ate-195-milhoes-de-acoes-e-preve-distribuir-ate-110-do-lucro-em-2027-bdap/",
-   "fonte": "Money Times Agro",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T08:59-03:00",
-   "resumo": "A B3 (B3SA3) abriu caminho para uma nova rodada de recompra de ações próprias, que poderá retirar até 195 milhões de papéis ordinários de circulação. A operação faz parte da estratégia da companhia de administrar sua estrutura de capital e devolver recursos aos acionistas, em conjunto com a distribuição de proventos. A decisão foi aprovada [&#8230;]",
+   "titulo": "Quiniela Nacional: resultado del sorteo de la Primera de hoy, viernes 11 de diciembre",
+   "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-primera-hoy-viernes-11-diciembre_0_GuPDSPeXtc.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:43-03:00",
+   "resumo": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Oncoclínicas (ONCO3) notifica Unimed para pagar R$ 91,7 milhões em cinco dias e ameaça rescindir contrato",
-   "url": "https://www.moneytimes.com.br/oncoclinicas-onco3-notifica-unimed-para-pagar-r-917-milhoes-em-cinco-dias-e-ameaca-rescindir-contrato-mlem/",
-   "fonte": "Money Times Agro",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T08:38-03:00",
-   "resumo": "A Oncoclínicas (ONCO3) notificou extrajudicialmente a Unimed do Brasil para que pague R$ 91,7 milhões dos R$ 129,8 milhões em valores vencidos e não quitados referentes a tratamentos oncológicos não pagos desde novembro de 2025. Segundo comunicado divulgado na quinta-feira (10) à noite, a empresa poderá mesmo rescindir o contrato caso o pagamento não seja [&#8230;]",
+   "titulo": "Quiniela de Santa Fe: resultado del sorteo de la Primera de hoy, viernes 11 de diciembre",
+   "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-primera-hoy-viernes-11-diciembre_0_z3orekpZVC.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:43-03:00",
+   "resumo": "Conocé los números ganadores, cuáles salieron hoy a la cabeza y todo lo que necesitás saber.",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "Petróleo sob pressão? Ataques no Oriente Médio e na Rússia mudam perspectivas para 2027; veja novas projeções da AIE",
-   "url": "https://www.moneytimes.com.br/petroleo-sob-pressao-ataques-no-oriente-medio-e-na-russia-mudam-perspectivas-para-2027-veja-novas-projecoes-da-aie-bdap/",
-   "fonte": "Money Times Agro",
-   "regiao": "Brasil",
-   "idioma": "pt",
-   "publicado_em": "2026-12-11T08:32-03:00",
-   "resumo": "A Agência Internacional de Energia (AIE) revisou para baixo sua projeção de superávit global de petróleo em 2027, de 3,8 milhões para 2,5 milhões de barris por dia (bpd). A mudança reflete uma perspectiva mais restrita para a oferta, em meio aos ataques a infraestruturas energéticas no Oriente Médio e na Rússia. Em relatório mensal [&#8230;]",
+   "titulo": "Quiniela de la Provincia: resultado del sorteo de la Primera de hoy, viernes 11 de diciembre",
+   "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-primera-hoy-viernes-11-diciembre_0_VaMMYR3g7s.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:43-03:00",
+   "resumo": "Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Violento choque y vuelco de un camión con acoplado en la autopista Illia: el chofer debió ser rescatado por los bomberos",
+   "url": "https://www.clarin.com/sociedad/violento-choque-vuelco-camion-acoplado-autopista-illia-chofer-debio-rescatado-bomberos_0_Cw9yyMZ9Br.html",
+   "fonte": "Clarín Rural",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:42-03:00",
+   "resumo": "Ocurrió de madrugada, y obligó a cortar el tránsito en ambos sentidos. Más tarde hubo otro accidente con un camión en avenida Sarmiento al 4300, entre la autopista Arturo Illia y avenida Casares.",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Axel, el agroecológico: Buenos Aires se consolida como bastión de la agroecología tras un nuevo congreso que reunió a científicos, técnicos y productores certificados",
+   "url": "https://bichosdecampo.com/axel-el-agroecologico-buenos-aires-se-consolida-como-bastion-de-la-agroecologia-tras-un-nuevo-congreso-que-reunio-a-cientificos-tecnicos-y-productores-certificados/",
+   "fonte": "Bichos de Campo",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T13:02-03:00",
+   "resumo": "Con una convocatoria multitudinaria y una agenda que se extendió durante dos jornadas, la Provincia de Buenos Aires volvió a poner a la agroecología en el centro de su política agropecuaria. La segunda edición del Congreso Provincial de Agroecología, relizado en Junín, reunió más de 250 trabajos técnicos, mesas de debate, talleres, una exposición de [&#8230;]",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "EUDR: Un informe del USDA reconoce que la firmeza del precio de la harina de soja se explica por las compras bulímicas de los europeos",
+   "url": "https://bichosdecampo.com/eudr-un-informe-del-usda-reconoce-que-la-firmeza-del-precio-de-la-harina-de-soja-se-explica-por-las-compras-bulimicas-de-los-europeos/",
+   "fonte": "Bichos de Campo",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T12:15-03:00",
+   "resumo": "El Reglamento 1115 de la UE-27 sobre “productos libres de deforestación” (EUDR) provocó en el último tramo de 2026 una estampida de precios de la harina de soja con una dinámica diferencial según el origen. “Los precios de la harina de soja de todos los orígenes registraron un fuerte aumento el mes pasado, a medida [&#8230;]",
+   "blocos": [
+    "complexo_soja"
+   ],
+   "pontuacao": 6.71,
+   "id": "N11"
+  },
+  {
+   "titulo": "La leche tampoco derrama: La cadena láctea crece en producción, exportaciones y consumo mientras se deterioran los precios pagados al productor, que están 21% por debajo de los promedios históricos",
+   "url": "https://bichosdecampo.com/la-leche-tampoco-derrama-la-cadena-lactea-crece-en-produccion-exportaciones-y-consumo-mientras-se-deterioran-los-precios-pagados-al-productor-que-estan-21-por-debajo-de-los-promedios-historicos/",
+   "fonte": "Bichos de Campo",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T11:57-03:00",
+   "resumo": "Un completo análisis realizado por los expertos de la Fundación Mediterránea expone con claridad que en 2026 la cadena láctea crece en producción, industrialización y exportaciones. Pero esa coyuntura favorable visiblemente &#8220;no derrama&#8221; sobre el principal soporte de la actividad: el productor primario vuelve a convertirse en el hijo de la pavota, porque mientras todos [&#8230;]",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Profertil va por el RIGI: Proyecta invertir 1700 millones de dólares y convertirse en la mayor productora de urea de Latinoamérica",
+   "url": "https://bichosdecampo.com/profertil-va-por-el-rigi-proyecta-invertir-1-700-millones-de-dolares-y-convertirse-en-la-mayor-productora-de-urea-de-latinoamerica/",
+   "fonte": "Bichos de Campo",
+   "regiao": "Argentina",
+   "idioma": "es",
+   "publicado_em": "2026-12-11T10:46-03:00",
+   "resumo": "En la carrera por la producción de urea, Profertil, la histórica fabricante nacional, no pierde pisada. En las últimas horas, la firma adquirida en 2025 por Adecoagro presentó su proyecto de expansión al Régimen de Incentivo para las Grandes Inversiones (RIGI), por una inversión total de 1700 millones de dólares. La obra, que demandaría casi [&#8230;]",
    "blocos": [
     "cambio_e_energia"
    ],
-   "pontuacao": 6.68,
-   "id": "N3"
-  },
-  {
-   "titulo": "EE.UU. intensifica la presión sobre los líderes cubanos: acepten el exilio o se arriesgan a una invasión",
-   "url": "https://www.clarin.com/new-york-times-international-weekly/eeuu-intensifica-presion-lideres-cubanos-acepten-exilio-arriesgan-invasion_0_lKnT89Tm3F.html",
-   "fonte": "Clarín Rural",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-11T08:50-03:00",
-   "resumo": "El plan parece estar encontrando obstáculos, ya que los líderes cubanos dudan de que EE.UU. cumpla su amenaza de invasión.",
-   "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
   {
-   "titulo": "El gobierno de Milei le negó el ingreso al país al líder del Partido Comunista español: viajaba a La Rioja para una reunión del Grupo de Puebla",
-   "url": "https://www.clarin.com/politica/gobierno-milei-nego-ingreso-pais-lider-partido-comunista-espanol-viajaba-rioja-reunion-grupo-puebla_0_graGBIi0eN.html",
-   "fonte": "Clarín Rural",
+   "titulo": "El INTA estaba tan apurado por “desafectar” campos para ponerlos a la venta que no reparó que había 30 personas viviendo y trabajando dentro de uno de ellos",
+   "url": "https://bichosdecampo.com/el-inta-estaba-tan-apurado-por-desafectar-campos-para-ponerlos-a-la-venta-que-no-reparo-que-habia-30-personas-viviendo-y-trabajando-dentro-de-uno-de-ellos/",
+   "fonte": "Bichos de Campo",
    "regiao": "Argentina",
    "idioma": "es",
-   "publicado_em": "2026-12-11T08:46-03:00",
-   "resumo": "Se trata de Enrique Santiago, quien fue secretario de Estado para la Agenda 2030 durante el gobierno de Pedro Sánchez. \"Me está deportando el señor Milei de la Argentina\", relató en un video que subió a redes sociales.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Un ave de Guam extinta en la naturaleza durante décadas vuelve a ser liberada con apoyo del zoológico de Oregón",
-   "url": "https://www.clarin.com/estados-unidos/ave-guam-extinta-naturaleza-decadas-vuelve-liberada-apoyo-zoologico-oregon_0_ZGIhQNdRyJ.html",
-   "fonte": "Clarín Rural",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-11T08:43-03:00",
-   "resumo": "La especie desapareció de los bosques de la isla de Guam a finales de los años 80. Ahora, solo sobrevive gracias a programas de reproducción y conservación en cautiverio.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Lo más visto en Netflix Estados Unidos: las 10 películas más exitosas del momento, con “Super Mario Galaxy: La película” a la cabeza",
-   "url": "https://www.clarin.com/espectaculos/lo-mas-visto-en-netflix-estados-unidos-las-10-peliculas-mas-exitosas-del-momento-con-super-mario-galaxy-la-pelicula-a-la-cabeza_0_ktlPoFE0Rd.html",
-   "fonte": "Clarín Rural",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-11T08:41-03:00",
-   "resumo": "Netflix actualiza cada semana el listado de las mejores películas en Estados Unidos. Hay un amplio catálogo de historias para maratonear, entre estrenos recientes y clásicos de siempre.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Lo más visto en Netflix Argentina: las 10 películas más exitosas del momento, con “El niño” a la cabeza",
-   "url": "https://www.clarin.com/espectaculos/lo-mas-visto-en-netflix-argentina-las-10-peliculas-mas-exitosas-del-momento-con-el-nino-a-la-cabeza_0_tRb8pi3Qkq.html",
-   "fonte": "Clarín Rural",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-11T08:41-03:00",
-   "resumo": "Netflix actualiza cada semana el listado de las mejores películas en Argentina. Hay un amplio catálogo de historias para maratonear, entre estrenos recientes y clásicos de siempre.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Lo más visto en Netflix México: las 10 películas más exitosas del momento, con “Quasimodo, el alma de París” a la cabeza",
-   "url": "https://www.clarin.com/espectaculos/lo-mas-visto-en-netflix-mexico-las-10-peliculas-mas-exitosas-del-momento-con-quasimodo-el-alma-de-paris-a-la-cabeza_0_gpV0rA2f6B.html",
-   "fonte": "Clarín Rural",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-11T08:41-03:00",
-   "resumo": "Netflix actualiza cada semana el listado de las mejores películas en México. Hay un amplio catálogo de historias para maratonear, entre estrenos recientes y clásicos de siempre.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Lo más visto en Netflix España: las 10 películas más exitosas del momento, con “El niño” a la cabeza",
-   "url": "https://www.clarin.com/espectaculos/lo-mas-visto-en-netflix-espana-las-10-peliculas-mas-exitosas-del-momento-con-el-nino-a-la-cabeza_0_QllYJjHsR7.html",
-   "fonte": "Clarín Rural",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-11T08:41-03:00",
-   "resumo": "Netflix actualiza cada semana el listado de las mejores películas en España. Hay un amplio catálogo de historias para maratonear, entre estrenos recientes y clásicos de siempre.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Lo más visto en Netflix Colombia: las 10 películas más exitosas del momento, con “Quasimodo, el alma de París” a la cabeza",
-   "url": "https://www.clarin.com/espectaculos/lo-mas-visto-en-netflix-colombia-las-10-peliculas-mas-exitosas-del-momento-con-quasimodo-el-alma-de-paris-a-la-cabeza_0_fhNedgDsVF.html",
-   "fonte": "Clarín Rural",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-11T08:41-03:00",
-   "resumo": "Netflix actualiza cada semana el listado de las mejores películas en Colombia. Hay un amplio catálogo de historias para maratonear, entre estrenos recientes y clásicos de siempre.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Lo más visto en Netflix Argentina: las 10 series más exitosas del momento, con “Gordon: miniserie” a la cabeza",
-   "url": "https://www.clarin.com/espectaculos/lo-mas-visto-en-netflix-argentina-las-10-series-mas-exitosas-del-momento-con-gordon-miniserie-a-la-cabeza_0_J3CpADYE7B.html",
-   "fonte": "Clarín Rural",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-11T08:35-03:00",
-   "resumo": "Netflix actualiza cada semana el listado de las mejores series en Argentina. Hay un amplio catálogo de historias para maratonear, entre estrenos recientes y clásicos de siempre.",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Lo más visto en Netflix Estados Unidos: las 10 series más exitosas del momento, con “The Hunting Wives: temporada 2” a la cabeza",
-   "url": "https://www.clarin.com/espectaculos/lo-mas-visto-en-netflix-estados-unidos-las-10-series-mas-exitosas-del-momento-con-the-hunting-wives-temporada-2-a-la-cabeza_0_qAGDFK5cYS.html",
-   "fonte": "Clarín Rural",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-11T08:35-03:00",
-   "resumo": "Netflix actualiza cada semana el listado de las mejores series en Estados Unidos. Hay un amplio catálogo de historias para maratonear, entre estrenos recientes y clásicos de siempre.",
+   "publicado_em": "2026-12-11T10:28-03:00",
+   "resumo": "&#8220;Nos enteramos por los medios&#8221;, dice Judith Ramoa y hace referencia a una noticia que Bichos de Campo publicó el 30 de noviembre pasado, y que daba cuenta de la decisión del Consejo Directivo del INTA de avalar la &#8220;desafectación&#8221; de un campo de al menos 1800 hectáreas ubicado en la localidad de Las Armas, [&#8230;]",
    "blocos": [],
    "pontuacao": 0.0,
    "id": ""
@@ -1507,8 +1665,8 @@
    "blocos": [
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 6.76,
-   "id": "N20"
+   "pontuacao": 6.48,
+   "id": "N22"
   },
   {
    "titulo": "Con la mira en un mercado que paga más: El INYM creó un programa para acompañar a pequeños yerbateros que busquen obtener su certificación orgánica",
@@ -1559,64 +1717,17 @@
    "id": ""
   },
   {
-   "titulo": "Amarillo esperanza: Pauny reactivó sus máquinas para terminar dos tractores, pero persisten las dudas sobre su futuro",
-   "url": "https://bichosdecampo.com/amarillo-esperanza-pauny-reactivo-sus-maquinas-para-terminar-dos-tractores-nuevos-pero-persisten-las-dudas-sobre-su-futuro/",
-   "fonte": "Bichos de Campo",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-10T18:46-03:00",
-   "resumo": "Pauny, la histórica fábrica de tractores nacionales de Las Varillas, en Córdoba, volvió a encender sus máquinas para finalizar dos equipos que tenía pendientes de finalización. En un contexto habitual, que una fábrica de tractores haga tractores no sería noticia. Lo es ahora, puesto que Pauny lleva meses de paralización, con los trabajadores manteniendo una [&#8230;]",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "El informe del USDA vino (¡otra vez!) con noticias bajistas para el maíz",
-   "url": "https://bichosdecampo.com/el-informe-del-usda-vino-otra-vez-con-noticias-bajistas-para-el-maiz/",
-   "fonte": "Bichos de Campo",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-10T18:23-03:00",
-   "resumo": "El informe mensual de oferta y demanda mundial de productos agroindustriales publicado este jueves por el USDA trajo noticias bajistas para un maíz (que ya viene castigado hace meses). El organismo redujo la proyección de las exportaciones globales de maíz a 204,7 millones de toneladas, frente a 209,3 millones previstas un mes atrás. Buena parte [&#8230;]",
+   "titulo": "Crop Machinery Costs",
+   "url": "https://farmdocdaily.illinois.edu/2026/12/crop-machinery-costs-2.html",
+   "fonte": "farmdoc daily (Univ. de Illinois)",
+   "regiao": "Internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-11T12:25-03:00",
+   "resumo": "Crop machinery cost is computed by summing economic depreciation, interest, property taxes, insurance, repairs, fuel and lubricants, and custom hire and rental expenses. This article examines crop machinery costs for crop farms using data from 2007 to 2025. Machinery costs per acre were lower for large farms. The average machinery cost per acre for large farms was $178 for corn and $108 for soybeans in 2025.",
    "blocos": [
+    "complexo_soja",
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 5.5,
-   "id": "N22"
-  },
-  {
-   "titulo": "Palomas, cotorras y chicharritas: Crece la preocupación en Chaco ante el avance de plagas que recortan la producción",
-   "url": "https://bichosdecampo.com/palomas-cotorras-y-chicharritas-crece-la-preocupacion-en-chaco-ante-el-avance-de-plagas-que-recortan-produccion/",
-   "fonte": "Bichos de Campo",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-10T16:39-03:00",
-   "resumo": "En un reciente diagnóstico que forma parte del último Panorama Agropecuario Chaqueño elaborado por el Área de Estudios Económicos de la Bolsa de Comercio del Chaco (BCCH), correspondiente a noviembre, se evidenció una problemática con las plagas que afectan a los cultivos. El relevamiento repasa la evolución de los principales cultivos de la provincia y [&#8230;]",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "¿Quién paga más? La Justicia reactiva la venta de los activos de Sancor y la apertura de ofertas podría concretarse a comienzos de 2027",
-   "url": "https://bichosdecampo.com/quien-paga-mas-la-justicia-reactiva-la-venta-de-los-activos-de-sancor-y-la-apertura-de-ofertas-podria-concretarse-a-comienzos-de-2027/",
-   "fonte": "Bichos de Campo",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-10T16:04-03:00",
-   "resumo": "El proceso de venta de los valiosos activos (marcas y plantas) de Sancor Cooperativas Unidas Limitada, luego de su quiebra, volvió a ponerse en marcha luego de que la Cámara de Apelaciones concluyera la revisión de las reglas de la licitación que permanecía suspendida desde julio, hace casi cinco meses. El expediente regresó al Juzgado [&#8230;]",
-   "blocos": [],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Una empresa saudita invertirá 60 millones de dólares en una planta de alfalfa en Córdoba para ampliar sus exportaciones",
-   "url": "https://bichosdecampo.com/una-empresa-saudita-invertira-60-millones-de-dolares-en-una-planta-de-alfalfa-en-cordoba-para-ampliar-sus-exportaciones/",
-   "fonte": "Bichos de Campo",
-   "regiao": "Argentina",
-   "idioma": "es",
-   "publicado_em": "2026-12-10T15:35-03:00",
-   "resumo": "La alfalfa busca ganar espacio dentro del negocio exportador argentino y una nueva inversión industrial apunta a acelerar ese proceso. La empresa Fondomonte anunció un desembolso de aproximadamente US$ 60 millones para construir una planta de procesamiento y exportación en la localidad cordobesa de Tránsito, un proyecto con el que pretende ampliar su capacidad industrial [&#8230;]",
-   "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
@@ -1633,6 +1744,22 @@
    "id": ""
   },
   {
+   "titulo": "Ahead of the Open | Big losses in crude undercut grains",
+   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-big-losses-crude-undercut-grains",
+   "fonte": "Pro Farmer",
+   "regiao": "Internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-11T11:05-03:00",
+   "resumo": "Corn, soybeans and wheat each saw selling pressure early in the overnight session but strength in the latter portion of the session. GENERAL COMMENTS: Corn, soybeans and wheat each saw selling pressure early in the overnight session but strength in the latter portion of the session. Bulls are seeking to hold for-the-move lows in corn and wheat. Outside markets are mixed this morning and are seeing an uptick in volatility. Front-month crude oil futures are trading solidly lower this morning and at fresh lows. The U.S. dollar index is down around 415 points, giving up some of yesterday’s strength. USDA reported daily sales of 351,000 MT of sorghum and 106,000 MT of soybeans for delivery to China during the 2026-27 marketing year. The House is set to vote Friday on a long-delayed farm bill, while the Senate struggles to find a way forward for the legislation with the clock ticking down on a",
+   "blocos": [
+    "cambio_e_energia",
+    "complexo_milho_e_ddgs",
+    "complexo_soja"
+   ],
+   "pontuacao": 5.62,
+   "id": "N9"
+  },
+  {
    "titulo": "First Thing Today | House to vote on farm bill, with Senate path unclear",
    "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-house-vote-farm-bill-senate-scrambles",
    "fonte": "Pro Farmer",
@@ -1644,8 +1771,8 @@
     "complexo_soja",
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 6.73,
-   "id": "N11"
+   "pontuacao": 6.45,
+   "id": "N12"
   },
   {
    "titulo": "Farmers Have Questioned Fertilizer Prices for Years. Now Missouri Is Suing.",
@@ -1673,8 +1800,8 @@
     "complexo_soja",
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 5.37,
-   "id": "N13"
+   "pontuacao": 5.09,
+   "id": "N16"
   },
   {
    "titulo": "Report Reaction | Cotton production surprises to the downside",
@@ -1689,8 +1816,8 @@
     "complexo_milho_e_ddgs",
     "complexo_algodao"
    ],
-   "pontuacao": 4.18,
-   "id": "N16"
+   "pontuacao": 2.9,
+   "id": "N29"
   },
   {
    "titulo": "Report Snapshot | Corn exports slashed 100 million bu.",
@@ -1707,18 +1834,79 @@
    "id": ""
   },
   {
-   "titulo": "Drought conditions improve across winter wheat acres",
-   "url": "https://www.profarmer.com/news/agriculture-news/drought-conditions-improve-across-winter-wheat-acres",
-   "fonte": "Pro Farmer",
+   "titulo": "From the editor: Rice faces growing challenges",
+   "url": "https://www.world-grain.com/articles/23551-from-the-editor-rice-faces-growing-challenges",
+   "fonte": "World Grain",
    "regiao": "Internacional",
    "idioma": "en",
-   "publicado_em": "2026-12-10T11:38-03:00",
-   "resumo": "Winter wheat saw the biggest weekly drop in acres impacted since April 2025 The December 8th drought monitor shows 54.6% of the U.S. is experiencing abnormal dryness or drought, down 3.6% from the previous week, with 34.1% in D1 level drought or higher, down 3.8%.Currently 14% (down 6%) of corn acres are in D1-D4 drought with 21% (down 8%) of soybean acres, and 40% (down 8%) of winter wheat acres also impacted. That’s the largest single weekly drop in impacted wheat acres since April 29, 2025. For livestock, 28% (down 5%) of the U.S.cattle herd is in D1-D4 drought conditions with 26% (down 2%) of dairy cattle also in drought. Drought this week was eased substantially once again, with widespread rains in the central and eastern U.S. Rainfall was especially welcomed in the drought-stricken lower-Mississippi Valley, with total locally exceeding five inches. Precipitation was present, but sp",
+   "publicado_em": "2026-12-11T09:34-03:00",
+   "resumo": "Steps must be taken to maximize production of world’s most consumed food grain",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "CoBank: Biofuel expansion to drive 2027 US corn, oilseed markets",
+   "url": "https://www.world-grain.com/articles/23556-cobank-biofuel-expansion-to-drive-2027-us-corn-oilseed-markets",
+   "fonte": "World Grain",
+   "regiao": "Internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-11T11:42-03:00",
+   "resumo": "Exports face challenges of stronger dollar, increased competition",
    "blocos": [
     "complexo_milho_e_ddgs",
-    "complexo_soja",
-    "complexo_cafe"
+    "cambio_e_energia"
    ],
+   "pontuacao": 4.67,
+   "id": "N25"
+  },
+  {
+   "titulo": "Rebranded wheat organization to stoke US domestic demand",
+   "url": "https://www.world-grain.com/articles/23555-rebranded-wheat-organization-to-stoke-us-domestic-demand",
+   "fonte": "World Grain",
+   "regiao": "Internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-11T11:33-03:00",
+   "resumo": "National Wheat Promotion Board succeeds Wheat Foods Council",
+   "blocos": [
+    "complexo_milho_e_ddgs"
+   ],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "EU27 compound feed output holds steady",
+   "url": "https://www.world-grain.com/articles/23554-eu27-compound-feed-output-holds-steady",
+   "fonte": "World Grain",
+   "regiao": "Internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-11T10:58-03:00",
+   "resumo": "FEFAC sees production at 152 million tonnes in 2026",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "Ocrim completes merger by absorption of SIMA",
+   "url": "https://www.world-grain.com/articles/23553-ocrim-completes-merger-by-absorption-of-sima",
+   "fonte": "World Grain",
+   "regiao": "Internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-11T10:55-03:00",
+   "resumo": "Company has more than 40 years of experience in grain storage",
+   "blocos": [],
+   "pontuacao": 0.0,
+   "id": ""
+  },
+  {
+   "titulo": "US CPI for baked foods climbs in November",
+   "url": "https://www.world-grain.com/articles/23552-us-cpi-for-baked-foods-climbs-in-november",
+   "fonte": "World Grain",
+   "regiao": "Internacional",
+   "idioma": "en",
+   "publicado_em": "2026-12-11T09:42-03:00",
+   "resumo": "All food at home index also increases in month",
+   "blocos": [],
    "pontuacao": 0.0,
    "id": ""
   },
@@ -1744,48 +1932,6 @@
    "resumo": "Iroda Invest complex to feature wheat flour, durum mills",
    "blocos": [
     "complexo_milho_e_ddgs"
-   ],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "CME Group to launch two new fertilizer contracts",
-   "url": "https://www.world-grain.com/articles/23549-cme-group-to-launch-two-new-fertilizer-contracts",
-   "fonte": "World Grain",
-   "regiao": "Internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-10T11:29-03:00",
-   "resumo": "Will manage sulfur, ammonium sulphate price risk in Asia Pacific region",
-   "blocos": [
-    "cambio_e_energia"
-   ],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "Babcock named president, CEO of Canola Council of Canada",
-   "url": "https://www.world-grain.com/articles/23548-babcock-named-president-ceo-of-canola-council-of-canada",
-   "fonte": "World Grain",
-   "regiao": "Internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-10T11:26-03:00",
-   "resumo": "Most recently was with Canadian Cattle Association",
-   "blocos": [
-    "complexo_cafe"
-   ],
-   "pontuacao": 0.0,
-   "id": ""
-  },
-  {
-   "titulo": "United Soybean Board elects chairman",
-   "url": "https://www.world-grain.com/articles/23547-united-soybean-board-elects-chairman",
-   "fonte": "World Grain",
-   "regiao": "Internacional",
-   "idioma": "en",
-   "publicado_em": "2026-12-10T10:15-03:00",
-   "resumo": "Wyss to lead US market development organization’s executive committee",
-   "blocos": [
-    "complexo_soja"
    ],
    "pontuacao": 0.0,
    "id": ""
@@ -1821,13 +1967,13 @@
    "regiao": "China",
    "idioma": "en",
    "publicado_em": "2026-12-11T02:40-03:00",
-   "resumo": "Brazil's grain exporters' association also sees soymeal shipments rising to 1.96 million tonnes in December and a record 25.7 million tonnes for 2026. Brazil's grain exporters' association also sees soymeal shipments rising to 1.96 million tonnes in December and a record 25.7 million tonnes for 2026. The week's most important feed, livestock and aquaculture news, in your inbox every Saturday. Free.",
+   "resumo": "Brazil's grain exporters' association also sees soymeal shipments rising to 1.96 million tonnes in December and a record 25.7 million tonnes for 2026.",
    "blocos": [
     "complexo_milho_e_ddgs",
     "complexo_soja"
    ],
-   "pontuacao": 4.19,
-   "id": "N24"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Indonesia's feed corn price runs 27% above government reference as layer farmers report losses",
@@ -1836,12 +1982,12 @@
    "regiao": "China",
    "idioma": "en",
    "publicado_em": "2026-12-11T02:40-03:00",
-   "resumo": "Central Java subsidises corn for poultry farmers, while the national layer association says feed ingredient costs have pushed egg production costs above selling prices. Central Java subsidises corn for poultry farmers, while the national layer association says feed ingredient costs have pushed egg production costs above selling prices. The week's most important feed, livestock and aquaculture news, in your inbox every Saturday. Free.",
+   "resumo": "Central Java subsidises corn for poultry farmers, while the national layer association says feed ingredient costs have pushed egg production costs above selling prices.",
    "blocos": [
     "complexo_milho_e_ddgs"
    ],
-   "pontuacao": 4.19,
-   "id": "N25"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "China's feed output rises 3.4% to 292 million tonnes in January-October as pig feed hits record",
@@ -1886,12 +2032,12 @@
    "regiao": "China",
    "idioma": "en",
    "publicado_em": "2026-12-11T02:38-03:00",
-   "resumo": "The December WASDE raises beef production estimates and cuts the 2027 steer price, while leaving all-milk price forecasts unchanged. The December WASDE raises beef production estimates and cuts the 2027 steer price, while leaving all-milk price forecasts unchanged. The week's most important feed, livestock and aquaculture news, in your inbox every Saturday. Free.",
+   "resumo": "The December WASDE raises beef production estimates and cuts the 2027 steer price, while leaving all-milk price forecasts unchanged.",
    "blocos": [
     "complexo_cafe"
    ],
-   "pontuacao": 4.19,
-   "id": "N36"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Zoetis declares first quarter 2027 dividend, up 3.8%",
@@ -2046,12 +2192,12 @@
    "regiao": "China",
    "idioma": "en",
    "publicado_em": "2026-12-11T01:25-03:00",
-   "resumo": "India remains Vietnam's largest meat supplier despite fake-beef cases, with import value up 44% to US$771.08 million in January-October. India remains Vietnam's largest meat supplier despite fake-beef cases, with import value up 44% to US$771.08 million in January-October. The week's most important feed, livestock and aquaculture news, in your inbox every Saturday. Free.",
+   "resumo": "India remains Vietnam's largest meat supplier despite fake-beef cases, with import value up 44% to US$771.08 million in January-October.",
    "blocos": [
     "complexo_cafe"
    ],
-   "pontuacao": 3.09,
-   "id": "N37"
+   "pontuacao": 0.0,
+   "id": ""
   },
   {
    "titulo": "Indonesia's Probolinggo clears 1,041 imported Australian dairy cows in quarantine",
@@ -2076,8 +2222,8 @@
    "blocos": [
     "complexo_cafe"
    ],
-   "pontuacao": 6.09,
-   "id": "N34"
+   "pontuacao": 5.81,
+   "id": "N37"
   },
   {
    "titulo": "Hanoi bans livestock farming in 49 wards, offers up to VND10 billion per farm to relocate",
