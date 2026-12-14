@@ -1,12 +1,12 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Segunda-Feira — 14/12/2026**
 
-- **Data e hora da varredura:** 14/12/2026 10:07 BRT
+- **Data e hora da varredura:** 14/12/2026 10:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura 14/12: Focus e PIB no radar, dólar a R$ 5,74 e NDF de 160 dias em R$ 5,93. Commodities mistas com soja em alta e milho sob pressão sazonal.
-- **Atualização do monitor:** cotações conferidas às 10:07; o texto da análise foi escrito às 07:41 (turno Abertura).
-- **Qualidade dos dados:** 28 ok · 0 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-3.1-flash-lite @ Google Gemini ×6)
+- **Atualização do monitor:** cotações conferidas às 10:27; o texto da análise foi escrito às 07:41 (turno Abertura).
+- **Qualidade dos dados:** 27 ok · 0 com alerta · 2 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-3.1-flash-lite @ Google Gemini ×6)
 
 ---
 
@@ -22,7 +22,7 @@ Bom dia. Hoje é 14/12, são 07:41. Iniciamos a semana com o mercado focado no B
 |---|---|---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,7407 | +0,11% | 0,00% | +3,43% | [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes) (11/12) | ok |
 | Dólar Futuro B3 | 5.765,25 pts | -0,43% | 0,00% | +3,88% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (11/12) | ok |
-| Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (14/12) | ok |
+| Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (14/12) | 🕒 desatualizado |
 | Petróleo WTI | US$ 84,21/bbl | +0,75% | 0,00% | +1,74% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO) (08/12) | ok |
 | Petróleo Brent | US$ 101,36/bbl | +6,48% | 0,00% | +2,25% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU) (08/12) | ok |
 | Soja CBOT | US$ 12,7203/bu | +0,20% | 0,00% | +0,87% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (10/12) | ok |
@@ -32,7 +32,7 @@ Bom dia. Hoje é 14/12, são 07:41. Iniciamos a semana com o mercado focado no B
 | Soja Cascavel-PR | R$ 160,00/sc | +1,27% | 0,00% | +1,91% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (11/12) | ok |
 | Soja Uberlândia-MG | R$ 155,00/sc | 0,00% | 0,00% | -1,90% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (14/12) | ok |
 | Soja B3 | US$ 27,87/sc | -0,61% | 0,00% | +0,26% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (11/12) | ok |
-| Soja Rosario (BCR) | ARS 570.000/t | -0,87% | 0,00% | 0,00% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (10/12) | ok |
+| Soja Rosario (BCR) | ARS 570.000/t | 0,00% | 0,00% | 0,00% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (11/12) | ok |
 | Milho CBOT | US$ 4,3174/bu | -1,71% | 0,00% | -1,99% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (10/12) | ok |
 | Milho Campinas-SP | R$ 67,00/sc | 0,00% | 0,00% | -2,19% | [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/) (11/12) | ok |
 | Milho B3 | R$ 68,07/sc | -0,53% | 0,00% | -2,84% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (11/12) | ok |
@@ -70,7 +70,7 @@ Bom dia. Hoje é 14/12, são 07:41. Iniciamos a semana com o mercado focado no B
 **B. Detalhamento com dados e links**
 - **Dólar PTAX (venda) — Banco Central:** R$ 5,7407 em 11/12 (+0,11% no dia; 0,00% na semana; +3,43% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
 - **Dólar Futuro B3 (DOL) — 1º vencimento:** 5.765,25 pts em 11/12 (-0,43% no dia; 0,00% na semana; +3,88% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Taxa Selic meta — Banco Central:** 13,75% a.a. em 14/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
+- 🕒 **Taxa Selic meta — Banco Central:** 13,75% a.a. em 14/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) _(sem cotação nova válida; último valor confiável é de 14/12/2026)_
 - **Petróleo WTI — spot Cushing (EIA):** US$ 84,21/bbl em 08/12 (+0,75% no dia; 0,00% na semana; +1,74% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO)
 - **Petróleo Brent — spot Europa (EIA):** US$ 101,36/bbl em 08/12 (+6,48% no dia; 0,00% na semana; +2,25% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU)
 
@@ -106,7 +106,7 @@ Notícias que embasam a análise:
 - **Soja — Cascavel-PR (mercado físico):** R$ 160,00/sc em 11/12 (+1,27% no dia; 0,00% na semana; +1,91% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Uberlândia-MG (mercado físico):** R$ 155,00/sc em 14/12 (0,00% no dia; 0,00% na semana; -1,90% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 27,87/sc em 11/12 (-0,61% no dia; 0,00% na semana; +0,26% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Soja — Pizarra Rosario (BCR, Argentina):** ARS 570.000/t em 10/12 (-0,87% no dia; 0,00% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
+- **Soja — Pizarra Rosario (BCR, Argentina):** ARS 570.000/t em 11/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
 Notícias que embasam a análise:
 - [USDA: oferta e demanda de farelo de soja (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0813100) — USDA FAS (API) (14/12 07:41)
@@ -282,12 +282,13 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 
 ## 🛡️ Qualidade dos dados e auditoria
 
-- **Indicadores:** 28 ok, 0 com alerta, 1 desatualizados, 0 indisponíveis (de 29).
+- **Indicadores:** 27 ok, 0 com alerta, 2 desatualizados, 0 indisponíveis (de 29).
 - **Texto:** gerado por IA (gemini-3.1-flash-lite @ Google Gemini ×6) e conferido pelo verificador — campos verificados: 143; respostas reprovadas e devolvidas à IA: 0; campos trocados por texto automático: 0.
 - **Notícias:** 37 usadas de 167 coletadas; 12 fontes responderam, 0 falharam.
 
 **Indicadores com ressalva:**
+- 🕒 Taxa Selic meta — Banco Central — desatualizado: sem cotação nova válida; último valor confiável é de 14/12/2026
 - 🕒 Caroço de Algodão — Mato Grosso — desatualizado: último dado é de 04/12/2026 (6 pregões atrás)
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 14/12/2026 10:07 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 14/12/2026 10:27 BRT._
