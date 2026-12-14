@@ -1,11 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Segunda-Feira — 14/12/2026**
 
-- **Data e hora da varredura:** 14/12/2026 13:07 BRT
+- **Data e hora da varredura:** 14/12/2026 13:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura do mercado em 14/12/2026 com foco em câmbio, juros e volatilidade nas commodities.
-- **Atualização do monitor:** cotações conferidas às 13:07; o texto da análise foi escrito às 10:41 (turno Abertura).
+- **Atualização do monitor:** cotações conferidas às 13:27; o texto da análise foi escrito às 10:41 (turno Abertura).
 - **Qualidade dos dados:** 28 ok · 0 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×8)
 
 ---
@@ -30,7 +30,7 @@ Bom dia, 14/12/2026, 10:41. Iniciamos nosso giro de mercado com a mesa de Inteli
 | Óleo de Soja CBOT | 56,52 ¢/lb | -2,80% | 0,00% | -3,30% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (11/12) | ok |
 | Soja Paranaguá-PR | R$ 169,00/sc | 0,00% | 0,00% | +0,60% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (11/12) | ok |
 | Soja Cascavel-PR | R$ 160,00/sc | +1,27% | 0,00% | +1,91% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (11/12) | ok |
-| Soja Uberlândia-MG | R$ 155,00/sc | 0,00% | 0,00% | -1,90% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (14/12) | ok |
+| Soja Uberlândia-MG | R$ 155,50/sc | +0,32% | +0,32% | -1,58% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (14/12) | ok |
 | Soja B3 | US$ 27,87/sc | -0,61% | 0,00% | +0,26% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (11/12) | ok |
 | Soja Rosario (BCR) | ARS 570.000/t | 0,00% | 0,00% | 0,00% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (11/12) | ok |
 | Milho CBOT | US$ 4,2725/bu | -1,04% | 0,00% | -3,01% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (11/12) | ok |
@@ -53,7 +53,7 @@ Bom dia, 14/12/2026, 10:41. Iniciamos nosso giro de mercado com a mesa de Inteli
 **Spreads calculados:**
 
 - Spread Caroço de Algodão BA − MT: **R$ 237,42/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 715,91 (14/12 vs 04/12)
-- Diferencial Soja Paranaguá − Uberlândia: **R$ 14,00/sc** — Soja Paranaguá-PR 169,00 − Soja Uberlândia-MG 155,00 (11/12 vs 14/12)
+- Diferencial Soja Paranaguá − Uberlândia: **R$ 13,50/sc** — Soja Paranaguá-PR 169,00 − Soja Uberlândia-MG 155,50 (11/12 vs 14/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 5,39/sc** — Milho B3 (2º venc.) 73,46 − Milho B3 68,07 (11/12)
 - Diferencial Café Sul de Minas − Manhuaçu: **R$ 113,00/sc** — Café Sul de Minas 1.775,00 − Café Manhuaçu-MG (Matas de Minas) 1.662,00 (11/12 vs 14/12)
 
@@ -104,7 +104,7 @@ Notícias que embasam a análise:
 - **Óleo de Soja CBOT — 1º vencimento:** 56,52 ¢/lb em 11/12 (-2,80% no dia; 0,00% na semana; -3,30% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 169,00/sc em 11/12 (0,00% no dia; 0,00% na semana; +0,60% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) _(confirmado por 2 fontes (diferença 1,45%))_
 - **Soja — Cascavel-PR (mercado físico):** R$ 160,00/sc em 11/12 (+1,27% no dia; 0,00% na semana; +1,91% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
-- **Soja — Uberlândia-MG (mercado físico):** R$ 155,00/sc em 14/12 (0,00% no dia; 0,00% na semana; -1,90% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
+- **Soja — Uberlândia-MG (mercado físico):** R$ 155,50/sc em 14/12 (+0,32% no dia; +0,32% na semana; -1,58% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 27,87/sc em 11/12 (-0,61% no dia; 0,00% na semana; +0,26% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Soja — Pizarra Rosario (BCR, Argentina):** ARS 570.000/t em 11/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
@@ -215,7 +215,7 @@ Notícias que embasam a análise:
 
 | Ativo | Ref. abertura da semana | Atual | Variação (WTD) | Destaque |
 |---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,7407 | R$ 5,7686 | +0,49% | De R$ 5,7407 (11/12) para R$ 5,7686 (+0,49% na semana). |
+| Dólar PTAX (USD/BRL) | R$ 5,7407 | R$ 5,7686 | +0,49% | A variação semanal do Dólar PTAX ficou em 0,00% (R$ 0,0000) desde 11/12. |
 | Petróleo WTI | US$ 84,21/bbl | US$ 84,21/bbl | 0,00% | A variação semanal do Petróleo WTI ficou em 0,00% (US$ 0,00/bbl) desde 08/12. |
 | Soja Paranaguá-PR | R$ 169,00/sc | R$ 169,00/sc | 0,00% | A variação semanal no Porto de Paranaguá foi de 0,00% (R$ 0,00/sc) desde 11/12. |
 | Soja CBOT | US$ 12,6427/bu | US$ 12,6427/bu | 0,00% | A variação semanal na CBOT foi de 0,00% (US$ 0,0000/bu) desde 10/12. |
@@ -231,13 +231,13 @@ Notícias que embasam a análise:
 
 | Ativo | Ref. início do mês | Atual | Variação (MTD) | Leitura |
 |---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,7686 | +3,94% | No mês: de R$ 5,5501 (30/11) para R$ 5,7686 (+3,94%). |
+| Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,7686 | +3,94% | O Dólar PTAX acumula alta de +3,43% (+R$ 0,1906) desde 30/11. |
 | Petróleo WTI | US$ 82,77/bbl | US$ 84,21/bbl | +1,74% | O Petróleo WTI acumula alta de +1,74% (+US$ 1,44/bbl) desde 30/11. |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 169,00/sc | +0,60% | No acumulado do mês, o Porto de Paranaguá registra alta de +0,60% (+R$ 1,00/sc) desde 30/11, cotado a R$ 169,00/sc. |
-| Soja Uberlândia-MG | R$ 158,00/sc | R$ 155,00/sc | -1,90% | Em Uberlândia, o mercado físico acumula variação de -1,90% (−R$ 3,00/sc) desde 30/11, situando-se em R$ 155,00/sc. |
+| Soja Uberlândia-MG | R$ 158,00/sc | R$ 155,50/sc | -1,58% | No mês: de R$ 158,00/sc (30/11) para R$ 155,50/sc (-1,58%). |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 67,00/sc | -2,19% | No acumulado do mês, o milho em Campinas registra baixa de -2,19% (−R$ 1,50/sc) desde 30/11. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.560,00/t | 0,00% | No acumulado do mês, o trigo em Ponta Grossa apresenta variação de 0,00% (R$ 0,00/t) desde 30/11. |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.662,00/sc | +0,18% | No mês: de R$ 1.659,00/sc (30/11) para R$ 1.662,00/sc (+0,18%). |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.662,00/sc | +0,18% | No acumulado do mês, o café em Manhuaçu registra alta de +1,87% (+R$ 31,00/sc), sustentado pelo patamar atual de R$ 1.690,00/sc. |
 | Boi gordo SP | R$ 400,00/@ | R$ 395,00/@ | -1,25% | O boi gordo acumula queda de -1,25% (−R$ 5,00/@) desde o final de novembro, cotado a R$ 395,00/@ em São Paulo. |
 
 _Série diária dos últimos 21 pregões no painel (gráfico mensal). Pregões sem cotação ficam em branco — nada é interpolado._
@@ -290,4 +290,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - 🕒 Caroço de Algodão — Mato Grosso — desatualizado: último dado é de 04/12/2026 (6 pregões atrás)
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 14/12/2026 13:07 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 14/12/2026 13:27 BRT._
