@@ -1,10 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Terça-Feira — 15/12/2026**
 
-- **Data e hora da varredura:** 15/12/2026 07:41 BRT
+- **Data e hora da varredura:** 15/12/2026 10:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura 15/12: Dólar PTAX a R$ 5,7686 pressiona custos, enquanto Chicago opera em baixa e mercado físico brasileiro mantém estabilidade em grãos e boi.
+- **Atualização do monitor:** cotações conferidas às 10:27; o texto da análise foi escrito às 07:41 (turno Abertura).
 - **Qualidade dos dados:** 27 ok · 1 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×10)
 
 ---
@@ -31,7 +32,7 @@ Bom dia. Hoje é 15/12, são 07:41. Iniciamos a abertura da mesa de inteligênci
 | Soja Cascavel-PR | R$ 159,00/sc | -0,62% | -0,62% | +1,27% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (14/12) | ok |
 | Soja Uberlândia-MG | R$ 155,50/sc | 0,00% | +0,32% | -1,58% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (15/12) | ok |
 | Soja B3 | US$ 27,65/sc | -0,81% | -0,81% | -0,56% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (14/12) | ok |
-| Soja Rosario (BCR) | ARS 570.000/t | 0,00% | 0,00% | 0,00% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (11/12) | ok |
+| Soja Rosario (BCR) | ARS 565.000/t | -0,88% | -0,88% | -0,88% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (14/12) | ok |
 | Milho CBOT | US$ 4,2524/bu | -0,47% | -0,47% | -3,47% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (14/12) | ok |
 | Milho Campinas-SP | R$ 67,00/sc | 0,00% | 0,00% | -2,19% | [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/) (14/12) | ok |
 | Milho B3 | R$ 68,01/sc | -0,09% | -0,09% | -2,93% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (14/12) | ok |
@@ -105,7 +106,7 @@ Notícias que embasam a análise:
 - **Soja — Cascavel-PR (mercado físico):** R$ 159,00/sc em 14/12 (-0,62% no dia; -0,62% na semana; +1,27% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Uberlândia-MG (mercado físico):** R$ 155,50/sc em 15/12 (0,00% no dia; +0,32% na semana; -1,58% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 27,65/sc em 14/12 (-0,81% no dia; -0,81% na semana; -0,56% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Soja — Pizarra Rosario (BCR, Argentina):** ARS 570.000/t em 11/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
+- **Soja — Pizarra Rosario (BCR, Argentina):** ARS 565.000/t em 14/12 (-0,88% no dia; -0,88% na semana; -0,88% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
 Notícias que embasam a análise:
 - [USDA: oferta e demanda de farelo de soja (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0813100) — USDA FAS (API) (15/12 07:41)
@@ -292,4 +293,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - 🕒 Caroço de Algodão — Mato Grosso — desatualizado: último dado é de 04/12/2026 (7 pregões atrás)
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 15/12/2026 07:41 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 15/12/2026 10:27 BRT._
