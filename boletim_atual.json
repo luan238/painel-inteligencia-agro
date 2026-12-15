@@ -2,7 +2,7 @@
   "metadata": {
     "target_regions": "Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3",
     "scope": "Abertura 15/12: Dólar PTAX a R$ 5,7686 e Selic em 13,75% ditam o ritmo. Soja em Paranaguá sobe 0,59% enquanto Chicago recua 0,81%. Atenção ao NDF de R$ 5,96.",
-    "timestamp": "15/12/2026 10:41 BRT — Abertura de Terça-Feira",
+    "timestamp": "15/12/2026 12:07 BRT — cotações atualizadas pelo monitor · análise do Abertura das 10:41",
     "analyst": "Analista Sênior e Estrategista de Derivativos - Germinare Agro"
   },
   "executive_summary": {
@@ -27,10 +27,10 @@
       "oleo_soja_cbot": "55,49 ¢/lb [Dic-26] (-1,82% no dia · -1,82% na semana) — BCR – Bolsa de Comercio de Rosario, 14/12",
       "soja_paranagua": "⚠️ R$ 170,00/sc (+0,59% no dia · +0,59% na semana) — Canal Rural, 14/12 · fontes divergem 2,26%: Canal Rural 170,00; CEPEA / ESALQ 166,25",
       "soja_parana": "R$ 159,00/sc (-0,62% no dia · -0,62% na semana) — Canal Rural, 14/12",
-      "soja_uberlandia": "R$ 155,50/sc [Soja em Grão Sc 60Kg] (0,00% no dia · +0,32% na semana) — Agrolink, 15/12",
+      "soja_uberlandia": "R$ 155,00/sc [Soja em Grão Sc 60Kg] (-0,32% no dia · 0,00% na semana) — Agrolink, 15/12",
       "soja_b3": "US$ 27,65/sc (-0,81% no dia · -0,81% na semana) — B3 Agro, 14/12",
       "soja_rosario": "ARS 565.000/t [Soja] (-0,88% no dia · -0,88% na semana) — BCR – Bolsa de Comercio de Rosario, 14/12",
-      "spread_soja_porto_uberlandia": "⚠️ R$ 14,50/sc — Soja Paranaguá-PR 170,00 − Soja Uberlândia-MG 155,50 (14/12 vs 15/12)"
+      "spread_soja_porto_uberlandia": "⚠️ R$ 15,00/sc — Soja Paranaguá-PR 170,00 − Soja Uberlândia-MG 155,00 (14/12 vs 15/12)"
     },
     "complexo_milho_e_ddgs": {
       "milho_cbot": "US$ 4,2524/bu [Dic-26] (-0,47% no dia · -0,47% na semana) — BCR – Bolsa de Comercio de Rosario, 14/12",
@@ -833,9 +833,9 @@
         "unit": "R$/sc",
         "month_open_value": 158.0,
         "mid_month_10_oct": 158.0,
-        "current_value": 155.5,
-        "mtd_change_pct": -1.58,
-        "monthly_narrative": "Queda de 1,58% no mês, refletindo ajustes locais de oferta e demanda.",
+        "current_value": 155.0,
+        "mtd_change_pct": -1.9,
+        "monthly_narrative": "No mês: de R$ 158,00/sc (30/11) para R$ 155,00/sc (-1,90%).",
         "daily_history": [
           null,
           null,
@@ -857,7 +857,7 @@
           155.0,
           155.0,
           155.5,
-          155.5
+          155.0
         ]
       },
       {
@@ -1097,12 +1097,12 @@
     "saca_usd": 27.65
   },
   "data_quality": {
-    "gerado_em": "2026-12-15T10:41-03:00",
+    "gerado_em": "2026-12-15T12:07-03:00",
     "turno": "abertura",
     "versao_agente": "1.0.0",
-    "modo_atualizacao": "completo",
+    "modo_atualizacao": "cotacoes",
     "analise_gerada_em": "2026-12-15T10:41-03:00",
-    "cotacoes_atualizadas_em": "2026-12-15T10:41-03:00",
+    "cotacoes_atualizadas_em": "2026-12-15T12:07-03:00",
     "indicadores": {
       "total": 29,
       "ok": 27,
@@ -1334,7 +1334,7 @@
         "nome_curto": "Soja Uberlândia-MG",
         "bloco": "complexo_soja",
         "status": "ok",
-        "valor": "R$ 155,50/sc",
+        "valor": "R$ 155,00/sc",
         "data": "2026-12-15",
         "fonte": "Agrolink",
         "url": "https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes",
@@ -1343,7 +1343,7 @@
           {
             "fonte": "Agrolink",
             "status": "ok",
-            "mensagem": "1 valor(es); último 155.5 em 15/12/2026 · tabela '' · linha 'Soja em Grão Sc 60Kg' · coluna 'Preço (R$)'"
+            "mensagem": "1 valor(es); último 155.0 em 15/12/2026 · tabela '' · linha 'Soja em Grão Sc 60Kg' · coluna 'Preço (R$)'"
           }
         ]
       },
@@ -1771,7 +1771,7 @@
   "trusted_sources": {
     "repo": "luan238/painel-inteligencia-agro",
     "arquivo": "config/fontes.yaml",
-    "gerado_em": "2026-12-15T10:41-03:00",
+    "gerado_em": "2026-12-15T12:07-03:00",
     "regioes": [
       {
         "regiao": "Brasil",
