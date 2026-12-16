@@ -1,10 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Quarta-Feira — 16/12/2026**
 
-- **Data e hora da varredura:** 16/12/2026 10:41 BRT
+- **Data e hora da varredura:** 16/12/2026 12:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura 16/12: Dólar PTAX a R$ 5,7868, complexo soja pressionado pela CBOT e trigo em alta no físico. Atenção à paridade de exportação e margens de hedge.
+- **Atualização do monitor:** cotações conferidas às 12:27; o texto da análise foi escrito às 10:41 (turno Abertura).
 - **Qualidade dos dados:** 27 ok · 1 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×10)
 
 ---
@@ -29,7 +30,7 @@ Bom dia. Hoje é 16/12, 10:41. Iniciamos a cobertura de mercado da Germinare Agr
 | Óleo de Soja CBOT | 54,37 ¢/lb | -2,02% | -3,80% | -6,98% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (15/12) | ok |
 | Soja Paranaguá-PR | R$ 169,00/sc | -0,59% | 0,00% | +0,60% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (15/12) | ⚠️ alerta |
 | Soja Cascavel-PR | R$ 158,00/sc | -0,63% | -1,25% | +0,64% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (15/12) | ok |
-| Soja Uberlândia-MG | R$ 155,00/sc | 0,00% | 0,00% | -1,90% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (16/12) | ok |
+| Soja Uberlândia-MG | R$ 152,00/sc | -1,94% | -1,94% | -3,80% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (16/12) | ok |
 | Soja B3 | US$ 27,35/sc | -1,08% | -1,88% | -1,63% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (15/12) | ok |
 | Soja Rosario (BCR) | ARS 560.000/t | -0,88% | -1,75% | -1,75% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (15/12) | ok |
 | Milho CBOT | US$ 4,4376/bu | +4,35% | +3,86% | +0,74% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (15/12) | ok |
@@ -52,7 +53,7 @@ Bom dia. Hoje é 16/12, 10:41. Iniciamos a cobertura de mercado da Germinare Agr
 **Spreads calculados:**
 
 - Spread Caroço de Algodão BA − MT: **R$ 237,42/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 715,91 (16/12 vs 04/12)
-- Diferencial Soja Paranaguá − Uberlândia: **R$ 14,00/sc** — Soja Paranaguá-PR 169,00 − Soja Uberlândia-MG 155,00 (15/12 vs 16/12)
+- Diferencial Soja Paranaguá − Uberlândia: **R$ 17,00/sc** — Soja Paranaguá-PR 169,00 − Soja Uberlândia-MG 152,00 (15/12 vs 16/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,70/sc** — Milho B3 (2º venc.) 72,27 − Milho B3 67,57 (15/12)
 - Diferencial Café Sul de Minas − Manhuaçu: **R$ 120,00/sc** — Café Sul de Minas 1.775,00 − Café Manhuaçu-MG (Matas de Minas) 1.655,00 (15/12 vs 16/12)
 
@@ -103,7 +104,7 @@ Notícias que embasam a análise:
 - **Óleo de Soja CBOT — 1º vencimento:** 54,37 ¢/lb em 15/12 (-2,02% no dia; -3,80% na semana; -6,98% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - ⚠️ **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 169,00/sc em 15/12 (-0,59% no dia; 0,00% na semana; +0,60% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) _(fontes divergem 1,86%: Canal Rural 169,00; CEPEA / ESALQ 165,91)_
 - **Soja — Cascavel-PR (mercado físico):** R$ 158,00/sc em 15/12 (-0,63% no dia; -1,25% na semana; +0,64% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
-- **Soja — Uberlândia-MG (mercado físico):** R$ 155,00/sc em 16/12 (0,00% no dia; 0,00% na semana; -1,90% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
+- **Soja — Uberlândia-MG (mercado físico):** R$ 152,00/sc em 16/12 (-1,94% no dia; -1,94% na semana; -3,80% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 27,35/sc em 15/12 (-1,08% no dia; -1,88% na semana; -1,63% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Soja — Pizarra Rosario (BCR, Argentina):** ARS 560.000/t em 15/12 (-0,88% no dia; -1,75% na semana; -1,75% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
@@ -238,7 +239,7 @@ Notícias que embasam a análise:
 | Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,7868 | +4,26% | O Dólar PTAX acumula alta de +4,26% (+R$ 0,2367) desde 30/11, refletindo a pressão do cenário internacional e o patamar restritivo de juros. |
 | Petróleo WTI | US$ 82,77/bbl | US$ 84,21/bbl | +1,74% | O Petróleo WTI acumula alta de +1,74% (+US$ 1,44/bbl) desde 30/11, sustentado pelas dinâmicas de oferta e demanda global. |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 169,00/sc | +0,60% | Alta de 0,60% sustentada pela valorização cambial acumulada de 4,26%. |
-| Soja Uberlândia-MG | R$ 158,00/sc | R$ 155,00/sc | -1,90% | Queda de 1,90% refletindo o ajuste de prêmios e pressão sazonal. |
+| Soja Uberlândia-MG | R$ 158,00/sc | R$ 152,00/sc | -3,80% | No mês: de R$ 158,00/sc (30/11) para R$ 152,00/sc (-3,80%). |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 67,00/sc | -2,19% | O mercado acumula queda de 2,19% no mês, refletindo a pressão vendedora. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.600,00/t | +2,56% | O trigo apresenta alta acumulada de 2,56% no mês, impulsionado pelas restrições de oferta. |
 | Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.655,00/sc | -0,24% | Queda acumulada de 0,24% no mês. |
@@ -295,4 +296,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - 🕒 Caroço de Algodão — Mato Grosso — desatualizado: último dado é de 04/12/2026 (8 pregões atrás)
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 16/12/2026 10:41 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 16/12/2026 12:27 BRT._
