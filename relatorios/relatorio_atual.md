@@ -1,10 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
-**Fechamento de Quarta-Feira — 16/12/2026**
+**Fechamento de Quinta-Feira — 17/12/2026**
 
-- **Data e hora da varredura:** 16/12/2026 19:43 BRT
+- **Data e hora da varredura:** 17/12/2026 09:53 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Fechamento 16/12: Dólar PTAX a R$ 5,7691 com viés neutro. Soja oscila, milho e trigo recuam. Algodão firme e pecuária em ajuste de preços.
+- **Atualização do monitor:** cotações conferidas às 09:53; o texto da análise foi escrito às 19:43 (turno Fechamento).
 - **Qualidade dos dados:** 27 ok · 1 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-3.1-flash-lite @ Google Gemini ×11)
 
 ---
@@ -21,7 +22,7 @@ Boa noite. Hoje é 16/12, 19:43. Iniciamos o fechamento de mercado da Germinare 
 |---|---|---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,7691 | -0,31% | +0,49% | +3,95% | [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes) (16/12) | ok |
 | Dólar Futuro B3 | 5.782,14 pts | -0,31% | +0,29% | +4,18% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (16/12) | ok |
-| Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (16/12) | ok |
+| Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (17/12) | ok |
 | Petróleo WTI | US$ 77,73/bbl | -1,84% | -1,61% | -6,09% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO) (15/12) | ok |
 | Petróleo Brent | US$ 83,33/bbl | -1,13% | -1,23% | -15,94% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU) (15/12) | ok |
 | Soja CBOT | US$ 12,4203/bu | +0,12% | -1,76% | -1,51% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (16/12) | ok |
@@ -29,7 +30,7 @@ Boa noite. Hoje é 16/12, 19:43. Iniciamos o fechamento de mercado da Germinare 
 | Óleo de Soja CBOT | 55,98 ¢/lb | +2,96% | -0,96% | -4,23% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (16/12) | ok |
 | Soja Paranaguá-PR | R$ 166,00/sc | -1,78% | -1,78% | -1,19% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (16/12) | ok |
 | Soja Cascavel-PR | R$ 155,00/sc | -1,90% | -3,12% | -1,27% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (16/12) | ok |
-| Soja Uberlândia-MG | R$ 152,00/sc | -1,94% | -1,94% | -3,80% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (16/12) | ok |
+| Soja Uberlândia-MG | R$ 152,00/sc | 0,00% | -1,94% | -3,80% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (17/12) | ok |
 | Soja B3 | US$ 27,38/sc | +0,12% | -1,76% | -1,51% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (16/12) | ok |
 | Soja Rosario (BCR) | ARS 560.000/t | -0,88% | -1,75% | -1,75% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (15/12) | ok |
 | Milho CBOT | US$ 4,3776/bu | -1,35% | +2,46% | -0,62% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (16/12) | ok |
@@ -41,20 +42,20 @@ Boa noite. Hoje é 16/12, 19:43. Iniciamos o fechamento de mercado da Germinare 
 | Trigo Porto Alegre-RS | R$ 1.480,00/t | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/) (16/12) | ok |
 | Algodão pluma MT | 434,00 ¢R$/lb | 0,00% | +0,70% | +6,63% | [Canal Rural](https://www.canalrural.com.br/cotacoes/algodao/) (16/12) | ok |
 | Caroço de Algodão MT | R$ 715,91/t | +0,15% | 0,00% | +0,15% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (04/12) | 🕒 desatualizado |
-| Caroço de Algodão BA | R$ 953,33/t | 0,00% | 0,00% | -0,35% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (16/12) | ok |
+| Caroço de Algodão BA | R$ 953,33/t | 0,00% | 0,00% | -0,35% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (17/12) | ok |
 | Café Arábica B3 | US$ 331,55/sc | +0,59% | +0,36% | +1,50% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (16/12) | ok |
 | Café Conilon B3 | R$ 816,18/sc | -0,84% | -1,86% | -7,17% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (16/12) | ok |
 | Café Sul de Minas | R$ 1.795,00/sc | +1,13% | +1,13% | -0,83% | [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/) (16/12) | ok |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.690,00/sc | +2,11% | 0,00% | +1,87% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (16/12) | ok |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.690,00/sc | 0,00% | 0,00% | +1,87% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (17/12) | ok |
 | Boi gordo SP | R$ 393,00/@ | -0,51% | -0,51% | -1,75% | [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/) (16/12) | ok |
 | Boi Gordo B3 | R$ 393,50/@ | +0,50% | +0,49% | -0,82% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (16/12) | ok |
 
 **Spreads calculados:**
 
-- Spread Caroço de Algodão BA − MT: **R$ 237,42/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 715,91 (16/12 vs 04/12)
-- Diferencial Soja Paranaguá − Uberlândia: **R$ 14,00/sc** — Soja Paranaguá-PR 166,00 − Soja Uberlândia-MG 152,00 (16/12)
+- Spread Caroço de Algodão BA − MT: **R$ 237,42/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 715,91 (17/12 vs 04/12)
+- Diferencial Soja Paranaguá − Uberlândia: **R$ 14,00/sc** — Soja Paranaguá-PR 166,00 − Soja Uberlândia-MG 152,00 (16/12 vs 17/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,19/sc** — Milho B3 (2º venc.) 71,38 − Milho B3 67,19 (16/12)
-- Diferencial Café Sul de Minas − Manhuaçu: **R$ 105,00/sc** — Café Sul de Minas 1.795,00 − Café Manhuaçu-MG (Matas de Minas) 1.690,00 (16/12)
+- Diferencial Café Sul de Minas − Manhuaçu: **R$ 105,00/sc** — Café Sul de Minas 1.795,00 − Café Manhuaçu-MG (Matas de Minas) 1.690,00 (16/12 vs 17/12)
 
 ---
 
@@ -69,7 +70,7 @@ Boa noite. Hoje é 16/12, 19:43. Iniciamos o fechamento de mercado da Germinare 
 **B. Detalhamento com dados e links**
 - **Dólar PTAX (venda) — Banco Central:** R$ 5,7691 em 16/12 (-0,31% no dia; +0,49% na semana; +3,95% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
 - **Dólar Futuro B3 (DOL) — 1º vencimento:** 5.782,14 pts em 16/12 (-0,31% no dia; +0,29% na semana; +4,18% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Taxa Selic meta — Banco Central:** 13,75% a.a. em 16/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
+- **Taxa Selic meta — Banco Central:** 13,75% a.a. em 17/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
 - **Petróleo WTI — spot Cushing (EIA):** US$ 77,73/bbl em 15/12 (-1,84% no dia; -1,61% na semana; -6,09% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO)
 - **Petróleo Brent — spot Europa (EIA):** US$ 83,33/bbl em 15/12 (-1,13% no dia; -1,23% na semana; -15,94% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU)
 
@@ -103,7 +104,7 @@ Notícias que embasam a análise:
 - **Óleo de Soja CBOT — 1º vencimento:** 55,98 ¢/lb em 16/12 (+2,96% no dia; -0,96% na semana; -4,23% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 166,00/sc em 16/12 (-1,78% no dia; -1,78% na semana; -1,19% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) _(confirmado por 2 fontes (diferença 0,27%))_
 - **Soja — Cascavel-PR (mercado físico):** R$ 155,00/sc em 16/12 (-1,90% no dia; -3,12% na semana; -1,27% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
-- **Soja — Uberlândia-MG (mercado físico):** R$ 152,00/sc em 16/12 (-1,94% no dia; -1,94% na semana; -3,80% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
+- **Soja — Uberlândia-MG (mercado físico):** R$ 152,00/sc em 17/12 (0,00% no dia; -1,94% na semana; -3,80% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
 - **Soja B3 (SJC) — 1º vencimento:** US$ 27,38/sc em 16/12 (+0,12% no dia; -1,76% na semana; -1,51% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Soja — Pizarra Rosario (BCR, Argentina):** ARS 560.000/t em 15/12 (-0,88% no dia; -1,75% na semana; -1,75% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
@@ -166,8 +167,8 @@ Notícias que embasam a análise:
 
 **B. Detalhamento com dados e links**
 - **Algodão em pluma — Rondonópolis-MT:** 434,00 ¢R$/lb em 16/12 (0,00% no dia; +0,70% na semana; +6,63% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/algodao/)
-- 🕒 **Caroço de Algodão — Mato Grosso:** R$ 715,91/t em 04/12 (+0,15% no dia; 0,00% na semana; +0,15% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) _(último dado é de 04/12/2026 (8 pregões atrás))_
-- **Caroço de Algodão — Oeste da Bahia:** R$ 953,33/t em 16/12 (0,00% no dia; 0,00% na semana; -0,35% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton)
+- 🕒 **Caroço de Algodão — Mato Grosso:** R$ 715,91/t em 04/12 (+0,15% no dia; 0,00% na semana; +0,15% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) _(último dado é de 04/12/2026 (9 pregões atrás))_
+- **Caroço de Algodão — Oeste da Bahia:** R$ 953,33/t em 17/12 (0,00% no dia; 0,00% na semana; -0,35% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton)
 
 Notícias que embasam a análise:
 - [Produção de algodão em caroço deve cair 1,48% em 2026/27](https://www.agrolink.com.br/noticias/producao-de-algodao-em-caroco-deve-cair-1-48--em-2026-27_522492.html) — Agrolink (16/12 17:28)
@@ -190,7 +191,7 @@ Notícias que embasam a análise:
 - **Café Arábica B3 (ICF) — 1º vencimento:** US$ 331,55/sc em 16/12 (+0,59% no dia; +0,36% na semana; +1,50% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Café Conilon B3 (CNL) — 1º vencimento:** R$ 816,18/sc em 16/12 (-0,84% no dia; -1,86% na semana; -7,17% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Café arábica — Sul de Minas-MG:** R$ 1.795,00/sc em 16/12 (+1,13% no dia; +1,13% na semana; -0,83% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/)
-- **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.690,00/sc em 16/12 (+2,11% no dia; 0,00% na semana; +1,87% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
+- **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.690,00/sc em 17/12 (0,00% no dia; 0,00% na semana; +1,87% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
 - **Boi gordo — São Paulo-SP:** R$ 393,00/@ em 16/12 (-0,51% no dia; -0,51% na semana; -1,75% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/) _(confirmado por 2 fontes (diferença 0,33%))_
 - **Boi Gordo B3 (BGI) — 1º vencimento:** R$ 393,50/@ em 16/12 (+0,50% no dia; +0,49% na semana; -0,82% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 
@@ -214,7 +215,7 @@ Notícias que embasam a análise:
 
 ---
 
-## 📅 4. Evolução Semanal — Semana corrente (WTD — domingo 13/12 a quarta-feira 16/12)
+## 📅 4. Evolução Semanal — Semana corrente (WTD — domingo 13/12 a quinta-feira 17/12)
 
 | Ativo | Ref. abertura da semana | Atual | Variação (WTD) | Destaque |
 |---|---|---|---|---|
@@ -230,17 +231,17 @@ Notícias que embasam a análise:
 
 ---
 
-## 🗓️ 5. Evolução Mensal Acumulada (MTD) — 01/12/2026 até 16/12/2026
+## 🗓️ 5. Evolução Mensal Acumulada (MTD) — 01/12/2026 até 17/12/2026
 
 | Ativo | Ref. início do mês | Atual | Variação (MTD) | Leitura |
 |---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,7691 | +3,95% | O Dólar PTAX acumula alta de +3,95% desde 30/11. |
 | Petróleo WTI | US$ 82,77/bbl | US$ 77,73/bbl | -6,09% | O Petróleo WTI registra variação de -6,09% no acumulado do mês desde 30/11. |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 166,00/sc | -1,19% | No acumulado do mês desde 30/11, a soja em Paranaguá apresenta baixa de -1,19% (−R$ 2,00/sc). |
-| Soja Uberlândia-MG | R$ 158,00/sc | R$ 152,00/sc | -3,80% | Em Uberlândia, os preços acumulam queda de -3,80% (−R$ 6,00/sc) desde 30/11. |
+| Soja Uberlândia-MG | R$ 158,00/sc | R$ 152,00/sc | -3,80% | No mês: de R$ 158,00/sc (30/11) para R$ 152,00/sc (-3,80%). |
 | Milho Campinas-SP | R$ 68,50/sc | R$ 67,00/sc | -2,19% | No acumulado do mês, o milho em Campinas-SP registra queda de -2,19% (−R$ 1,50/sc) desde 30/11. |
 | Trigo Ponta Grossa-PR | R$ 1.560,00/t | R$ 1.600,00/t | +2,56% | O trigo em Ponta Grossa-PR acumula alta de +2,56% (+R$ 40,00/t) desde 30/11. |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.690,00/sc | +1,87% | Alta de 1,87% no mês, mantendo resiliência frente a outros indicadores. |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.659,00/sc | R$ 1.690,00/sc | +1,87% | No mês: de R$ 1.659,00/sc (30/11) para R$ 1.690,00/sc (+1,87%). |
 | Boi gordo SP | R$ 400,00/@ | R$ 393,00/@ | -1,75% | Queda de 1,75% no acumulado de dezembro, refletindo o ajuste de preços no período. |
 
 _Série diária dos últimos 21 pregões no painel (gráfico mensal). Pregões sem cotação ficam em branco — nada é interpolado._
@@ -253,14 +254,14 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 
 | Ativo | Base atual | Alvo curto prazo / auditoria | Cenário base (mês) | Altista / Baixista | Gatilho |
 |---|---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,7691 (Banco Central do Brasil, 16/12) · Track record: 10/15 bandas acertadas (66,7%) | R$ 5,5973 – R$ 5,9462 até 23/12 (banda ±1,0σ) · Última aferição (16/12): 5,7691 ✅ dentro da banda 5,5082–5,8681 | R$ 5,7691 (30/12) | 📈 R$ 5,9940 (+1,0σ) / 📉 R$ 5,5527 (−1,0σ) | Mudanças abruptas no fluxo cambial externo ou revisões na política fiscal doméstica. · Método: banda de volatilidade (σ diário 1,35%, 60 pregões no histórico). |
-| Petróleo WTI | US$ 77,73/bbl (FRED (Fed de St. Louis), 15/12) · Track record: 1/2 bandas acertadas (50,0%) | US$ 72,85/bbl – US$ 82,94/bbl até 23/12 (banda ±1,0σ) · Última aferição (09/12): 83,93 ✅ dentro da banda 83,16–98,35 | US$ 77,73/bbl (30/12) | 📈 US$ 84,16/bbl (+1,0σ) / 📉 US$ 71,79/bbl (−1,0σ) | Escalada geopolítica severa no Oriente Médio ou revisões drásticas nos dados de oferta e demanda global da EIA. · Método: banda de volatilidade (σ diário 2,65%, 78 pregões no histórico). |
-| Soja Paranaguá-PR | R$ 166,00/sc (Canal Rural, 16/12) · Track record: 6/9 bandas acertadas (66,7%) | R$ 162,99/sc – R$ 169,06/sc até 23/12 (banda ±1,0σ) · Última aferição (15/12): 169,00 ✅ dentro da banda 164,24–169,80 | R$ 166,00/sc (30/12) | 📈 R$ 169,88/sc (+1,0σ) / 📉 R$ 162,21/sc (−1,0σ) | Uma reversão para alta sustentada depende de uma quebra de safra confirmada por dados oficiais e de uma retomada consistente da demanda externa nos portos. · Método: banda de volatilidade (σ diário 0,82%, 19 pregões no histórico). |
-| Milho Campinas-SP | R$ 67,00/sc (Canal Rural, 16/12) · Track record: 5/9 bandas acertadas (55,6%) | R$ 65,92/sc – R$ 67,37/sc até 23/12 (banda ±1,0σ, viés de baixa) · Última aferição (15/12): 67,00 ✅ dentro da banda 66,13–67,88 | R$ 66,54/sc (30/12) | 📈 R$ 67,46/sc (+1,0σ) / 📉 R$ 65,63/sc (−1,0σ) | Alterações significativas na demanda interna por parte das indústrias de proteína animal ou revisões abruptas nas estimativas de safra. · Método: banda de volatilidade (σ diário 0,49%, 18 pregões no histórico). |
-| Trigo Ponta Grossa-PR | R$ 1.600,00/t (Canal Rural, 16/12) · Track record: 3/4 bandas acertadas (75,0%) | R$ 1.577,83/t – R$ 1.622,48/t até 23/12 (banda ±1,0σ) · Última aferição (15/12): 1.600,00 ❌ fora da banda 1.550,32–1.563,24 | R$ 1.600,00/t (30/12) | 📈 R$ 1.628,49/t (+1,0σ) / 📉 R$ 1.572,01/t (−1,0σ) | Oscilações acentuadas no câmbio ou mudanças na dinâmica de importação e oferta regional do cereal. · Método: banda de volatilidade (σ diário 0,62%, 18 pregões no histórico). |
-| Algodão pluma MT | 434,00 ¢R$/lb (Canal Rural, 16/12) · Track record: 4/4 bandas acertadas (100,0%) | 428,85 ¢R$/lb – 449,83 ¢R$/lb até 23/12 (banda ±1,0σ, viés de alta) · Última aferição (15/12): 434,00 ✅ dentro da banda 421,09–445,24 | 440,61 ¢R$/lb (30/12) | 📈 454,12 ¢R$/lb (+1,0σ) / 📉 427,49 ¢R$/lb (−1,0σ) | Mudança brusca na paridade de exportação ou reversão do cenário climático para a safra 2026/27. · Método: banda de volatilidade (σ diário 1,07%, 18 pregões no histórico). |
-| Café Sul de Minas | R$ 1.795,00/sc (Canal Rural, 16/12) · Track record: 9/9 bandas acertadas (100,0%) | R$ 1.751,31/sc – R$ 1.839,78/sc até 23/12 (banda ±1,0σ) · Última aferição (15/12): 1.775,00 ✅ dentro da banda 1.714,98–1.816,48 | R$ 1.795,00/sc (30/12) | 📈 R$ 1.851,83/sc (+1,0σ) / 📉 R$ 1.739,92/sc (−1,0σ) | Mudança climática severa nas regiões produtoras brasileiras que altere a projeção de safra. · Método: banda de volatilidade (σ diário 1,10%, 19 pregões no histórico). |
-| Boi gordo SP | R$ 393,00/@ (Canal Rural, 16/12) · Track record: 2/9 bandas acertadas (22,2%) | R$ 388,97/@ – R$ 397,08/@ até 23/12 (banda ±1,0σ) · Última aferição (15/12): 395,00 ❌ fora da banda 396,77–403,26 | R$ 393,00/@ (30/12) | 📈 R$ 398,16/@ (+1,0σ) / 📉 R$ 387,90/@ (−1,0σ) | Alteração brusca na demanda chinesa ou na cota de exportação de carne bovina. · Método: banda de volatilidade (σ diário 0,46%, 18 pregões no histórico). |
+| Dólar PTAX (USD/BRL) | R$ 5,7691 (Banco Central do Brasil, 16/12) · Track record: 10/15 bandas acertadas (66,7%) | R$ 5,5812 – R$ 5,9633 até 28/12 (banda ±1,0σ) · Última aferição (16/12): 5,7691 ✅ dentro da banda 5,5082–5,8681 | R$ 5,7691 (30/12) | 📈 R$ 5,9940 (+1,0σ) / 📉 R$ 5,5527 (−1,0σ) | Mudanças abruptas no fluxo cambial externo ou revisões na política fiscal doméstica. · Método: banda de volatilidade (σ diário 1,35%, 60 pregões no histórico). |
+| Petróleo WTI | US$ 77,73/bbl (FRED (Fed de St. Louis), 15/12) · Track record: 1/2 bandas acertadas (50,0%) | US$ 72,47/bbl – US$ 83,37/bbl até 28/12 (banda ±1,0σ) · Última aferição (09/12): 83,93 ✅ dentro da banda 83,16–98,35 | US$ 77,73/bbl (30/12) | 📈 US$ 84,16/bbl (+1,0σ) / 📉 US$ 71,79/bbl (−1,0σ) | Escalada geopolítica severa no Oriente Médio ou revisões drásticas nos dados de oferta e demanda global da EIA. · Método: banda de volatilidade (σ diário 2,65%, 78 pregões no histórico). |
+| Soja Paranaguá-PR | R$ 166,00/sc (Canal Rural, 16/12) · Track record: 6/9 bandas acertadas (66,7%) | R$ 162,71/sc – R$ 169,36/sc até 28/12 (banda ±1,0σ) · Última aferição (15/12): 169,00 ✅ dentro da banda 164,24–169,80 | R$ 166,00/sc (30/12) | 📈 R$ 169,88/sc (+1,0σ) / 📉 R$ 162,21/sc (−1,0σ) | Uma reversão para alta sustentada depende de uma quebra de safra confirmada por dados oficiais e de uma retomada consistente da demanda externa nos portos. · Método: banda de volatilidade (σ diário 0,82%, 19 pregões no histórico). |
+| Milho Campinas-SP | R$ 67,00/sc (Canal Rural, 16/12) · Track record: 5/9 bandas acertadas (55,6%) | R$ 65,81/sc – R$ 67,40/sc até 28/12 (banda ±1,0σ, viés de baixa) · Última aferição (15/12): 67,00 ✅ dentro da banda 66,13–67,88 | R$ 66,54/sc (30/12) | 📈 R$ 67,46/sc (+1,0σ) / 📉 R$ 65,63/sc (−1,0σ) | Alterações significativas na demanda interna por parte das indústrias de proteína animal ou revisões abruptas nas estimativas de safra. · Método: banda de volatilidade (σ diário 0,49%, 18 pregões no histórico). |
+| Trigo Ponta Grossa-PR | R$ 1.600,00/t (Canal Rural, 16/12) · Track record: 3/4 bandas acertadas (75,0%) | R$ 1.575,73/t – R$ 1.624,64/t até 28/12 (banda ±1,0σ) · Última aferição (15/12): 1.600,00 ❌ fora da banda 1.550,32–1.563,24 | R$ 1.600,00/t (30/12) | 📈 R$ 1.628,49/t (+1,0σ) / 📉 R$ 1.572,01/t (−1,0σ) | Oscilações acentuadas no câmbio ou mudanças na dinâmica de importação e oferta regional do cereal. · Método: banda de volatilidade (σ diário 0,62%, 18 pregões no histórico). |
+| Algodão pluma MT | 434,00 ¢R$/lb (Canal Rural, 16/12) · Track record: 4/4 bandas acertadas (100,0%) | 428,36 ¢R$/lb – 451,37 ¢R$/lb até 28/12 (banda ±1,0σ, viés de alta) · Última aferição (15/12): 434,00 ✅ dentro da banda 421,09–445,24 | 440,61 ¢R$/lb (30/12) | 📈 454,12 ¢R$/lb (+1,0σ) / 📉 427,49 ¢R$/lb (−1,0σ) | Mudança brusca na paridade de exportação ou reversão do cenário climático para a safra 2026/27. · Método: banda de volatilidade (σ diário 1,07%, 18 pregões no histórico). |
+| Café Sul de Minas | R$ 1.795,00/sc (Canal Rural, 16/12) · Track record: 9/9 bandas acertadas (100,0%) | R$ 1.747,20/sc – R$ 1.844,11/sc até 28/12 (banda ±1,0σ) · Última aferição (15/12): 1.775,00 ✅ dentro da banda 1.714,98–1.816,48 | R$ 1.795,00/sc (30/12) | 📈 R$ 1.851,83/sc (+1,0σ) / 📉 R$ 1.739,92/sc (−1,0σ) | Mudança climática severa nas regiões produtoras brasileiras que altere a projeção de safra. · Método: banda de volatilidade (σ diário 1,10%, 19 pregões no histórico). |
+| Boi gordo SP | R$ 393,00/@ (Canal Rural, 16/12) · Track record: 2/9 bandas acertadas (22,2%) | R$ 388,58/@ – R$ 397,47/@ até 28/12 (banda ±1,0σ) · Última aferição (15/12): 395,00 ❌ fora da banda 396,77–403,26 | R$ 393,00/@ (30/12) | 📈 R$ 398,16/@ (+1,0σ) / 📉 R$ 387,90/@ (−1,0σ) | Alteração brusca na demanda chinesa ou na cota de exportação de carne bovina. · Método: banda de volatilidade (σ diário 0,46%, 18 pregões no histórico). |
 
 **Track record geral:** 39/60 bandas de curto prazo acertadas (65,0%); viés direcional certo em 15/33.
 
@@ -291,7 +292,7 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 
 **Indicadores com ressalva:**
 - ⚠️ Milho — Campinas-SP (mercado físico) — alerta: fontes divergem 1,64%: Canal Rural 67,00; CEPEA / ESALQ 65,92
-- 🕒 Caroço de Algodão — Mato Grosso — desatualizado: último dado é de 04/12/2026 (8 pregões atrás)
+- 🕒 Caroço de Algodão — Mato Grosso — desatualizado: último dado é de 04/12/2026 (9 pregões atrás)
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 16/12/2026 19:43 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 17/12/2026 09:53 BRT._
