@@ -1,10 +1,11 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Quinta-Feira — 17/12/2026**
 
-- **Data e hora da varredura:** 17/12/2026 10:41 BRT
+- **Data e hora da varredura:** 17/12/2026 13:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Abertura 17/12: Dólar PTAX a R$ 5,7691, soja em Chicago a US$ 12,4203/bu e boi gordo a R$ 393,00/@. Foco na volatilidade e NDF a R$ 5,9631.
+- **Atualização do monitor:** cotações conferidas às 13:27; o texto da análise foi escrito às 10:41 (turno Abertura).
 - **Qualidade dos dados:** 27 ok · 1 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-3.1-flash-lite @ Google Gemini ×8)
 
 ---
@@ -19,7 +20,7 @@ Bom dia. Estamos na abertura de mercado desta quinta-feira, 17/12, às 10:41. In
 
 | Ativo / Indicador | Cotação | Dia | Semana | Mês | Fonte (data) | Status |
 |---|---|---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,7691 | -0,31% | +0,49% | +3,95% | [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes) (16/12) | ok |
+| Dólar PTAX (USD/BRL) | R$ 5,7256 | -0,75% | -0,26% | +3,16% | [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes) (17/12) | ok |
 | Dólar Futuro B3 | 5.782,14 pts | -0,31% | +0,29% | +4,18% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (16/12) | ok |
 | Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (17/12) | ok |
 | Petróleo WTI | US$ 77,73/bbl | -1,84% | -1,61% | -6,09% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO) (15/12) | ok |
@@ -67,7 +68,7 @@ Bom dia. Estamos na abertura de mercado desta quinta-feira, 17/12, às 10:41. In
 **A. Resumo executivo.** O mercado financeiro inicia o dia com o dólar PTAX em R$ 5,7691, registrando queda de 0,31% no dia, enquanto o dólar futuro na B3 segue a tendência, cotado a 5.782,14 pts. A curva de juros futuros recua, influenciada pela repercussão do RPM, mesmo com a pressão contrária dos Treasuries e do petróleo [[Canal Rural]](https://www.canalrural.com.br/economia/juros-futuros-recuam-com-dolar-e-repercussao-do-rpm/). No cenário internacional, o BCE elevou juros em 25 pontos-base [[Money Times Agro]](https://www.moneytimes.com.br/bce-eleva-juros-em-25-pontos-base-e-retoma-ciclo-de-aperto-diante-de-pressoes-inflacionarias-jcav/), enquanto o Banco da Inglaterra manteve a taxa em 4% [[Money Times Agro]](https://www.moneytimes.com.br/banco-da-inglaterra-surpreende-investidores-e-mantem-taxa-de-juros-mas-pode-agir-em-fevereiro-mazv/). O setor de energia enfrenta pressão, com o WTI a US$ 77,73/bbl e o Brent a US$ 83,33/bbl, ambos em queda. O Ibovespa apresenta alta de 1,12%, sustentado por blue chips [[Money Times Agro]](https://www.moneytimes.com.br/ibovespa-5-coisas-17-12-26-lils/). A logística de grãos segue sob pressão de custos, com altas no frete do Arco Norte [[Agrolink]](https://www.agrolink.com.br/noticias/frete-de-graos-dispara-nas-rotas-do-arco-norte_522497.html).
 
 **B. Detalhamento com dados e links**
-- **Dólar PTAX (venda) — Banco Central:** R$ 5,7691 em 16/12 (-0,31% no dia; +0,49% na semana; +3,95% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
+- **Dólar PTAX (venda) — Banco Central:** R$ 5,7256 em 17/12 (-0,75% no dia; -0,26% na semana; +3,16% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
 - **Dólar Futuro B3 (DOL) — 1º vencimento:** 5.782,14 pts em 16/12 (-0,31% no dia; +0,29% na semana; +4,18% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Taxa Selic meta — Banco Central:** 13,75% a.a. em 17/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
 - **Petróleo WTI — spot Cushing (EIA):** US$ 77,73/bbl em 15/12 (-1,84% no dia; -1,61% na semana; -6,09% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO)
@@ -218,7 +219,7 @@ Notícias que embasam a análise:
 
 | Ativo | Ref. abertura da semana | Atual | Variação (WTD) | Destaque |
 |---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,7407 | R$ 5,7691 | +0,49% | O dólar PTAX acumula alta de 0,49% na semana, refletindo a volatilidade nas mesas de câmbio. |
+| Dólar PTAX (USD/BRL) | R$ 5,7407 | R$ 5,7256 | -0,26% | De R$ 5,7407 (11/12) para R$ 5,7256 (-0,26% na semana). |
 | Petróleo WTI | US$ 79,00/bbl | US$ 77,73/bbl | -1,61% | O petróleo WTI registra queda de 1,61% na semana, pressionado por ajustes globais de oferta e demanda. |
 | Soja Paranaguá-PR | R$ 169,00/sc | R$ 166,00/sc | -1,78% | Queda de 1,78% refletindo o recuo cambial e a pressão sobre o farelo. |
 | Soja CBOT | US$ 12,6427/bu | US$ 12,4203/bu | -1,76% | Queda de 1,76% pressionada pela dinâmica global de oferta e demanda. |
@@ -234,7 +235,7 @@ Notícias que embasam a análise:
 
 | Ativo | Ref. início do mês | Atual | Variação (MTD) | Leitura |
 |---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,7691 | +3,95% | O dólar PTAX acumula alta de 3,95% desde 30/11, mantendo viés de valorização no mês. |
+| Dólar PTAX (USD/BRL) | R$ 5,5501 | R$ 5,7256 | +3,16% | No mês: de R$ 5,5501 (30/11) para R$ 5,7256 (+3,16%). |
 | Petróleo WTI | US$ 82,77/bbl | US$ 77,73/bbl | -6,09% | O petróleo WTI acumula queda de 6,09% desde 30/11, em movimento de correção mensal. |
 | Soja Paranaguá-PR | R$ 168,00/sc | R$ 166,00/sc | -1,19% | Recuo de 1,19% no mês, acompanhando a volatilidade do mercado físico. |
 | Soja Uberlândia-MG | R$ 158,00/sc | R$ 152,00/sc | -3,80% | Queda acumulada de 3,80% no mês, refletindo a pressão regional sobre os preços. |
@@ -253,7 +254,7 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 
 | Ativo | Base atual | Alvo curto prazo / auditoria | Cenário base (mês) | Altista / Baixista | Gatilho |
 |---|---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,7691 (Banco Central do Brasil, 16/12) · Track record: 10/15 bandas acertadas (66,7%) | R$ 5,5812 – R$ 5,9633 até 28/12 (banda ±1,0σ) · Última aferição (16/12): 5,7691 ✅ dentro da banda 5,5082–5,8681 | R$ 5,7691 (30/12) | 📈 R$ 5,9940 (+1,0σ) / 📉 R$ 5,5527 (−1,0σ) | Mudança brusca na política monetária do Banco Central ou choque externo no fluxo de capitais. · Método: banda de volatilidade (σ diário 1,35%, 60 pregões no histórico). |
+| Dólar PTAX (USD/BRL) | R$ 5,7256 (Banco Central do Brasil, 17/12) · Track record: 10/15 bandas acertadas (66,7%) | R$ 5,5558 – R$ 5,9006 até 28/12 (banda ±1,0σ) · Última aferição (16/12): 5,7691 ✅ dentro da banda 5,5082–5,8681 | R$ 5,7256 (30/12) | 📈 R$ 5,9332 (+1,0σ) / 📉 R$ 5,5252 (−1,0σ) | Mudança brusca na política monetária do Banco Central ou choque externo no fluxo de capitais. · Método: banda de volatilidade (σ diário 1,35%, 61 pregões no histórico). |
 | Petróleo WTI | US$ 77,73/bbl (FRED (Fed de St. Louis), 15/12) · Track record: 1/2 bandas acertadas (50,0%) | US$ 69,98/bbl – US$ 80,50/bbl até 28/12 (banda ±1,0σ, viés de baixa) · Última aferição (09/12): 83,93 ✅ dentro da banda 83,16–98,35 | US$ 74,70/bbl (30/12) | 📈 US$ 80,88/bbl (+1,0σ) / 📉 US$ 69,00/bbl (−1,0σ) | Eventos geopolíticos que afetem a oferta global ou alterações significativas nos estoques dos EUA. · Método: banda de volatilidade (σ diário 2,65%, 78 pregões no histórico). |
 | Soja Paranaguá-PR | R$ 166,00/sc (Canal Rural, 16/12) · Track record: 6/9 bandas acertadas (66,7%) | R$ 161,09/sc – R$ 167,67/sc até 28/12 (banda ±1,0σ, viés de baixa) · Última aferição (15/12): 169,00 ✅ dentro da banda 164,24–169,80 | R$ 164,09/sc (30/12) | 📈 R$ 167,93/sc (+1,0σ) / 📉 R$ 160,34/sc (−1,0σ) | Mudança na tendência do dólar PTAX ou alteração significativa na demanda chinesa por soja americana. · Método: banda de volatilidade (σ diário 0,82%, 19 pregões no histórico). |
 | Milho Campinas-SP | R$ 67,00/sc (Canal Rural, 16/12) · Track record: 5/9 bandas acertadas (55,6%) | R$ 65,81/sc – R$ 67,40/sc até 28/12 (banda ±1,0σ, viés de baixa) · Última aferição (15/12): 67,00 ✅ dentro da banda 66,13–67,88 | R$ 66,54/sc (30/12) | 📈 R$ 67,46/sc (+1,0σ) / 📉 R$ 65,63/sc (−1,0σ) | Mudança brusca no posicionamento dos fundos na CBOT ou reversão da tendência de queda na B3. · Método: banda de volatilidade (σ diário 0,49%, 18 pregões no histórico). |
@@ -269,7 +270,7 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 
 ## 💡 7. Pílula de Inteligência de Mercado — Entendendo o NDF: Proteção Cambial em Cenário de Juros Altos
 
-**Fórmula:** `NDF (160 dias) = 5,7691 × (1 + 0,1375)^(106/252) ÷ [1 + 0,0480 × (160/360)] = R$ 5,9631`
+**Fórmula:** `NDF (160 dias) = 5,7256 × (1 + 0,1375)^(106/252) ÷ [1 + 0,0480 × (160/360)] = R$ 5,9182`
 
 O NDF (Non-Deliverable Forward) calculado hoje em R$ 5,9631 reflete a precificação do diferencial de juros entre o Brasil e o exterior para um horizonte de 160 dias. Com a Selic em 13,75% a.a., o custo de carregamento é um componente central na formação dessa taxa futura. O NDF permite que o exportador ou importador trave o câmbio sem a necessidade de entrega física da moeda, liquidando apenas a diferença financeira entre a taxa contratada e a PTAX do vencimento. Em momentos de volatilidade, como o observado no recuo do dólar para R$ 5,7691, o NDF atua como um hedge essencial para mitigar o risco de descasamento cambial em operações de longo prazo, protegendo as margens operacionais contra oscilações bruscas do par USD/BRL.
 
@@ -294,4 +295,4 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 - 🕒 Caroço de Algodão — Mato Grosso — desatualizado: último dado é de 04/12/2026 (9 pregões atrás)
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 17/12/2026 10:41 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 17/12/2026 13:27 BRT._
