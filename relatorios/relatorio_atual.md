@@ -1,11 +1,12 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Meio do Dia de Sexta-Feira — 18/12/2026**
 
-- **Data e hora da varredura:** 18/12/2026 13:41 BRT
+- **Data e hora da varredura:** 18/12/2026 14:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Câmbio recua para R$ 5,68 com viés de baixa; soja recupera em Chicago e trigo segue firme no mercado interno.
-- **Qualidade dos dados:** 26 ok · 2 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-3.1-flash-lite @ Google Gemini ×8)
+- **Atualização do monitor:** cotações conferidas às 14:27; o texto da análise foi escrito às 13:41 (turno Meio do Dia).
+- **Qualidade dos dados:** 27 ok · 2 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-3.1-flash-lite @ Google Gemini ×8)
 
 ---
 
@@ -40,7 +41,7 @@ Bom dia, 18/12, 13:41. Iniciamos o giro de mercado da Germinare Agro. No cenári
 | Trigo Ponta Grossa-PR | R$ 1.600,00/t | 0,00% | +2,56% | +2,56% | [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/) (17/12) | ok |
 | Trigo Porto Alegre-RS | R$ 1.480,00/t | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/) (17/12) | ok |
 | Algodão pluma MT | 434,00 ¢R$/lb | 0,00% | +0,70% | +6,63% | [Canal Rural](https://www.canalrural.com.br/cotacoes/algodao/) (17/12) | ok |
-| Caroço de Algodão MT | R$ 715,91/t | +0,15% | 0,00% | +0,15% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (04/12) | 🕒 desatualizado |
+| Caroço de Algodão MT | R$ 721,00/t | +0,71% | +0,71% | +0,86% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (18/12) | ok |
 | Caroço de Algodão BA | R$ 953,33/t | 0,00% | 0,00% | -0,35% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (18/12) | ok |
 | Café Arábica B3 | US$ 336,90/sc | +1,61% | +1,98% | +3,14% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (17/12) | ok |
 | Café Conilon B3 | R$ 811,36/sc | -0,59% | -2,44% | -7,72% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (17/12) | ok |
@@ -51,7 +52,7 @@ Bom dia, 18/12, 13:41. Iniciamos o giro de mercado da Germinare Agro. No cenári
 
 **Spreads calculados:**
 
-- Spread Caroço de Algodão BA − MT: **R$ 237,42/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 715,91 (18/12 vs 04/12)
+- Spread Caroço de Algodão BA − MT: **R$ 232,33/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 721,00 (18/12)
 - Diferencial Soja Paranaguá − Uberlândia: **R$ 15,00/sc** — Soja Paranaguá-PR 166,00 − Soja Uberlândia-MG 151,00 (17/12 vs 18/12)
 - Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,05/sc** — Milho B3 (2º venc.) 71,21 − Milho B3 67,16 (17/12)
 - Diferencial Café Sul de Minas − Manhuaçu: **R$ 81,00/sc** — Café Sul de Minas 1.795,00 − Café Manhuaçu-MG (Matas de Minas) 1.714,00 (17/12 vs 18/12)
@@ -166,7 +167,7 @@ Notícias que embasam a análise:
 
 **B. Detalhamento com dados e links**
 - **Algodão em pluma — Rondonópolis-MT:** 434,00 ¢R$/lb em 17/12 (0,00% no dia; +0,70% na semana; +6,63% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/algodao/)
-- 🕒 **Caroço de Algodão — Mato Grosso:** R$ 715,91/t em 04/12 (+0,15% no dia; 0,00% na semana; +0,15% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) _(último dado é de 04/12/2026 (10 pregões atrás))_
+- **Caroço de Algodão — Mato Grosso:** R$ 721,00/t em 18/12 (+0,71% no dia; +0,71% na semana; +0,86% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton)
 - **Caroço de Algodão — Oeste da Bahia:** R$ 953,33/t em 18/12 (0,00% no dia; 0,00% na semana; -0,35% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton)
 _Nenhuma notícia verificada para este complexo na janela do turno._
 
@@ -281,14 +282,13 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 
 ## 🛡️ Qualidade dos dados e auditoria
 
-- **Indicadores:** 26 ok, 2 com alerta, 1 desatualizados, 0 indisponíveis (de 29).
+- **Indicadores:** 27 ok, 2 com alerta, 0 desatualizados, 0 indisponíveis (de 29).
 - **Texto:** gerado por IA (gemini-3.1-flash-lite @ Google Gemini ×8) e conferido pelo verificador — campos verificados: 150; respostas reprovadas e devolvidas à IA: 2; campos trocados por texto automático: 0.
 - **Notícias:** 34 usadas de 166 coletadas; 12 fontes responderam, 0 falharam.
 
 **Indicadores com ressalva:**
 - ⚠️ Soja — Porto de Paranaguá-PR (mercado físico) — alerta: fontes divergem 1,73%: Canal Rural 166,00; CEPEA / ESALQ 163,17
 - ⚠️ Milho — Campinas-SP (mercado físico) — alerta: fontes divergem 1,62%: Canal Rural 67,00; CEPEA / ESALQ 65,93
-- 🕒 Caroço de Algodão — Mato Grosso — desatualizado: último dado é de 04/12/2026 (10 pregões atrás)
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 18/12/2026 13:41 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 18/12/2026 14:27 BRT._
