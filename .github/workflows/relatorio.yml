@@ -37,7 +37,7 @@ jobs:
       LLM_LOCAL_MODEL: ${{ vars.LLM_LOCAL_MODEL || 'qwen2.5:7b' }}
       USAR_IA_LOCAL: ${{ (inputs.sem_ia != true && vars.IA_LOCAL != 'nao') && 'sim' || 'nao' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # ---------- IA local (rede de segurança sem limite): instala em SEGUNDO PLANO, sem atrasar o boletim.
       # O agente só espera por ela se todas as APIs gratuitas da fila esgotarem.
