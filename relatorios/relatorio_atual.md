@@ -1,12 +1,12 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Meio do Dia de Segunda-Feira — 21/12/2026**
 
-- **Data e hora da varredura:** 21/12/2026 17:07 BRT
+- **Data e hora da varredura:** 21/12/2026 18:47 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Dólar PTAX recua para R$ 5,6759, complexo soja avança com foco no clima, café renova ganhos em Minas Gerais e boi gordo opera estável a R$ 395,00/@.
-- **Atualização do monitor:** cotações conferidas às 17:07; o texto da análise foi escrito às 16:41 (turno Meio do Dia).
-- **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-flash-latest @ Google Gemini ×8 → gemini-3.1-flash-lite @ Google Gemini ×1)
+- **Atualização do monitor:** cotações conferidas às 18:47; o texto da análise foi escrito às 16:41 (turno Meio do Dia).
+- **Qualidade dos dados:** 28 ok · 1 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-flash-latest @ Google Gemini ×8 → gemini-3.1-flash-lite @ Google Gemini ×1)
 
 ---
 
@@ -21,7 +21,7 @@ Olá. Turno do meio do dia em 21/12, às 16:41. No cenário macroeconômico, o d
 | Ativo / Indicador | Cotação | Dia | Semana | Mês | Fonte (data) | Status |
 |---|---|---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,6759 | -0,08% | -0,08% | +2,27% | [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes) (21/12) | ok |
-| Dólar Futuro B3 | 5.666,42 pts | -0,30% | 0,00% | +2,10% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (18/12) | ok |
+| Dólar Futuro B3 | 5.671,23 pts | +0,08% | +0,08% | +2,18% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (21/12) | ok |
 | Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (21/12) | ok |
 | Petróleo WTI | US$ 77,73/bbl | -1,84% | 0,00% | -6,09% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO) (15/12) | ok |
 | Petróleo Brent | US$ 83,33/bbl | -1,13% | 0,00% | -15,94% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU) (15/12) | ok |
@@ -31,30 +31,30 @@ Olá. Turno do meio do dia em 21/12, às 16:41. No cenário macroeconômico, o d
 | Soja Paranaguá-PR | R$ 167,00/sc | +0,60% | +0,60% | -0,60% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (21/12) | ok |
 | Soja Cascavel-PR | R$ 156,00/sc | +0,65% | +0,65% | -0,64% | [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) (21/12) | ok |
 | Soja Uberlândia-MG | R$ 151,00/sc | 0,00% | 0,00% | -4,43% | [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes) (21/12) | ok |
-| Soja B3 | US$ 28,03/sc | +0,93% | 0,00% | +0,81% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (18/12) | ok |
+| Soja B3 | US$ 28,55/sc | +1,89% | +1,89% | +2,72% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (21/12) | ok |
 | Soja Rosario (BCR) | ARS 570.000/t | +1,79% | 0,00% | 0,00% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0) (18/12) | ok |
 | Milho CBOT | US$ 4,4124/bu | 0,00% | 0,00% | +0,17% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (21/12) | ok |
-| Milho Campinas-SP | R$ 67,00/sc | 0,00% | 0,00% | -2,19% | [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/) (21/12) | ok |
-| Milho B3 | R$ 67,19/sc | +0,04% | 0,00% | -4,10% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (18/12) | ok |
-| Milho B3 (2º venc.) | R$ 71,65/sc | +0,62% | 0,00% | -4,12% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (18/12) | ok |
+| Milho Campinas-SP | R$ 67,00/sc | 0,00% | 0,00% | -2,19% | [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/) (21/12) | ⚠️ alerta |
+| Milho B3 | R$ 67,55/sc | +0,54% | +0,54% | -3,58% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (21/12) | ok |
+| Milho B3 (2º venc.) | R$ 72,14/sc | +0,68% | +0,68% | -3,47% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (21/12) | ok |
 | Trigo CBOT | US$ 5,5052/bu | 0,00% | 0,00% | -1,78% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (21/12) | ok |
 | Trigo Ponta Grossa-PR | R$ 1.600,00/t | 0,00% | 0,00% | +2,56% | [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/) (21/12) | ok |
 | Trigo Porto Alegre-RS | R$ 1.480,00/t | 0,00% | 0,00% | 0,00% | [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/) (21/12) | ok |
 | Algodão pluma MT | 434,00 ¢R$/lb | 0,00% | 0,00% | +6,63% | [Canal Rural](https://www.canalrural.com.br/cotacoes/algodao/) (21/12) | ok |
 | Caroço de Algodão MT | R$ 721,00/t | +0,71% | 0,00% | +0,86% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (18/12) | ok |
 | Caroço de Algodão BA | R$ 953,33/t | 0,00% | 0,00% | -0,35% | [Agrolink](https://www.agrolink.com.br/cotacoes/algodao-em-caroco-1ton) (21/12) | ok |
-| Café Arábica B3 | US$ 348,50/sc | +3,44% | 0,00% | +6,69% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (18/12) | ok |
-| Café Conilon B3 | R$ 816,58/sc | +0,64% | 0,00% | -7,12% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (18/12) | ok |
+| Café Arábica B3 | US$ 359,40/sc | +3,13% | +3,13% | +10,03% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (21/12) | ok |
+| Café Conilon B3 | R$ 828,52/sc | +1,46% | +1,46% | -5,77% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (21/12) | ok |
 | Café Sul de Minas | R$ 1.865,00/sc | +1,63% | +1,63% | +3,04% | [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/) (21/12) | ok |
 | Café Manhuaçu-MG (Matas de Minas) | R$ 1.757,00/sc | +2,51% | +2,51% | +5,91% | [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg) (21/12) | ok |
 | Boi gordo SP | R$ 395,00/@ | 0,00% | 0,00% | -1,25% | [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/) (21/12) | ok |
-| Boi Gordo B3 | R$ 394,75/@ | +0,32% | 0,00% | -0,51% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (18/12) | ok |
+| Boi Gordo B3 | R$ 395,70/@ | +0,24% | +0,24% | -0,27% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (21/12) | ok |
 
 **Spreads calculados:**
 
 - Spread Caroço de Algodão BA − MT: **R$ 232,33/t** — Caroço de Algodão BA 953,33 − Caroço de Algodão MT 721,00 (21/12 vs 18/12)
 - Diferencial Soja Paranaguá − Uberlândia: **R$ 16,00/sc** — Soja Paranaguá-PR 167,00 − Soja Uberlândia-MG 151,00 (21/12)
-- Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,46/sc** — Milho B3 (2º venc.) 71,65 − Milho B3 67,19 (18/12)
+- Spread Calendário Milho B3 (2º − 1º venc.): **R$ 4,59/sc** — Milho B3 (2º venc.) 72,14 − Milho B3 67,55 (21/12)
 - Diferencial Café Sul de Minas − Manhuaçu: **R$ 108,00/sc** — Café Sul de Minas 1.865,00 − Café Manhuaçu-MG (Matas de Minas) 1.757,00 (21/12)
 
 ---
@@ -69,7 +69,7 @@ Olá. Turno do meio do dia em 21/12, às 16:41. No cenário macroeconômico, o d
 
 **B. Detalhamento com dados e links**
 - **Dólar PTAX (venda) — Banco Central:** R$ 5,6759 em 21/12 (-0,08% no dia; -0,08% na semana; +2,27% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
-- **Dólar Futuro B3 (DOL) — 1º vencimento:** 5.666,42 pts em 18/12 (-0,30% no dia; 0,00% na semana; +2,10% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
+- **Dólar Futuro B3 (DOL) — 1º vencimento:** 5.671,23 pts em 21/12 (+0,08% no dia; +0,08% na semana; +2,18% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Taxa Selic meta — Banco Central:** 13,75% a.a. em 21/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
 - **Petróleo WTI — spot Cushing (EIA):** US$ 77,73/bbl em 15/12 (-1,84% no dia; 0,00% na semana; -6,09% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO)
 - **Petróleo Brent — spot Europa (EIA):** US$ 83,33/bbl em 15/12 (-1,13% no dia; 0,00% na semana; -15,94% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU)
@@ -102,10 +102,10 @@ Notícias que embasam a análise:
 - **Soja CBOT — 1º vencimento:** US$ 12,7126/bu em 21/12 (0,00% no dia; 0,00% na semana; +0,81% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Farelo de Soja CBOT — 1º vencimento:** US$ 337,29/t curta em 21/12 (0,00% no dia; 0,00% na semana; -7,49% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Óleo de Soja CBOT — 1º vencimento:** 58,44 ¢/lb em 21/12 (0,00% no dia; 0,00% na semana; -0,02% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
-- **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 167,00/sc em 21/12 (+0,60% no dia; +0,60% na semana; -0,60% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
+- **Soja — Porto de Paranaguá-PR (mercado físico):** R$ 167,00/sc em 21/12 (+0,60% no dia; +0,60% na semana; -0,60% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/) _(confirmado por 2 fontes (diferença 0,87%))_
 - **Soja — Cascavel-PR (mercado físico):** R$ 156,00/sc em 21/12 (+0,65% no dia; +0,65% na semana; -0,64% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/soja/)
 - **Soja — Uberlândia-MG (mercado físico):** R$ 151,00/sc em 21/12 (0,00% no dia; 0,00% na semana; -4,43% no mês) — [Agrolink](https://www.agrolink.com.br/regional/mg/uberlandia/cotacoes)
-- **Soja B3 (SJC) — 1º vencimento:** US$ 28,03/sc em 18/12 (+0,93% no dia; 0,00% na semana; +0,81% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
+- **Soja B3 (SJC) — 1º vencimento:** US$ 28,55/sc em 21/12 (+1,89% no dia; +1,89% na semana; +2,72% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Soja — Pizarra Rosario (BCR, Argentina):** ARS 570.000/t em 18/12 (+1,79% no dia; 0,00% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
 Notícias que embasam a análise:
@@ -134,9 +134,9 @@ Notícias que embasam a análise:
 
 **B. Detalhamento com dados e links**
 - **Milho CBOT — 1º vencimento:** US$ 4,4124/bu em 21/12 (0,00% no dia; 0,00% na semana; +0,17% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
-- **Milho — Campinas-SP (mercado físico):** R$ 67,00/sc em 21/12 (0,00% no dia; 0,00% na semana; -2,19% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/)
-- **Milho B3 (CCM) — 1º vencimento:** R$ 67,19/sc em 18/12 (+0,04% no dia; 0,00% na semana; -4,10% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Milho B3 (CCM) — 2º vencimento:** R$ 71,65/sc em 18/12 (+0,62% no dia; 0,00% na semana; -4,12% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
+- ⚠️ **Milho — Campinas-SP (mercado físico):** R$ 67,00/sc em 21/12 (0,00% no dia; 0,00% na semana; -2,19% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/milho/) _(fontes divergem 1,85%: Canal Rural 67,00; CEPEA / ESALQ 65,78)_
+- **Milho B3 (CCM) — 1º vencimento:** R$ 67,55/sc em 21/12 (+0,54% no dia; +0,54% na semana; -3,58% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
+- **Milho B3 (CCM) — 2º vencimento:** R$ 72,14/sc em 21/12 (+0,68% no dia; +0,68% na semana; -3,47% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Trigo CBOT — 1º vencimento:** US$ 5,5052/bu em 21/12 (0,00% no dia; 0,00% na semana; -1,78% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
 - **Trigo — Ponta Grossa-PR (FOB):** R$ 1.600,00/t em 21/12 (0,00% no dia; 0,00% na semana; +2,56% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/)
 - **Trigo — Porto Alegre-RS (CIF):** R$ 1.480,00/t em 21/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/)
@@ -184,12 +184,12 @@ _Nenhuma notícia verificada para este complexo na janela do turno._
 **A. Resumo executivo.** O mercado físico de café iniciou a semana sustentado por valorizações, com o arábica no Sul de Minas cotado a R$ 1.865,00/sc e Manhuaçu marcando R$ 1.757,00/sc, configurando a 2ª alta seguida em ambos os polos e mantendo o spread entre as praças em R$ 108,00/sc. Na B3, o arábica encerrou em US$ 348,50/sc, acumulando alta de 6,69% no mês, enquanto o conilon registrou R$ 816,58/sc. Esse comportamento do complexo cafeeiro reflete um cenário de forte oscilação amplificado por juros globais elevados, a despeito das projeções de safra recorde brasileira em 2026/27 [[Agrolink]](https://www.agrolink.com.br/noticias/juro-alto-turbina-oscilacao-do-cafe-mesmo-com-safra-recorde_522669.html). No mercado pecuário, o boi gordo Cepea em São Paulo permaneceu estável em R$ 395,00/@, alinhado à referência da B3 de R$ 394,75/@, com o setor monitorando a volatilidade do mercado futuro [[Farmnews]](https://www.farmnews.com.br/mercado/volatilidade-no-mercado-futuro-boi-gordo-o-que-os-dados-de-dezembro-mostram/) e o comportamento da curva precificada para 2027 [[Farmnews]](https://www.farmnews.com.br/mercado/farrmnews-negocios-curva-futura-do-preco-do-boi-gordo-para-2027-e-a-sazonalidade/).
 
 **B. Detalhamento com dados e links**
-- **Café Arábica B3 (ICF) — 1º vencimento:** US$ 348,50/sc em 18/12 (+3,44% no dia; 0,00% na semana; +6,69% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- **Café Conilon B3 (CNL) — 1º vencimento:** R$ 816,58/sc em 18/12 (+0,64% no dia; 0,00% na semana; -7,12% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
+- **Café Arábica B3 (ICF) — 1º vencimento:** US$ 359,40/sc em 21/12 (+3,13% no dia; +3,13% na semana; +10,03% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
+- **Café Conilon B3 (CNL) — 1º vencimento:** R$ 828,52/sc em 21/12 (+1,46% no dia; +1,46% na semana; -5,77% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 - **Café arábica — Sul de Minas-MG:** R$ 1.865,00/sc em 21/12 (+1,63% no dia; +1,63% na semana; +3,04% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/cafe/)
 - **Café Arábica tipo 6 bebida dura — Manhuaçu-MG:** R$ 1.757,00/sc em 21/12 (+2,51% no dia; +2,51% na semana; +5,91% no mês) — [Agrolink](https://www.agrolink.com.br/cotacoes/cafe-arabica-bebida-dura-tipo-6-safra-nova-sc-60kg)
-- **Boi gordo — São Paulo-SP:** R$ 395,00/@ em 21/12 (0,00% no dia; 0,00% na semana; -1,25% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/)
-- **Boi Gordo B3 (BGI) — 1º vencimento:** R$ 394,75/@ em 18/12 (+0,32% no dia; 0,00% na semana; -0,51% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
+- **Boi gordo — São Paulo-SP:** R$ 395,00/@ em 21/12 (0,00% no dia; 0,00% na semana; -1,25% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/boi/) _(confirmado por 2 fontes (diferença 0,10%))_
+- **Boi Gordo B3 (BGI) — 1º vencimento:** R$ 395,70/@ em 21/12 (+0,24% no dia; +0,24% na semana; -0,27% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 
 Notícias que embasam a análise:
 - [Juro alto turbina oscilação do café mesmo com safra recorde](https://www.agrolink.com.br/noticias/juro-alto-turbina-oscilacao-do-cafe-mesmo-com-safra-recorde_522669.html) — Agrolink (21/12 14:58)
@@ -218,7 +218,7 @@ Notícias que embasam a análise:
 | Dólar PTAX (USD/BRL) | R$ 5,6807 | R$ 5,6759 | -0,08% | O Dólar PTAX registrou variação de -0,08% na semana, acumulando quatro quedas seguidas. |
 | Petróleo WTI | US$ 77,73/bbl | US$ 77,73/bbl | 0,00% | O Petróleo WTI apresentou variação de 0,00% na semana, mantendo a referência desatualizada de 15/12. |
 | Soja Paranaguá-PR | R$ 166,00/sc | R$ 167,00/sc | +0,60% | A variação semanal da soja em Paranaguá registrou +0,60% desde 18/12 [soja_paranagua]. |
-| Soja CBOT | US$ 12,7126/bu | US$ 12,7126/bu | 0,00% | De US$ 12,7126/bu (18/12) para US$ 12,7126/bu (0,00% na semana). |
+| Soja CBOT | US$ 12,7126/bu | US$ 12,7126/bu | 0,00% | A variação semanal da Soja CBOT foi de 0,00% desde 18/12 [soja_cbot]. |
 | Milho Campinas-SP | R$ 67,00/sc | R$ 67,00/sc | 0,00% | A variação semanal de 0,00% (R$ 0,00/sc) desde 18/12 reflete a estabilidade e a cautela dos compradores no mercado à vista. |
 | Trigo Ponta Grossa-PR | R$ 1.600,00/t | R$ 1.600,00/t | 0,00% | A variação semanal de 0,00% (R$ 0,00/t) desde 18/12 demonstra manutenção dos patamares de preços no estado frente à oferta restrita. |
 | Algodão pluma MT | 434,00 ¢R$/lb | 434,00 ¢R$/lb | 0,00% | A pluma em Rondonópolis-MT permaneceu inalterada na semana (0,00%), mantendo a referência em 434,00 ¢R$/lb. |
@@ -282,9 +282,12 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 
 ## 🛡️ Qualidade dos dados e auditoria
 
-- **Indicadores:** 29 ok, 0 com alerta, 0 desatualizados, 0 indisponíveis (de 29).
+- **Indicadores:** 28 ok, 1 com alerta, 0 desatualizados, 0 indisponíveis (de 29).
 - **Texto:** gerado por IA (gemini-flash-lite-latest @ Google Gemini ×1 → gemini-flash-latest @ Google Gemini ×8 → gemini-3.1-flash-lite @ Google Gemini ×1) e conferido pelo verificador — campos verificados: 137; respostas reprovadas e devolvidas à IA: 2; campos trocados por texto automático: 0.
 - **Notícias:** 37 usadas de 142 coletadas; 12 fontes responderam, 0 falharam.
 
+**Indicadores com ressalva:**
+- ⚠️ Milho — Campinas-SP (mercado físico) — alerta: fontes divergem 1,85%: Canal Rural 67,00; CEPEA / ESALQ 65,78
+
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 21/12/2026 17:07 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 21/12/2026 18:47 BRT._
