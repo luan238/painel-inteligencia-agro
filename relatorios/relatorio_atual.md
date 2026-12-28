@@ -1,11 +1,12 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Meio do Dia de Segunda-Feira — 28/12/2026**
 
-- **Data e hora da varredura:** 28/12/2026 17:00 BRT
+- **Data e hora da varredura:** 28/12/2026 17:27 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
 - **Escopo do turno:** Fechamento de 28/12: Inadimplência recorde no agro de 10% e pressão fiscal definem o tom de cautela no encerramento de 2026.
-- **Qualidade dos dados:** 28 ok · 0 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-3.1-flash-lite @ Google Gemini ×6)
+- **Atualização do monitor:** cotações conferidas às 17:27; o texto da análise foi escrito às 17:00 (turno Meio do Dia).
+- **Qualidade dos dados:** 29 ok · 0 com alerta · 0 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-3.1-flash-lite @ Google Gemini ×6)
 
 ---
 
@@ -21,7 +22,7 @@ Boa tarde. Hoje é 28/12, 17:00. Iniciamos o fechamento do mercado com um cenár
 |---|---|---|---|---|---|---|
 | Dólar PTAX (USD/BRL) | R$ 5,6691 | -0,15% | -0,15% | +2,14% | [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes) (28/12) | ok |
 | Dólar Futuro B3 | 5.652,70 pts | -0,05% | 0,00% | +1,85% | [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/) (23/12) | ok |
-| Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (27/12) | 🕒 desatualizado |
+| Selic meta | 13,75% a.a. | 0,00% | 0,00% | 0,00% | [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) (28/12) | ok |
 | Petróleo WTI | US$ 86,64/bbl | +2,57% | 0,00% | +4,68% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO) (22/12) | ok |
 | Petróleo Brent | US$ 93,05/bbl | +1,13% | 0,00% | -6,13% | [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU) (22/12) | ok |
 | Soja CBOT | US$ 12,8476/bu | +1,36% | 0,00% | +1,88% | [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1) (23/12) | ok |
@@ -69,7 +70,7 @@ Boa tarde. Hoje é 28/12, 17:00. Iniciamos o fechamento do mercado com um cenár
 **B. Detalhamento com dados e links**
 - **Dólar PTAX (venda) — Banco Central:** R$ 5,6691 em 28/12 (-0,15% no dia; -0,15% na semana; +2,14% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
 - **Dólar Futuro B3 (DOL) — 1º vencimento:** 5.652,70 pts em 23/12 (-0,05% no dia; 0,00% na semana; +1,85% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
-- 🕒 **Taxa Selic meta — Banco Central:** 13,75% a.a. em 27/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) _(sem cotação nova válida; último valor confiável é de 27/12/2026)_
+- **Taxa Selic meta — Banco Central:** 13,75% a.a. em 28/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries)
 - **Petróleo WTI — spot Cushing (EIA):** US$ 86,64/bbl em 22/12 (+2,57% no dia; 0,00% na semana; +4,68% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILWTICO)
 - **Petróleo Brent — spot Europa (EIA):** US$ 93,05/bbl em 22/12 (+1,13% no dia; 0,00% na semana; -6,13% no mês) — [FRED (Fed de St. Louis)](https://fred.stlouisfed.org/series/DCOILBRENTEU)
 
@@ -283,12 +284,9 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 
 ## 🛡️ Qualidade dos dados e auditoria
 
-- **Indicadores:** 28 ok, 0 com alerta, 1 desatualizados, 0 indisponíveis (de 29).
+- **Indicadores:** 29 ok, 0 com alerta, 0 desatualizados, 0 indisponíveis (de 29).
 - **Texto:** gerado por IA (gemini-3.1-flash-lite @ Google Gemini ×6) e conferido pelo verificador — campos verificados: 146; respostas reprovadas e devolvidas à IA: 0; campos trocados por texto automático: 0.
 - **Notícias:** 38 usadas de 144 coletadas; 12 fontes responderam, 0 falharam.
 
-**Indicadores com ressalva:**
-- 🕒 Taxa Selic meta — Banco Central — desatualizado: sem cotação nova válida; último valor confiável é de 27/12/2026
-
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 28/12/2026 17:00 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 28/12/2026 17:27 BRT._

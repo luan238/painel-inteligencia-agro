@@ -2,7 +2,7 @@
   "metadata": {
     "target_regions": "Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3",
     "scope": "Fechamento de 28/12: Inadimplência recorde no agro de 10% e pressão fiscal definem o tom de cautela no encerramento de 2026.",
-    "timestamp": "28/12/2026 17:00 BRT — Meio do Dia de Segunda-Feira",
+    "timestamp": "28/12/2026 17:27 BRT — cotações atualizadas pelo monitor · análise do Meio do Dia das 17:00",
     "analyst": "Analista Sênior e Estrategista de Derivativos - Germinare Agro"
   },
   "executive_summary": {
@@ -16,7 +16,7 @@
     "cambio_e_energia": {
       "dolar_ptax": "R$ 5,6691 (-0,15% no dia · -0,15% na semana) — Banco Central do Brasil, 28/12",
       "dolar_futuro_b3": "5.652,70 pts (-0,05% no dia · 0,00% na semana) — B3 Agro, 23/12",
-      "selic_meta": "🕒 13,75% a.a. (0,00% no dia · 0,00% na semana) — Banco Central do Brasil, 27/12 · sem cotação nova válida; último valor confiável é de 27/12/2026",
+      "selic_meta": "13,75% a.a. (0,00% no dia · 0,00% na semana) — Banco Central do Brasil, 28/12",
       "petroleo_wti": "US$ 86,64/bbl (+2,57% no dia · 0,00% na semana) — FRED (Fed de St. Louis), 22/12",
       "petroleo_brent": "US$ 93,05/bbl (+1,13% no dia · 0,00% na semana) — FRED (Fed de St. Louis), 22/12",
       "ndf_teorico_160d": "R$ 5,8628 (spot R$ 5,6691 · juros R$ 13,75% a.a. · cupom 4,80% a.a. · 107 d.u.)"
@@ -1089,17 +1089,17 @@
     "saca_usd": 28.32
   },
   "data_quality": {
-    "gerado_em": "2026-12-28T17:00-03:00",
+    "gerado_em": "2026-12-28T17:27-03:00",
     "turno": "meio_dia",
     "versao_agente": "1.0.0",
-    "modo_atualizacao": "completo",
+    "modo_atualizacao": "cotacoes",
     "analise_gerada_em": "2026-12-28T17:00-03:00",
-    "cotacoes_atualizadas_em": "2026-12-28T17:00-03:00",
+    "cotacoes_atualizadas_em": "2026-12-28T17:27-03:00",
     "indicadores": {
       "total": 29,
-      "ok": 28,
+      "ok": 29,
       "alerta": 0,
-      "desatualizado": 1,
+      "desatualizado": 0,
       "indisponivel": 0
     },
     "lista_indicadores": [
@@ -1156,19 +1156,17 @@
         "nome": "Taxa Selic meta — Banco Central",
         "nome_curto": "Selic meta",
         "bloco": "cambio_e_energia",
-        "status": "desatualizado",
+        "status": "ok",
         "valor": "13,75% a.a.",
-        "data": "2026-12-27",
+        "data": "2026-12-28",
         "fonte": "Banco Central do Brasil",
         "url": "https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries",
-        "mensagens": [
-          "sem cotação nova válida; último valor confiável é de 27/12/2026"
-        ],
+        "mensagens": [],
         "fontes": [
           {
             "fonte": "Banco Central do Brasil",
-            "status": "erro",
-            "mensagem": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+            "status": "ok",
+            "mensagem": "61 valor(es); último 13.75 em 28/12/2026 · SGS série 432 (API api.bcb.gov.br)"
           }
         ]
       },
@@ -1757,7 +1755,7 @@
   "trusted_sources": {
     "repo": "luan238/painel-inteligencia-agro",
     "arquivo": "config/fontes.yaml",
-    "gerado_em": "2026-12-28T17:00-03:00",
+    "gerado_em": "2026-12-28T17:27-03:00",
     "regioes": [
       {
         "regiao": "Brasil",
@@ -1880,8 +1878,8 @@
             "prioridade": 1,
             "ativa": true,
             "observacao": "Adicionada pelo agente — API oficial da PTAX e da Selic (dados abertos do BCB).",
-            "status": "parcial",
-            "detalhe": "cotações: 1/2 leituras ok · ex.: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+            "status": "ok",
+            "detalhe": "cotações: 2/2 leituras ok"
           },
           {
             "nome": "AwesomeAPI (checagem cruzada)",
