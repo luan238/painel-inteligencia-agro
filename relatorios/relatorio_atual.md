@@ -1,17 +1,17 @@
 # 📊 Relatório Executivo de Inteligência de Mercado — Agro, Energia & Derivativos
 **Abertura de Sexta-Feira — 01/01/2027**
 
-- **Data e hora da varredura:** 01/01/2027 07:41 BRT
+- **Data e hora da varredura:** 01/01/2027 10:41 BRT
 - **Mesa de análise:** Inteligência de Mercado e Estratégia de Derivativos — Germinare Agro
 - **Praças de cobertura:** Triângulo Mineiro (Uberlândia-MG) / Matas de Minas (Manhuaçu-MG) / Paraná, RS & SP / Mato Grosso (IMEA) / Porto de Santos / Porto de Paranaguá / CBOT / ICE NY & Londres / B3
-- **Escopo do turno:** Abertura do mercado com dólar estável a R$ 5,6768, boi gordo a R$ 400,00/@ e complexo soja misto.
-- **Qualidade dos dados:** 27 ok · 1 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-flash-lite-latest @ Google Gemini ×9)
+- **Escopo do turno:** Mercado encerra 2026 com dólar em R$ 5,6768, soja a 12,66 US$/bu e boi gordo a R$ 400,00/@ em SP.
+- **Qualidade dos dados:** 27 ok · 1 com alerta · 1 desatualizados · 0 indisponíveis — texto: IA verificada (gemini-3.1-flash-lite @ Google Gemini ×1 → gemini-flash-latest @ Google Gemini ×1 → gemini-flash-lite-latest @ Google Gemini ×7)
 
 ---
 
 ## 🎧 1. Versão para Ouvir (roteiro falado — 2 a 3 min)
 
-Bom dia. São 07:41 do dia 01/01/2027. Vamos ao giro da mesa de Inteligência de Mercado e Estratégia de Derivativos da Germinare Agro. Iniciando pelo cenário macroeconômico e cambial, o Dólar PTAX fechou cotado a R$ 5,6768 em 31/12, com variação semanal de -0,02%. A taxa Selic permanece em 13,75% a.a. O petróleo WTI encerrou a US$ 80,90/bbl, acumulando uma sequência de quatro quedas. No câmbio futuro, o NDF para 160 dias corridos foi precificado a R$ 5,8768. No complexo soja, a Soja CBOT cotada a US$ 12,6628/bu avançou +0,04% no dia, acumulando baixa de -1,44% na semana. No mercado físico, o Porto de Paranaguá registrou R$ 164,00/sc com alta diária de +1,23%. No complexo milho e trigo, o milho na CBOT recuou para US$ 4,4401/bu, enquanto o milho em Campinas ficou cotado a R$ 66,50/sc. O trigo em Ponta Grossa manteve-se estável a R$ 1.600,00/t. No complexo algodão, a pluma em Rondonópolis registrou 434,00 ¢R$/lb com variação nula no dia. No mercado de café, o arábica no Sul de Minas encerrou cotado a R$ 1.845,00/sc, registrando queda de -1,60% e acumulando duas quedas seguidas. Por fim, na pecuária, o boi gordo em São Paulo atingiu R$ 400,00/@, registrando alta de +1,27% no dia e uma alta seguida. Vamos às tabelas e ao painel.
+Bom dia! Estamos iniciando a abertura de mercado nesta quinta-feira, 01/01/2027, às 10:41. Vamos passar pelas principais movimentações que marcaram o encerramento de 2026 para o agronegócio e a economia global. No cenário macroeconômico e cambial, o dólar PTAX (venda) encerrou o dia 31/12 cotado a R$ 5,6768 [dolar_ptax], mantendo variação diária de 0,00% e recuo semanal de -0,02%. A taxa Selic permanece em 13,75% a.a. [selic_meta]. No setor energético, o petróleo WTI registrou cotação de US$ 80,90/bbl em 29/12 [petroleo_wti], com queda diária de -1,84% e acumulando 4 quedas seguidas. No complexo soja, o grão na CBOT fechou a US$ 12,6628/bu em 30/12 [soja_cbot], registrando alta diária de +0,04% e completando 2 altas seguidas. No mercado físico, a soja no Porto de Paranaguá-PR marcou R$ 164,00/sc em 30/12 [soja_paranagua], com alta de +1,23% no dia. Para o complexo milho e trigo, o milho em Campinas-SP fechou o dia 30/12 a R$ 66,50/sc [milho_campinas], com recuo de -0,75%. O trigo em Ponta Grossa-PR manteve-se estável a R$ 1.600,00/t em 30/12 [trigo_parana]. No algodão, a pluma em Rondonópolis-MT fechou cotada a 434,00 ¢R$/lb em 30/12 [algodao_cepea], sem variação no dia. No mercado de café e pecuária, o café arábica no Sul de Minas-MG registrou R$ 1.845,00/sc em 30/12 [cafe_arabica_cepea], recuando -1,60% e acumulando 2 quedas seguidas, enquanto em Manhuaçu-MG o arábica tipo 6 ficou em R$ 1.709,00/sc em 01/01 [cafe_manhuacu]. Na pecuária, o boi gordo em São Paulo-SP encerrou o dia 30/12 a R$ 400,00/@ [boi_gordo_cepea], com alta diária de +1,27%. Vamos às tabelas e ao painel.
 
 ---
 
@@ -60,11 +60,11 @@ Bom dia. São 07:41 do dia 01/01/2027. Vamos ao giro da mesa de Inteligência de
 
 ## 🌱 3. Análise Detalhada por Complexo
 
-### 🏛️🛢️ Cenário Político, Macro, Câmbio & Energia — Câmbio estável e petróleo em queda no fechamento do ano
+### 🏛️🛢️ Cenário Político, Macro, Câmbio & Energia — Cenário macro encerra 2026 com dólar estável e petróleo sob pressão de baixa
 
-**Viés de mercado:** Viés neutro para o câmbio com monitoramento das commodities energéticas e novos marcos de crédito rural.
+**Viés de mercado:** Neutro, com atenção redobrada à volatilidade cambial e à demanda chinesa no início de 2027.
 
-**A. Resumo executivo.** No encerramento de dezembro, o Dólar PTAX registrou R$ 5,6768, mantendo estabilidade no mês [dolar_ptax], enquanto o Dólar Futuro B3 encerrou a 5.676,80 pts [dolar_futuro_b3]. O mercado de energia operou em baixa, com o WTI a US$ 80,90/bbl e o Brent a US$ 88,09/bbl, ambos acumulando sequências de recuos [petroleo_wti, petroleo_brent]. No âmbito regulatório, o Conselho Monetário Nacional adiou de 4 de janeiro para 6 de abril de 2027 a entrada em vigor da regra que condiciona o acesso ao crédito rural à verificação ambiental [[Globo Rural]](https://globorural.globo.com/economia/noticia/2026/12/cmn-adia-verificacao-ambiental-pelo-prodes-para-concessao-de-credito-rural.ghtml). Paralelamente, o cenário internacional contou com novas tarifas comerciais anunciadas nos Estados Unidos e ajustes tributários na China [N2, N10].
+**A. Resumo executivo.** O fechamento de 2026 reflete um ambiente de cautela, com o dólar PTAX em R$ 5,6768 e o dólar futuro B3 em 5.676,80 pts. O setor agro monitora a manutenção da Selic em 13,75% a.a. e os riscos apontados para 2027, que incluem juros elevados e incertezas climáticas [[Money Times Agro]](https://www.moneytimes.com.br/do-el-nino-a-inteligencia-artificial-os-riscos-que-podem-mexer-com-o-agro-em-2027-segundo-a-fgv/). No setor energético, o WTI recuou para US$ 80,90/bbl após 4 quedas seguidas, influenciando o complexo soja [N5, N8]. O CMN trouxe alívio ao adiar a verificação ambiental para crédito rural para 06/04 [[Globo Rural]](https://globorural.globo.com/economia/noticia/2026/12/cmn-adia-verificacao-ambiental-pelo-prodes-para-concessao-de-credito-rural.ghtml), enquanto o mercado de trabalho brasileiro sofreu impactos de tarifas externas [[Agrolink]](https://www.agrolink.com.br/noticias/marinho--cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil_522890.html). A dinâmica de preços em 2027 será condicionada pela relação comercial EUA-China e pela política de biocombustíveis [[Bichos de Campo]](https://bichosdecampo.com/el-electrocardiograma-de-la-soja-en-2026-en-medio-de-vaivenes-politicos-internacionales-el-precio-del-poroto-recupero-posiciones/).
 
 **B. Detalhamento com dados e links**
 - **Dólar PTAX (venda) — Banco Central:** R$ 5,6768 em 31/12 (0,00% no dia; -0,02% na semana; 0,00% no mês) — [Banco Central do Brasil](https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes)
@@ -77,25 +77,25 @@ Notícias que embasam a análise:
 - [Dólar sobe 0,91% e soja fecha sem direção em Chicago](https://www.agrolink.com.br/noticias/dolar-sobe-0-91--e-soja-fecha-sem-direcao-em-chicago_522894.html) — Agrolink (31/12 07:02)
 - [China cuts import tariff on feed-grade shrimp meal under 2027 tariff plan](https://www.efeedlink.com/articles/china-cuts-import-tariff-on-feed-grade-shrimp-meal-under-2027-tariff-plan) — eFeedLink (01/01 02:04)
 - [CMN adia verificação ambiental pelo Prodes para concessão de crédito rural](https://globorural.globo.com/economia/noticia/2026/12/cmn-adia-verificacao-ambiental-pelo-prodes-para-concessao-de-credito-rural.ghtml) — Globo Rural (30/12 23:16)
+- [Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil](https://www.agrolink.com.br/noticias/marinho--cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil_522890.html) — Agrolink (31/12 05:58)
 - [Soja sobe no último pregão do ano com China no radar](https://www.agrolink.com.br/noticias/soja-sobe-no-ultimo-pregao-do-ano-com-china-no-radar_522899.html) — Agrolink (31/12 09:26)
 - [Do El Niño à inteligência artificial: os riscos que podem mexer com o agro em 2027, segundo a FGV](https://www.moneytimes.com.br/do-el-nino-a-inteligencia-artificial-os-riscos-que-podem-mexer-com-o-agro-em-2027-segundo-a-fgv/) — Money Times Agro (01/01 07:00)
 - [¿Brindamos eufóricos o somos cautelosos? Según la SRA, en 2027 los productores de granos deberían recuperar 380 millones de dólares por la baja gradual de retenciones, pero mejor controlar que eso se cumpla](https://bichosdecampo.com/brindamos-euforicos-o-somos-cautelosos-segun-la-sra-en-2027-los-productores-de-granos-deberian-recuperar-380-millones-de-dolares-por-la-baja-gradual-de-retenciones-pero-mejor-controlar-que-es/) — Bichos de Campo (31/12 16:45)
 - [Terminó el 2026 con la soja rescatada por el aceite, pero el maíz sigue bajo un feroz ataque especulativo](https://bichosdecampo.com/termino-2026-con-la-soja-rescatada-por-el-aceite-pero-el-maiz-sigue-bajo-un-feroz-ataque-especulativo/) — Bichos de Campo (31/12 16:32)
 - [El electrocardiograma de la soja en 2026: En medio de vaivenes políticos internacionales, el precio del poroto recuperó posiciones](https://bichosdecampo.com/el-electrocardiograma-de-la-soja-en-2026-en-medio-de-vaivenes-politicos-internacionales-el-precio-del-poroto-recupero-posiciones/) — Bichos de Campo (31/12 13:52)
 - [Café e cacau operam em baixa na bolsa de NY no último dia de 2027](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-cacau-operam-em-baixa-na-bolsa-de-ny-no-ultimo-dia-de-2027.ghtml) — Globo Rural (31/12 13:25)
-- [Trump impõe tarifa de 15% sobre importações de cobre refinado](https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/) — Money Times Agro (31/12 11:21)
 
 **C. Visão de consultoria e indicações estratégicas**
-- **Elo: Produtores Rurais (Gestão de Custos, Insumos e Crédito):** O adiamento da verificação ambiental pelo Prodes para 6 de abril de 2027 alivia o acesso imediato ao crédito rural com recursos controlados [[Globo Rural]](https://globorural.globo.com/economia/noticia/2026/12/cmn-adia-verificacao-ambiental-pelo-prodes-para-concessao-de-credito-rural.ghtml). Produtores devem utilizar este prazo para regularizar a documentação de imóveis com 15 módulos fiscais ou mais, mantendo atenção aos custos de insumos frente à volatilidade macroeconômica.
-- **Elo: Cooperativas e Revendas (Barter e Políticas de Crédito):** As cooperativas e revendas devem reavaliar as operações de barter e as linhas de financiamento considerando o novo cronograma do CMN para exigências ambientais [[Globo Rural]](https://globorural.globo.com/economia/noticia/2026/12/cmn-adia-verificacao-ambiental-pelo-prodes-para-concessao-de-credito-rural.ghtml). A gestão de liquidez e o alinhamento das garantias de crédito continuam sendo centrais para mitigar riscos nas operações com os produtores.
-- **Elo: Indústrias, Usinas e Logística (Diesel, Frete e Energia):** A desaceleração nos preços do petróleo, com o WTI a US$ 80,90/bbl e o Brent a US$ 88,09/bbl, favorece a contenção de custos com combustíveis e fretes logísticos. As indústrias devem monitorar os impactos de tarifas internacionais sobre insumos industriais e metais nas cadeias de suprimento [[Money Times Agro]](https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/).
-- **Elo: Tradings e Mesa de Câmbio / Derivativos (FX & NDF):** Com o Dólar PTAX em R$ 5,6768 e o NDF teórico calculado em R$ 5,8768 para 160 dias, a mesa deve monitorar o diferencial de juros e o comportamento do câmbio futuro. A oscilação das cotações internacionais de commodities e as novas diretrizes comerciais externas exigem cautela no posicionamento direcional e em operações de hedge cambial [N2, N10].
+- **Elo: Produtores Rurais (Gestão de Custos, Insumos e Crédito):** Focar na gestão de custos diante da manutenção da Selic em 13,75% a.a. Aproveitar o adiamento da verificação ambiental para organizar o compliance até 06/04.
+- **Elo: Cooperativas e Revendas (Barter e Políticas de Crédito):** Monitorar o impacto do câmbio no custo de insumos e o fluxo de crédito, dado o adiamento da regra de desmatamento para abril de 2027.
+- **Elo: Indústrias, Usinas e Logística (Diesel, Frete e Energia):** Atenção à volatilidade do petróleo (WTI a US$ 80,90/bbl) que impacta o custo de energia e o complexo soja/óleo, além da demanda chinesa.
+- **Elo: Tradings e Mesa de Câmbio / Derivativos (FX & NDF):** Operar a volatilidade cambial com NDF teórico de R$ 5,8768, observando a pressão de exportação e as tarifas externas que afetam o emprego.
 
-### 🌱 Complexo Soja e Derivados (Grão, Farelo e Óleo) — Soja CBOT opera em alta diária enquanto mercado monitora fundamentos e clima
+### 🌱 Complexo Soja e Derivados (Grão, Farelo e Óleo) — Soja oscila com demanda chinesa e dados de oferta do USDA
 
-**Viés de mercado:** Viés neutro para o complexo soja, com atenção voltada para o andamento das lavouras e relatórios de oferta e demanda.
+**Viés de mercado:** Atenção à pressão sazonal de colheita e ao ritmo de compras da China frente aos estoques globais.
 
-**A. Resumo executivo.** A Soja CBOT encerrou o último pregão cotada a US$ 12,6628/bu, com alta de +0,04% no dia e variação semanal de -1,44% [soja_cbot]. O farelo de soja registrou avanço de +1,36% a US$ 341,69/t curta, enquanto o óleo recuou -1,45% a 57,58 ¢/lb [farelo_cbot, oleo_soja_cbot]. No mercado físico brasileiro, a soja em Paranaguá atingiu R$ 164,00/sc (+1,23% no dia) [soja_paranagua], com divergência em relação a outras fontes conforme monitoramento da mesa. Dados de oferta e demanda do USDA indicam produção global de soja em 442,8 mi t e estoques finais de 124,1 mi t para a safra 2026/27 [[USDA FAS (API)]](https://apps.fas.usda.gov/psdonline/app/index.html?produto=2222000), enquanto previsões climáticas apontam volumes de chuva para as regiões produtoras nos próximos dias [[MET Norway (previsão)]](https://www.yr.no/en).
+**A. Resumo executivo.** O mercado de soja encerra o período com sinais mistos, sustentado pela demanda chinesa que se aproxima da meta de 25 milhões de toneladas [[Agrolink]](https://www.agrolink.com.br/noticias/china-volta-a-comprar-soja-dos-eua-e-se-aproxima-da-meta-de-25-milhoes-de-toneladas_522888.html) e dados robustos de exportação dos EUA [[USDA FAS (API)]](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=801). O USDA projeta produção brasileira de 186 milhões de toneladas para a safra 2026/27 [[USDA FAS (API)]](https://apps.fas.usda.gov/psdonline/app/index.html?produto=2222000), enquanto o farelo mantém fôlego com produção brasileira estimada em 50 milhões de toneladas [[USDA FAS (API)]](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0813100). No físico, o mercado interno brasileiro apresenta divergência de preços, com Paranaguá a 164,00 R$/sc e Cascavel a 153,00 R$/sc, em um cenário onde o custo de produção nacional permanece 14,8% inferior ao americano [[Agrolink]](https://www.agrolink.com.br/noticias/custo-de-produzir-soja-no-brasil-e-14-8--menor-que-nos-eua--mas-produtividade-do-milho-americano-reduz-vantagem_522887.html). As condições climáticas, com chuvas previstas de 53 mm em Sorriso e 77 mm em Rio Verde, favorecem o desenvolvimento da safra [[MET Norway (previsão)]](https://www.yr.no/en), mantendo o viés de cautela nas posições de hedge.
 
 **B. Detalhamento com dados e links**
 - **Soja CBOT — 1º vencimento:** US$ 12,6628/bu em 30/12 (+0,04% no dia; -1,44% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
@@ -108,28 +108,28 @@ Notícias que embasam a análise:
 - **Soja — Pizarra Rosario (BCR, Argentina):** ARS 587.000/t em 30/12 (-0,17% no dia; +0,34% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0)
 
 Notícias que embasam a análise:
-- [USDA: oferta e demanda de farelo de soja (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0813100) — USDA FAS (API) (01/01 07:41)
-- [USDA Export Sales: farelo de soja dos EUA, semana até 24/12/2026 (China incluída)](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=901) — USDA FAS (API) (01/01 07:41)
+- [USDA: oferta e demanda de farelo de soja (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0813100) — USDA FAS (API) (01/01 10:41)
+- [USDA Export Sales: farelo de soja dos EUA, semana até 24/12/2026 (China incluída)](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=901) — USDA FAS (API) (01/01 10:41)
 - [Vietnam and the Philippines lead weekly US soybean meal purchases as corn sales reach 1.32 million tonnes](https://www.efeedlink.com/articles/vietnam-and-the-philippines-lead-weekly-us-soybean-meal-purchases-as-corn-sales-reach-1-32-million-tonnes) — eFeedLink (01/01 02:37)
-- [USDA: oferta e demanda de soja (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=2222000) — USDA FAS (API) (01/01 07:41)
-- [USDA Export Sales: soja dos EUA, semana até 24/12/2026 (China incluída)](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=801) — USDA FAS (API) (01/01 07:41)
-- [Clima nas regiões produtoras de soja e milho: chuva prevista para 7 dias](https://www.yr.no/en) — MET Norway (previsão) (01/01 07:41)
-- [Argentina: estimativas oficiais de safra de soja, milho e trigo (MAGyP)](https://datos.magyp.gob.ar/dataset/estimaciones-agricolas) — MAGyP Argentina (dados abertos) (01/01 07:41)
+- [USDA: oferta e demanda de soja (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=2222000) — USDA FAS (API) (01/01 10:41)
+- [USDA Export Sales: soja dos EUA, semana até 24/12/2026 (China incluída)](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=801) — USDA FAS (API) (01/01 10:41)
+- [Clima nas regiões produtoras de soja e milho: chuva prevista para 7 dias](https://www.yr.no/en) — MET Norway (previsão) (01/01 10:41)
+- [Argentina: estimativas oficiais de safra de soja, milho e trigo (MAGyP)](https://datos.magyp.gob.ar/dataset/estimaciones-agricolas) — MAGyP Argentina (dados abertos) (01/01 10:41)
+- [China volta a comprar soja dos EUA e se aproxima da meta de 25 milhões de toneladas](https://www.agrolink.com.br/noticias/china-volta-a-comprar-soja-dos-eua-e-se-aproxima-da-meta-de-25-milhoes-de-toneladas_522888.html) — Agrolink (01/01 09:23)
+- [Produzir soja no Brasil custa 14,8% menos que nos EUA](https://www.agrolink.com.br/noticias/custo-de-produzir-soja-no-brasil-e-14-8--menor-que-nos-eua--mas-produtividade-do-milho-americano-reduz-vantagem_522887.html) — Agrolink (01/01 09:00)
 - [Terminó el 2026 con la soja rescatada por el aceite, pero el maíz sigue bajo un feroz ataque especulativo](https://bichosdecampo.com/termino-2026-con-la-soja-rescatada-por-el-aceite-pero-el-maiz-sigue-bajo-un-feroz-ataque-especulativo/) — Bichos de Campo (31/12 16:32)
-- [El electrocardiograma de la soja en 2026: En medio de vaivenes políticos internacionales, el precio del poroto recuperó posiciones](https://bichosdecampo.com/el-electrocardiograma-de-la-soja-en-2026-en-medio-de-vaivenes-politicos-internacionales-el-precio-del-poroto-recupero-posiciones/) — Bichos de Campo (31/12 13:52)
-- [Vietnam's soybean imports climb 42.6% to 3.37 million tonnes in 11 months as wheat reaches 6.54 million tonnes](https://www.efeedlink.com/articles/vietnams-soybean-imports-climb-42-6-to-3-37-million-tonnes-in-11-months-as-wheat-reaches-6-54-million-tonnes) — eFeedLink (31/12 01:33)
 
 **C. Visão de consultoria e indicações estratégicas**
-- **Elo: Produtores Rurais (Comercialização e Hedge):** Produtores devem acompanhar a volatilidade dos preços internacionais e as cotações no físico, como os R$ 164,00/sc em Paranaguá, para planejar oportunidades de comercialização da safra 2026/27. Monitorar previsões de precipitações para as lavouras nas principais regiões produtoras [[MET Norway (previsão)]](https://www.yr.no/en).
-- **Elo: Cooperativas e Recebimento de Grãos:** Cooperativas precisam gerenciar os fluxos de recebimento e armazenagem, de olho nas estimativas oficiais de safra e nos diferenciais de base entre o interior e os portos. Acompanhar a evolução das estimativas globais do USDA para a safra 2026/27 [[USDA FAS (API)]](https://apps.fas.usda.gov/psdonline/app/index.html?produto=2222000).
-- **Elo: Indústrias Esmagadoras e Confinamentos (Farelo e Óleo):** Indústrias esmagadoras devem atentar para a margem de esmagamento, considerando o comportamento recente dos subprodutos, com o farelo cotado a US$ 341,69/t curta e o óleo a 57,58 ¢/lb. Acompanhar os dados de oferta e demanda de farelo divulgados pelo USDA [[USDA FAS (API)]](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0813100).
-- **Elo: Tradings e Visão do Trader (Basis, Spreads & CBOT):** Traders devem monitorar o comportamento dos spreads entre grão, farelo e óleo na CBOT, além das vendas líquidas de exportação dos EUA [[USDA FAS (API)]](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=801). Atenção aos diferenciais de basis nos portos brasileiros e à relação cambial com o Dólar PTAX a R$ 5,6768.
+- **Elo: Produtores Rurais (Comercialização e Hedge):** Aproveitar a vantagem competitiva de custos, que é 14,8% menor que nos EUA [[Agrolink]](https://www.agrolink.com.br/noticias/custo-de-produzir-soja-no-brasil-e-14-8--menor-que-nos-eua--mas-produtividade-do-milho-americano-reduz-vantagem_522887.html), para travar margens. Monitorar as chuvas de 53 mm em Sorriso e 77 mm em Rio Verde [[MET Norway (previsão)]](https://www.yr.no/en) para garantir a produtividade da safra.
+- **Elo: Cooperativas e Recebimento de Grãos:** Gerenciar a divergência de preços entre Paranaguá e o interior [soja_paranagua]. O volume de exportação de 118 milhões de toneladas [[USDA FAS (API)]](https://apps.fas.usda.gov/psdonline/app/index.html?produto=2222000) demanda atenção redobrada na logística de recebimento.
+- **Elo: Indústrias Esmagadoras e Confinamentos (Farelo e Óleo):** Acompanhar a produção de farelo de 50 milhões de toneladas [[USDA FAS (API)]](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0813100) e a demanda chinesa [[Agrolink]](https://www.agrolink.com.br/noticias/china-volta-a-comprar-soja-dos-eua-e-se-aproxima-da-meta-de-25-milhoes-de-toneladas_522888.html). O farelo apresentou 2 altas seguidas [farelo_cbot], sugerindo oportunidade de margem.
+- **Elo: Tradings e Visão do Trader (Basis, Spreads & CBOT):** Monitorar o fluxo de vendas líquidas de 1.127,9 mil toneladas [[USDA FAS (API)]](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=801) e a meta chinesa de 25 milhões de toneladas [[Agrolink]](https://www.agrolink.com.br/noticias/china-volta-a-comprar-soja-dos-eua-e-se-aproxima-da-meta-de-25-milhoes-de-toneladas_522888.html). Operar spreads de basis entre CBOT e físico [soja_b3].
 
-### 🌽🌾 Complexo Milho, Sorgo, Trigo e Coprodutos (Etanol e DDG/DDGS) — Milho recua em Chicago e B3 opera em alta no final de ano
+### 🌽🌾 Complexo Milho, Sorgo, Trigo e Coprodutos (Etanol e DDG/DDGS) — Milho B3 sustenta altas enquanto físico recua; trigo mantém estabilidade no mercado interno
 
-**Viés de mercado:** Viés neutro para o complexo milho e trigo, monitorando a evolução climática nas regiões produtoras e os relatórios de oferta e demanda.
+**Viés de mercado:** Neutro com viés de cautela, observando a divergência entre o físico doméstico e a curva futura da B3.
 
-**A. Resumo executivo.** As cotações do milho fecharam em baixa na bolsa de Chicago, com o contrato de 1º vencimento cotado a US$ 4,4401/bu, queda de 0,39% [milho_cbot, N21]. No mercado interno, o milho em Campinas-SP registrou R$ 66,50/sc, recuando 0,75% [milho_campinas]. Em contrapartida, os contratos futuros na B3 subiram, com o 1º vencimento a R$ 67,80/sc e o 2º a R$ 73,70/sc [milho_b3, milho_b3_2]. O trigo na CBOT avançou 0,50% para US$ 5,5100/bu [trigo_cbot], ao passo que os preços físicos em Ponta Grossa-PR mantiveram-se estáveis em R$ 1.600,00/t [trigo_parana]. As estimativas do USDA apontam safra mundial de milho de 1.282,1 mi t e de trigo de 829,2 mi t [N19, N24].
+**A. Resumo executivo.** O mercado de milho apresenta comportamento misto: enquanto o físico em Campinas recuou 0,75% na semana para R$ 66,50/sc, os contratos futuros na B3 sustentaram a 2ª alta seguida, com o 1º vencimento a R$ 67,80/sc [milho_b3]. Em Chicago, o milho recuou 0,67% na semana [milho_cbot], pressionado pelo cenário global de oferta, com o USDA estimando produção mundial de 1.282,1 mi t [[USDA FAS (API)]](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0440000). No trigo, o CBOT subiu 0,50% no dia, apesar da queda semanal de 0,41% [trigo_cbot], enquanto os preços no Paraná e RS mantiveram estabilidade [trigo_parana, trigo_rs]. O cenário argentino ganha atenção com a projeção de 26 mi t de trigo [[Agrolink]](https://www.agrolink.com.br/noticias/safra-de-trigo-argentina-salta-para-26-milhoes-de-t_522893.html) e estimativas de safra de milho em 57 mi t [N17, N25]. A demanda por milho segue competitiva frente ao trigo forrageiro, conforme observado nas Filipinas [[eFeedLink]](https://www.efeedlink.com/articles/philippine-feed-wheat-use-forecast-to-fall-almost-6-as-imported-corn-keeps-price-edge).
 
 **B. Detalhamento com dados e links**
 - **Milho CBOT — 1º vencimento:** US$ 4,4401/bu em 30/12 (-0,39% no dia; -0,67% na semana; 0,00% no mês) — [BCR – Bolsa de Comercio de Rosario](https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-internacionales-1)
@@ -141,28 +141,28 @@ Notícias que embasam a análise:
 - **Trigo — Porto Alegre-RS (CIF):** R$ 1.480,00/t em 30/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/trigo/)
 
 Notícias que embasam a análise:
-- [Argentina: estimativas oficiais de safra de soja, milho e trigo (MAGyP)](https://datos.magyp.gob.ar/dataset/estimaciones-agricolas) — MAGyP Argentina (dados abertos) (01/01 07:41)
-- [USDA: oferta e demanda de trigo (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0410000) — USDA FAS (API) (01/01 07:41)
-- [USDA Export Sales: trigo dos EUA, semana até 24/12/2026 (China incluída)](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=107) — USDA FAS (API) (01/01 07:41)
+- [Argentina: estimativas oficiais de safra de soja, milho e trigo (MAGyP)](https://datos.magyp.gob.ar/dataset/estimaciones-agricolas) — MAGyP Argentina (dados abertos) (01/01 10:41)
+- [USDA: oferta e demanda de trigo (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0410000) — USDA FAS (API) (01/01 10:41)
+- [USDA Export Sales: trigo dos EUA, semana até 24/12/2026 (China incluída)](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=107) — USDA FAS (API) (01/01 10:41)
 - [Soja e milho fecham em queda na bolsa de Chicago; trigo sobe](https://globorural.globo.com/cotacoes/noticia/2026/12/soja-e-milho-fecham-em-queda-na-bolsa-de-chicago-trigo-sobe.ghtml) — Globo Rural (30/12 23:49)
 - [Philippine feed wheat use forecast to fall almost 6% as imported corn keeps price edge](https://www.efeedlink.com/articles/philippine-feed-wheat-use-forecast-to-fall-almost-6-as-imported-corn-keeps-price-edge) — eFeedLink (01/01 02:06)
 - [Safra de trigo argentina salta para 26 milhões de t](https://www.agrolink.com.br/noticias/safra-de-trigo-argentina-salta-para-26-milhoes-de-t_522893.html) — Agrolink (31/12 06:47)
-- [USDA: oferta e demanda de milho (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0440000) — USDA FAS (API) (01/01 07:41)
-- [USDA Export Sales: milho dos EUA, semana até 24/12/2026 (China incluída)](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=401) — USDA FAS (API) (01/01 07:41)
-- [Clima nas regiões produtoras de soja e milho: chuva prevista para 7 dias](https://www.yr.no/en) — MET Norway (previsão) (01/01 07:41)
-- [Terminó el 2026 con la soja rescatada por el aceite, pero el maíz sigue bajo un feroz ataque especulativo](https://bichosdecampo.com/termino-2026-con-la-soja-rescatada-por-el-aceite-pero-el-maiz-sigue-bajo-un-feroz-ataque-especulativo/) — Bichos de Campo (31/12 16:32)
+- [USDA: oferta e demanda de milho (2026/27) — EUA, Brasil, Argentina e China](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0440000) — USDA FAS (API) (01/01 10:41)
+- [USDA Export Sales: milho dos EUA, semana até 24/12/2026 (China incluída)](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=401) — USDA FAS (API) (01/01 10:41)
+- [Clima nas regiões produtoras de soja e milho: chuva prevista para 7 dias](https://www.yr.no/en) — MET Norway (previsão) (01/01 10:41)
+- [Consumo de ovos deve chegar a 312 por brasileiro em 2027](https://www.agrolink.com.br/noticias/perspec-2027-ovos-cepea--maior-oferta-pode-manter-cotacoes-pressionadas_522886.html) — Agrolink (01/01 08:12)
 
 **C. Visão de consultoria e indicações estratégicas**
-- **Elo: Produtores de Milho, Sorgo e Trigo:** Acompanhar a evolução climática nas lavouras, que recebem previsões de chuva nas principais regiões produtoras nos próximos dias [[MET Norway (previsão)]](https://www.yr.no/en). Avaliar as oportunidades de comercialização frente aos patamares vigentes de preços físicos e futuros.
-- **Elo: Cooperativas e Sementeiras:** Monitorar os estoques e a movimentação logística regional para o recebimento da safra, considerando as projeções oficiais de produção para o ciclo atual [[MAGyP Argentina (dados abertos)]](https://datos.magyp.gob.ar/dataset/estimaciones-agricolas).
-- **Elo: Moinhos, Granjas (Frango, Ovos, Suínos) e Confinamentos:** Gerenciar os custos de aquisição de matéria-prima para ração, de olho na competitividade entre o milho e coprodutos no mercado internacional e doméstico [[eFeedLink]](https://www.efeedlink.com/articles/philippine-feed-wheat-use-forecast-to-fall-almost-6-as-imported-corn-keeps-price-edge).
-- **Elo: Tradings e Visão do Trader (B3 vs. CBOT):** Observar o spread calendário na B3, atualmente em R$ 5,90/sc entre o 2º e o 1º vencimento, e monitorar o fluxo de exportações e vendas líquidas semanais do USDA [[USDA FAS (API)]](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=401).
+- **Elo: Produtores de Milho, Sorgo e Trigo:** Atenção à divergência entre o físico, que cedeu 0,75% na semana, e a B3. Monitorar as condições climáticas, com chuvas previstas de 53 mm em Sorriso e 77 mm em Rio Verde nos próximos 7 dias [[MET Norway (previsão)]](https://www.yr.no/en).
+- **Elo: Cooperativas e Sementeiras:** O mercado de trigo mostra estabilidade nos preços FOB/CIF. A safra argentina de 26 mi t [[Agrolink]](https://www.agrolink.com.br/noticias/safra-de-trigo-argentina-salta-para-26-milhoes-de-t_522893.html) e as estimativas de produção global do USDA [[USDA FAS (API)]](https://apps.fas.usda.gov/psdonline/app/index.html?produto=0410000) limitam o potencial de alta nos prêmios de exportação.
+- **Elo: Moinhos, Granjas (Frango, Ovos, Suínos) e Confinamentos:** O consumo de ovos deve crescer 2,6% em 2027 [[Agrolink]](https://www.agrolink.com.br/noticias/perspec-2027-ovos-cepea--maior-oferta-pode-manter-cotacoes-pressionadas_522886.html), sustentando a demanda por ração. O milho segue como opção competitiva frente ao trigo forrageiro, conforme tendência observada no mercado internacional [[eFeedLink]](https://www.efeedlink.com/articles/philippine-feed-wheat-use-forecast-to-fall-almost-6-as-imported-corn-keeps-price-edge).
+- **Elo: Tradings e Visão do Trader (B3 vs. CBOT):** O spread calendário na B3 está em R$ 5,90/sc. Observar o fluxo de exportação dos EUA, com compromissos acumulados de milho em 37.844,5 mil t [[USDA FAS (API)]](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=401) e trigo em 15.638,4 mil t [[USDA FAS (API)]](https://apps.fas.usda.gov/export-sales/esrd1.html?produto=107).
 
-### ☁️ Complexo Algodão e Coprodutos (Pluma, Caroço e Farelo) — Complexo Algodão: Estabilidade no Físico e Alta em Nova York
+### ☁️ Complexo Algodão e Coprodutos (Pluma, Caroço e Farelo) — Pluma em Rondonópolis fecha a 434,00 ¢R$/lb e caroço na Bahia abre a R$ 953,33/t
 
-**Viés de mercado:** Viés neutro para o mercado físico com ponto de atenção para os diferenciais de preço regionais.
+**Viés de mercado:** Mercado físico em estabilidade técnica com suporte externo de Nova York no radar.
 
-**A. Resumo executivo.** O mercado de algodão e coprodutos apresenta estabilidade nas principais praças físicas no início de janeiro. O algodão em pluma em Rondonópolis-MT fechou a 434,00 ¢R$/lb, mantendo variação de 0,00% na semana e no mês. No mercado de caroço de algodão, a praça de Mato Grosso registra R$ 721,00/t, com dado desatualizado desde 18/12, enquanto o Oeste da Bahia opera a R$ 953,33/t, gerando um spread de R$ 232,33/t entre as regiões. No cenário internacional, os preços do café e do algodão fecharam a sessão em alta na bolsa de Nova York [[Globo Rural]](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-algodao-fecham-em-alta-na-bolsa-de-nova-york.ghtml). A taxa de câmbio PTAX encerrou cotada a R$ 5,6768.
+**A. Resumo executivo.** O mercado doméstico de algodão abre o período com estabilidade nos principais polos. Em Rondonópolis-MT, o algodão em pluma manteve o valor de 434,00 ¢R$/lb em 30/12, sem variação no dia (0,00%), na semana (0,00%) e no mês (0,00%). No cenário internacional, a sessão de 30/12 na bolsa de Nova York encerrou em alta para o algodão [[Globo Rural]](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-algodao-fecham-em-alta-na-bolsa-de-nova-york.ghtml). Para os coprodutos, o caroço de algodão no Oeste da Bahia marcou R$ 953,33/t em 01/01, registrando variação de 0,00% ante 31/12. O spread entre Bahia e Mato Grosso ficou em R$ 232,33/t, com a praça mato-grossense permanecendo desatualizada desde 18/12, quando cotou R$ 721,00/t em sua terceira alta seguida. A PTAX fechou 31/12 em R$ 5,6768.
 
 **B. Detalhamento com dados e links**
 - **Algodão em pluma — Rondonópolis-MT:** 434,00 ¢R$/lb em 30/12 (0,00% no dia; 0,00% na semana; 0,00% no mês) — [Canal Rural](https://www.canalrural.com.br/cotacoes/algodao/)
@@ -173,16 +173,16 @@ Notícias que embasam a análise:
 - [Café e algodão fecham em alta na bolsa de Nova York](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-algodao-fecham-em-alta-na-bolsa-de-nova-york.ghtml) — Globo Rural (30/12 23:45)
 
 **C. Visão de consultoria e indicações estratégicas**
-- **Elo: Produtores Rurais (Cotonicultores):** Os cotonicultores devem monitorar a oscilação internacional e os custos de insumos. A pluma em Rondonópolis-MT está cotada a 434,00 ¢R$/lb sem variação recente. O ambiente externo mostra suporte com alta em Nova York [[Globo Rural]](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-algodao-fecham-em-alta-na-bolsa-de-nova-york.ghtml).
-- **Elo: Algodoeiras e Cooperativas:** As algodoeiras observam a estabilidade nos preços da pluma e a manutenção dos coprodutos. O caroço em Mato Grosso está em R$ 721,00/t e na Bahia em R$ 953,33/t. Acompanhe a liquidez regional e os estoques de passagem.
-- **Elo: Indústrias e Confinamentos (Caroço e Farelo de Algodão):** Confinadores devem atentar para o spread elevado entre o caroço na Bahia e em Mato Grosso, que atinge R$ 232,33/t. O insumo em Mato Grosso acumula três altas seguidas no último registro oficial, embora com dado desatualizado de 18/12.
-- **Elo: Tradings e Visão do Trader (ICE NY & Câmbio):** Traders monitoram o fechamento positivo do algodão em Nova York [[Globo Rural]](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-algodao-fecham-em-alta-na-bolsa-de-nova-york.ghtml) em conjunto com a taxa de câmbio PTAX a R$ 5,6768. Operações de arbitragem devem considerar a liquidez reduzida de fim de ano e os diferenciais de basis.
+- **Elo: Produtores Rurais (Cotonicultores):** Com a pluma em Rondonópolis cotada a 434,00 ¢R$/lb, o produtor deve acompanhar os reflexos dos ganhos recentes em Nova York [[Globo Rural]](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-algodao-fecham-em-alta-na-bolsa-de-nova-york.ghtml). O momento pede atenção ao planejamento de fixações e monitoramento do câmbio PTAX em R$ 5,6768. Para os coprodutos, a sustentação do caroço oferece suporte na receita auxiliar da safra.
+- **Elo: Algodoeiras e Cooperativas:** A gestão comercial de subprodutos precisa avaliar as disparidades regionais de originação. O caroço no Oeste da Bahia opera estável em R$ 953,33/t, enquanto a praça de Mato Grosso não possui atualização verificada desde 18/12 (R$ 721,00/t). O spread entre as regiões segue em R$ 232,33/t, impactando o direcionamento das entregas.
+- **Elo: Indústrias e Confinamentos (Caroço e Farelo de Algodão):** Compradores de caroço de algodão encontram estabilidade nas cotações no Oeste da Bahia a R$ 953,33/t em 01/01. As indústrias e confinadores devem calibrar compras considerando a defasagem dos números de Mato Grosso, cuja última cotação foi de R$ 721,00/t em 18/12. Recomenda-se manter o abastecimento regular para dietas e processamento.
+- **Elo: Tradings e Visão do Trader (ICE NY & Câmbio):** O fechamento positivo em Nova York no dia 30/12 dá suporte às margens teóricas de exportação [[Globo Rural]](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-algodao-fecham-em-alta-na-bolsa-de-nova-york.ghtml). Com o dólar PTAX a R$ 5,6768 e variação semanal de -0,02%, a formação de preços no mercado interno em Rondonópolis (434,00 ¢R$/lb) demanda acompanhamento do fluxo de liquidez no retorno das praças.
 
-### ☕🐂 Complexo Café (Arábica & Robusta) e Pecuária — Café recua com NY e câmbio, enquanto boi gordo rompe R$ 400/@
+### ☕🐂 Complexo Café (Arábica & Robusta) e Pecuária — Café varia com NY e boi gordo sustenta alta em SP a R$ 400,00/@
 
-**Viés de mercado:** Viés baixista para o café devido à pressão externa e valorização cambial, e altista para o boi gordo sustentado por oferta restrita e máximas históricas.
+**Viés de mercado:** Viés misto para o café pressionado por câmbio e lavouras no Brasil e Vietnã, enquanto a pecuária mantém viés de alta devido à oferta restrita.
 
-**A. Resumo executivo.** O complexo de café encerrou o ano com viés de baixa nas bolsas internacionais e no mercado físico nacional, pressionado pelas boas condições de colheita no Brasil e no Vietnã, além da desvalorização do real frente ao dólar que estimula as vendas de exportadores [N28, N9]. O café arábica no Sul de Minas (Cepea) fechou cotado a R$ 1.845,00/sc, acumulando queda de 2,64% na semana. No mercado de pecuária, o boi gordo em São Paulo-SP atingiu a marca histórica de R$ 400,00/@ em 30/12, com alta diária de 1,27%, liderando as valorizações das commodities agrícolas em 2026 [N27, N29]. Os contratos futuros na B3 acompanharam o movimento de alta, fechando a R$ 397,15/@ [[Farmnews]](https://www.farmnews.com.br/mercado/preco-do-boi-gordo-rompe-r400-e-futuros-fecham-2026-nas-maximas/).
+**A. Resumo executivo.** O mercado de café arábica encerrou o final de dezembro com pressões internacionais e domésticas. Na bolsa de Nova York, os contratos recuaram na última sessão do ano, refletindo a desvalorização do real e as condições consideradas boas para as colheitas no Brasil e no Vietnã [N29, N10]. No mercado físico brasileiro, o café arábica em Sul de Minas-MG fechou a R$ 1.845,00/sc, enquanto em Manhuaçu-MG registrou R$ 1.709,00/sc em 01/01. No complexo pecuário, o boi gordo em São Paulo-SP atingiu R$ 400,00/@ em 30/12, com alta de +1,27%, apoiado por uma oferta mais ajustada de animais e pela necessidade de recomposição de rebanhos [[Agrolink]](https://www.agrolink.com.br/noticias/perspec-2027-boi-cepea--oferta-mais-restrita-pode-sustentar-precos-em-2027--custos-preocupam_522885.html). Na B3, o boi gordo para o 1º vencimento fechou a R$ 397,15/@ [[Pro Farmer]](https://www.profarmer.com/news/agriculture-news/your-pro-farmer-newsletter-january-2-2027-now-available).
 
 **B. Detalhamento com dados e links**
 - **Café Arábica B3 (ICF) — 1º vencimento:** US$ 354,00/sc em 30/12 (+0,27% no dia; -3,12% na semana; 0,00% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
@@ -193,22 +193,22 @@ Notícias que embasam a análise:
 - **Boi Gordo B3 (BGI) — 1º vencimento:** R$ 397,15/@ em 30/12 (+0,27% no dia; +0,61% na semana; 0,00% no mês) — [B3 Agro](https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/boletins-diarios/pesquisa-por-pregao/pesquisa-por-pregao/)
 
 Notícias que embasam a análise:
-- [Preço do boi gordo, bezerro, milho e soja em 2026](https://www.farmnews.com.br/mercado/preco-do-boi-gordo-bezerro-milho-e-soja-em-2026/) — Farmnews (31/12 08:51)
 - [Café arábica cai na última sessão do ano na bolsa de Nova York](https://globorural.globo.com/agricultura/noticia/2026/12/cafe-arabica-cai-na-ultima-sessao-do-ano-na-bolsa-de-nova-york.ghtml) — Globo Rural (31/12 18:37)
 - [Café e algodão fecham em alta na bolsa de Nova York](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-algodao-fecham-em-alta-na-bolsa-de-nova-york.ghtml) — Globo Rural (30/12 23:45)
-- [Preço do boi gordo rompe R$400 e futuros fecham 2026 nas máximas](https://www.farmnews.com.br/mercado/preco-do-boi-gordo-rompe-r400-e-futuros-fecham-2026-nas-maximas/) — Farmnews (31/12 07:00)
+- [Oferta restrita pode sustentar preços do boi em 2027](https://www.agrolink.com.br/noticias/perspec-2027-boi-cepea--oferta-mais-restrita-pode-sustentar-precos-em-2027--custos-preocupam_522885.html) — Agrolink (01/01 07:34)
 - [USDA launches price risk cover for retained beef heifers from 31 March 2027 under BRAND initiative](https://www.efeedlink.com/articles/usda-launches-price-risk-cover-for-retained-beef-heifers-from-31-march-2027-under-brand-initiative) — eFeedLink (01/01 02:34)
 - [Café e cacau operam em baixa na bolsa de NY no último dia de 2027](https://globorural.globo.com/cotacoes/noticia/2026/12/cafe-e-cacau-operam-em-baixa-na-bolsa-de-ny-no-ultimo-dia-de-2027.ghtml) — Globo Rural (31/12 13:25)
 - [Vietnam's Ho Chi Minh City police bust ring that sold 54 tonnes of pork disguised as beef](https://www.efeedlink.com/articles/vietnams-ho-chi-minh-city-police-bust-ring-that-sold-54-tonnes-of-pork-disguised-as-beef) — eFeedLink (01/01 02:02)
 - [Governo libera dois fungicidas contra vassoura-de-bruxa da mandioca](https://globorural.globo.com/agricultura/noticia/2026/12/governo-libera-dois-fungicidas-contra-vassoura-de-bruxa-da-mandioca.ghtml) — Globo Rural (31/12 13:26)
-- [Lula confirma Domingos Neto como novo ministro da Agricultura](https://agfeed.com.br/economia/lula-confirma-domingos-neto-como-novo-ministro-da-agricultura) — AgFeed (30/12 20:09)
+- [ABIEC apoia reação do Brasil ao protecionismo europeu](https://www.agrolink.com.br/noticias/abiec-apoia-reacao-do-brasil-ao-protecionismo-europeu_522891.html) — Agrolink (31/12 05:58)
 - [Your Pro Farmer newsletter (January 2, 2027) is now available](https://www.profarmer.com/news/agriculture-news/your-pro-farmer-newsletter-january-2-2027-now-available) — Pro Farmer (31/12 14:29)
+- [Rains ahead of the Christmas holiday brought drought relief to Southeastern U.S.](https://www.profarmer.com/news/agriculture-news/rains-ahead-christmas-holiday-bring-drought-relief-southeastern-u-s) — Pro Farmer (31/12 12:29)
 
 **C. Visão de consultoria e indicações estratégicas**
-- **Elo: Cafeicultores (Matas de Minas, Cerrado e Sul de Minas):** Com o arábica cotado a R$ 1.845,00/sc no Sul de Minas e R$ 1.709,00/sc em Manhuaçu-MG, os produtores devem avaliar o diferencial regional de R$ 136,00/sc para travar margens diante da pressão de baixa nas bolsas internacionais. Monitore as condições climáticas e o avanço das lavouras no Brasil.
-- **Elo: Cooperativas de Café e Exportadores:** A desvalorização do real e a queda nas cotações de Nova York exigem cautela na gestão de fluxo de exportação e formação de preços para os cooperados. Utilize estratégias com derivativos para proteção contra a volatilidade cambial e de preços externos.
-- **Elo: Pecuaristas e Confinamentos:** Com o boi gordo negociado a R$ 400,00/@ em São Paulo-SP, o momento é favorável para otimizar o giro de confinamento e garantir margens elevadas. Acompanhe os custos de reposição do bezerro e as ferramentas de proteção de preço na B3.
-- **Elo: Tradings, Frigoríficos e Trader (B3 Boi & ICE Café):** O mercado futuro de boi gordo na B3 fechou a R$ 397,15/@, refletindo o cenário de preços firmes no físico. No café, monitore as arbitragens entre os contratos da B3 (US$ 354,00/sc) e as bolsas internacionais, operando o fluxo direcional conforme a volatilidade do câmbio PTAX.
+- **Elo: Cafeicultores (Matas de Minas, Cerrado e Sul de Minas):** Acompanhem a volatilidade das cotações físicas, com o arábica em Sul de Minas a R$ 1.845,00/sc e Manhuaçu a R$ 1.709,00/sc. Monitore as condições climáticas e os efeitos do El Niño nas lavouras produtoras.
+- **Elo: Cooperativas de Café e Exportadores:** Observe a pressão exercida pela desvalorização do real e pelo comportamento das bolsas internacionais, que incentivam a comercialização do produto brasileiro.
+- **Elo: Pecuaristas e Confinamentos:** Aproveite o patamar elevado do boi gordo em São Paulo a R$ 400,00/@, sustentado pela restrição de oferta e perspectiva de recomposição de rebanhos ao longo de 2027.
+- **Elo: Tradings, Frigoríficos e Trader (B3 Boi & ICE Café):** Gerencie o risco direcional diante da alta do boi gordo B3 a R$ 397,15/@ e das oscilações dos contratos de café em Nova York e na B3 (US$ 354,00/sc).
 
 ---
 
@@ -216,15 +216,15 @@ Notícias que embasam a análise:
 
 | Ativo | Ref. abertura da semana | Atual | Variação (WTD) | Destaque |
 |---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,6779 | R$ 5,6768 | -0,02% | O dólar PTAX registrou variação de -0,02% desde o dia 24/12, encerrando o período cotado a R$ 5,6768. |
-| Petróleo WTI | US$ 83,18/bbl | US$ 80,90/bbl | -2,74% | O petróleo WTI recuou 2,74% desde o dia 24/12, fechando a US$ 80,90/bbl em meio a sequências de baixa. |
-| Soja Paranaguá-PR | R$ 166,00/sc | R$ 164,00/sc | -1,20% | A soja em Paranaguá registrou variação de -1,20% desde 23/12, fechando a semana a R$ 164,00/sc. |
-| Soja CBOT | US$ 12,8476/bu | US$ 12,6628/bu | -1,44% | A Soja CBOT acumulou baixa de -1,44% desde 23/12, encerrando o período a US$ 12,6628/bu. |
-| Milho Campinas-SP | R$ 67,00/sc | R$ 66,50/sc | -0,75% | O milho em Campinas registrou variação semanal de -0,75% (−R$ 0,50/sc) desde 23/12. |
-| Trigo Ponta Grossa-PR | R$ 1.600,00/t | R$ 1.600,00/t | 0,00% | O trigo em Ponta Grossa manteve variação semanal de 0,00% (R$ 0,00/t) desde 23/12. |
-| Algodão pluma MT | 434,00 ¢R$/lb | 434,00 ¢R$/lb | 0,00% | A variação semanal foi de 0,00% (0,00 ¢R$/lb) desde 23/12, refletindo a calmaria nos negócios locais. |
-| Café Sul de Minas | R$ 1.895,00/sc | R$ 1.845,00/sc | -2,64% | O café arábica no Sul de Minas recuou 2,64% na semana, acumulando queda de R$ 50,00/sc desde 23/12. |
-| Boi gordo SP | R$ 395,00/@ | R$ 400,00/@ | +1,27% | O boi gordo em São Paulo subiu 1,27% na semana, registrando ganho de R$ 5,00/@ desde 23/12. |
+| Dólar PTAX (USD/BRL) | R$ 5,6779 | R$ 5,6768 | -0,02% | A variação semanal foi de -0,02%, mantendo a estabilidade no fechamento do ano. |
+| Petróleo WTI | US$ 83,18/bbl | US$ 80,90/bbl | -2,74% | O ativo acumulou queda de 2,74% na semana, pressionado por 4 quedas seguidas. |
+| Soja Paranaguá-PR | R$ 166,00/sc | R$ 164,00/sc | -1,20% | A queda de 1,20% na semana reflete a pressão vendedora de fim de ano e ajustes de mercado. |
+| Soja CBOT | US$ 12,8476/bu | US$ 12,6628/bu | -1,44% | A desvalorização de 1,44% na semana indica um movimento de realização de lucros no mercado internacional. |
+| Milho Campinas-SP | R$ 67,00/sc | R$ 66,50/sc | -0,75% | Queda semanal de 0,75% refletindo pressão de oferta no mercado físico. |
+| Trigo Ponta Grossa-PR | R$ 1.600,00/t | R$ 1.600,00/t | 0,00% | Estabilidade semanal de 0,00% mantendo os preços em R$ 1.600,00/t. |
+| Algodão pluma MT | 434,00 ¢R$/lb | 434,00 ¢R$/lb | 0,00% | A variação semanal de 0,00% desde 23/12 reflete a postura cautelosa das partes negociadoras no fechamento do ano. |
+| Café Sul de Minas | R$ 1.895,00/sc | R$ 1.845,00/sc | -2,64% | O café arábica em Sul de Minas registrou variação de -2,64% (−R$ 50,00/sc) desde 23/12. |
+| Boi gordo SP | R$ 395,00/@ | R$ 400,00/@ | +1,27% | O boi gordo em São Paulo registrou alta de +1,27% (+R$ 5,00/@) desde 23/12. |
 
 ---
 
@@ -232,14 +232,14 @@ Notícias que embasam a análise:
 
 | Ativo | Ref. início do mês | Atual | Variação (MTD) | Leitura |
 |---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,6768 | R$ 5,6768 | 0,00% | O dólar PTAX fechou o mês com variação de 0,00% desde 31/12, mantendo patamares estáveis no período. |
-| Petróleo WTI | US$ 80,90/bbl | US$ 80,90/bbl | 0,00% | O petróleo WTI registrou variação de 0,00% desde 29/12, sustentando o patamar de US$ 80,90/bbl no encerramento mensal. |
-| Soja Paranaguá-PR | R$ 164,00/sc | R$ 164,00/sc | 0,00% | A soja em Paranaguá apresentou variação de 0,00% desde o início do mês, cotada a R$ 164,00/sc em 30/12. |
-| Soja Uberlândia-MG | R$ 149,50/sc | R$ 149,50/sc | 0,00% | A soja em Uberlândia registrou variação de 0,00% no mês, mantendo-se em R$ 149,50/sc. |
-| Milho Campinas-SP | R$ 66,50/sc | R$ 66,50/sc | 0,00% | O acumulado do mês apresenta variação de 0,00% (R$ 0,00/sc) desde 30/12. |
-| Trigo Ponta Grossa-PR | R$ 1.600,00/t | R$ 1.600,00/t | 0,00% | O acumulado do mês apresenta variação de 0,00% (R$ 0,00/t) desde 30/12. |
-| Café Manhuaçu-MG (Matas de Minas) | R$ 1.709,00/sc | R$ 1.709,00/sc | 0,00% | O café arábica em Manhuaçu registrou variação de 0,00% no mês, mantendo estabilidade no período. |
-| Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | O boi gordo em São Paulo registrou variação de 0,00% no acumulado do mês, sustentado pelo patamar de R$ 400,00/@. |
+| Dólar PTAX (USD/BRL) | R$ 5,6768 | R$ 5,6768 | 0,00% | O mês encerrou com variação de 0,00%, sem alteração verificada no período. |
+| Petróleo WTI | US$ 80,90/bbl | US$ 80,90/bbl | 0,00% | O mês encerrou com variação de 0,00%, sem alteração verificada no período. |
+| Soja Paranaguá-PR | R$ 164,00/sc | R$ 164,00/sc | 0,00% | Preços estáveis (0,00%) no início do mês, aguardando definição de fluxo. |
+| Soja Uberlândia-MG | R$ 149,50/sc | R$ 149,50/sc | 0,00% | Mercado sem variação (0,00%) no início do mês, mantendo patamar de 149,50 R$/sc. |
+| Milho Campinas-SP | R$ 66,50/sc | R$ 66,50/sc | 0,00% | Acumulado do mês estável em 0,00%. |
+| Trigo Ponta Grossa-PR | R$ 1.600,00/t | R$ 1.600,00/t | 0,00% | Acumulado do mês estável em 0,00%. |
+| Café Manhuaçu-MG (Matas de Minas) | R$ 1.709,00/sc | R$ 1.709,00/sc | 0,00% | O café em Manhuaçu iniciou o mês com variação de 0,00% (R$ 0,00/sc) desde 31/12. |
+| Boi gordo SP | R$ 400,00/@ | R$ 400,00/@ | 0,00% | O boi gordo em São Paulo registrou variação mensal de 0,00% (R$ 0,00/@) desde 30/12. |
 
 _Série diária dos últimos 21 pregões no painel (gráfico mensal). Pregões sem cotação ficam em branco — nada é interpolado._
 
@@ -251,27 +251,27 @@ As faixas são calculadas pelo sistema a partir da volatilidade recente (bandas 
 
 | Ativo | Base atual | Alvo curto prazo / auditoria | Cenário base (mês) | Altista / Baixista | Gatilho |
 |---|---|---|---|---|---|
-| Dólar PTAX (USD/BRL) | R$ 5,6768 (Banco Central do Brasil, 31/12) · Track record: 15/22 bandas acertadas (68,2%) | R$ 5,5846 – R$ 5,7705 até 08/01 (banda ±1,0σ) · Última aferição (30/12): 5,6768 ✅ dentro da banda 5,5934–5,9307 | R$ 5,6768 (29/01) | 📈 R$ 5,8658 (+1,0σ) / 📉 R$ 5,4939 (−1,0σ) | Mudanças abruptas nos fluxos cambiais externos ou revisões nas expectativas para a taxa Selic de 13,75% a.a. · Método: banda de volatilidade (σ diário 0,73%, 70 pregões no histórico). |
-| Petróleo WTI | US$ 80,90/bbl (FRED (Fed de St. Louis), 29/12) · Track record: 2/4 bandas acertadas (50,0%) | US$ 73,82/bbl – US$ 83,41/bbl até 08/01 (banda ±1,0σ, viés de baixa) · Última aferição (23/12): 84,02 ❌ fora da banda 72,85–82,94 | US$ 76,41/bbl (29/01) | 📈 US$ 85,66/bbl (+1,0σ) / 📉 US$ 68,15/bbl (−1,0σ) | Choques geopolíticos globais ou revisões significativas na demanda energética informada pela EIA. · Método: banda de volatilidade (σ diário 2,49%, 87 pregões no histórico). |
-| Soja Paranaguá-PR | R$ 164,00/sc (Canal Rural, 30/12) · Track record: 8/16 bandas acertadas (50,0%) | R$ 160,66/sc – R$ 167,41/sc até 08/01 (banda ±1,0σ) · Última aferição (30/12): 163,00 ❌ fora da banda 164,15–169,90 | R$ 164,00/sc (29/01) | 📈 R$ 170,88/sc (+1,0σ) / 📉 R$ 157,39/sc (−1,0σ) | Alterações expressivas na paridade de exportação, oscilações cambiais acentuadas na taxa PTAX ou revisões drásticas nos volumes de escoamento portuário. · Método: banda de volatilidade (σ diário 0,92%, 27 pregões no histórico). |
-| Milho Campinas-SP | R$ 66,50/sc (Canal Rural, 30/12) · Track record: 12/16 bandas acertadas (75,0%) | R$ 65,94/sc – R$ 67,07/sc até 08/01 (banda ±1,0σ) · Última aferição (30/12): 66,50 ✅ dentro da banda 66,33–67,67 | R$ 66,50/sc (29/01) | 📈 R$ 67,64/sc (+1,0σ) / 📉 R$ 65,38/sc (−1,0σ) | Mudanças drásticas nas condições climáticas ou revisão abrupta nos números de oferta e demanda global pelo USDA. · Método: banda de volatilidade (σ diário 0,38%, 26 pregões no histórico). |
-| Trigo Ponta Grossa-PR | R$ 1.600,00/t (Canal Rural, 30/12) · Track record: 8/11 bandas acertadas (72,7%) | R$ 1.580,36/t – R$ 1.619,89/t até 08/01 (banda ±1,0σ) · Última aferição (30/12): 1.600,00 ✅ dentro da banda 1.579,50–1.620,77 | R$ 1.600,00/t (29/01) | 📈 R$ 1.640,02/t (+1,0σ) / 📉 R$ 1.560,95/t (−1,0σ) | Oscilações firmes na paridade de importação ou variações expressivas nas cotações internacionais do cereal em Chicago. · Método: banda de volatilidade (σ diário 0,55%, 26 pregões no histórico). |
-| Algodão pluma MT | 434,00 ¢R$/lb (Canal Rural, 30/12) · Track record: 11/11 bandas acertadas (100,0%) | 428,53 ¢R$/lb – 439,54 ¢R$/lb até 08/01 (banda ±1,0σ) · Última aferição (30/12): 434,00 ✅ dentro da banda 424,40–443,81 | 434,00 ¢R$/lb (29/01) | 📈 445,14 ¢R$/lb (+1,0σ) / 📉 423,13 ¢R$/lb (−1,0σ) | Movimentos direcionais expressivos na bolsa de NY ou oscilações cambiais relevantes que alterem a paridade de exportação. · Método: banda de volatilidade (σ diário 0,57%, 26 pregões no histórico). |
-| Café Sul de Minas | R$ 1.845,00/sc (Canal Rural, 30/12) · Track record: 12/16 bandas acertadas (75,0%) | R$ 1.771,73/sc – R$ 1.870,09/sc até 08/01 (banda ±1,0σ, viés de baixa) · Última aferição (30/12): 1.845,00 ✅ dentro da banda 1.840,42–1.940,73 | R$ 1.795,82/sc (29/01) | 📈 R$ 1.895,52/sc (+1,0σ) / 📉 R$ 1.701,37/sc (−1,0σ) | Mudanças climáticas severas nas regiões produtoras que ameacem a safra futura ou reversão brusca no câmbio. · Método: banda de volatilidade (σ diário 1,21%, 27 pregões no histórico). |
-| Boi gordo SP | R$ 400,00/@ (Canal Rural, 30/12) · Track record: 7/16 bandas acertadas (43,8%) | R$ 397,73/@ – R$ 406,89/@ até 08/01 (banda ±1,0σ, viés de alta) · Última aferição (30/12): 400,00 ❌ fora da banda 390,73–398,51 | R$ 404,58/@ (29/01) | 📈 R$ 413,90/@ (+1,0σ) / 📉 R$ 395,47/@ (−1,0σ) | Queda abrupta na demanda externa por carne bovina ou aumento inesperado na oferta de animais terminados para abate. · Método: banda de volatilidade (σ diário 0,51%, 26 pregões no histórico). |
+| Dólar PTAX (USD/BRL) | R$ 5,6768 (Banco Central do Brasil, 31/12) · Track record: 15/22 bandas acertadas (68,2%) | R$ 5,5846 – R$ 5,7705 até 08/01 (banda ±1,0σ) · Última aferição (30/12): 5,6768 ✅ dentro da banda 5,5934–5,9307 | R$ 5,6768 (29/01) | 📈 R$ 5,8658 (+1,0σ) / 📉 R$ 5,4939 (−1,0σ) | Mudança na política monetária ou fluxo comercial inesperado que altere a paridade. · Método: banda de volatilidade (σ diário 0,73%, 70 pregões no histórico). |
+| Petróleo WTI | US$ 80,90/bbl (FRED (Fed de St. Louis), 29/12) · Track record: 2/4 bandas acertadas (50,0%) | US$ 76,11/bbl – US$ 86,00/bbl até 08/01 (banda ±1,0σ) · Última aferição (23/12): 84,02 ❌ fora da banda 72,85–82,94 | US$ 80,90/bbl (29/01) | 📈 US$ 90,70/bbl (+1,0σ) / 📉 US$ 72,16/bbl (−1,0σ) | Ruptura na oferta global ou alteração significativa na demanda chinesa por energia. · Método: banda de volatilidade (σ diário 2,49%, 87 pregões no histórico). |
+| Soja Paranaguá-PR | R$ 164,00/sc (Canal Rural, 30/12) · Track record: 8/16 bandas acertadas (50,0%) | R$ 160,66/sc – R$ 167,41/sc até 08/01 (banda ±1,0σ) · Última aferição (30/12): 163,00 ❌ fora da banda 164,15–169,90 | R$ 164,00/sc (29/01) | 📈 R$ 170,88/sc (+1,0σ) / 📉 R$ 157,39/sc (−1,0σ) | Mudança brusca no padrão climático ou revisão drástica nos números de exportação chinesa. · Método: banda de volatilidade (σ diário 0,92%, 27 pregões no histórico). |
+| Milho Campinas-SP | R$ 66,50/sc (Canal Rural, 30/12) · Track record: 12/16 bandas acertadas (75,0%) | R$ 65,66/sc – R$ 66,78/sc até 08/01 (banda ±1,0σ, viés de baixa) · Última aferição (30/12): 66,50 ✅ dentro da banda 66,33–67,67 | R$ 65,94/sc (29/01) | 📈 R$ 67,07/sc (+1,0σ) / 📉 R$ 64,83/sc (−1,0σ) | Mudança brusca na previsão climática para as regiões produtoras. · Método: banda de volatilidade (σ diário 0,38%, 26 pregões no histórico). |
+| Trigo Ponta Grossa-PR | R$ 1.600,00/t (Canal Rural, 30/12) · Track record: 8/11 bandas acertadas (72,7%) | R$ 1.580,36/t – R$ 1.619,89/t até 08/01 (banda ±1,0σ) · Última aferição (30/12): 1.600,00 ✅ dentro da banda 1.579,50–1.620,77 | R$ 1.600,00/t (29/01) | 📈 R$ 1.640,02/t (+1,0σ) / 📉 R$ 1.560,95/t (−1,0σ) | Alteração significativa nos dados de exportação e estoques do USDA. · Método: banda de volatilidade (σ diário 0,55%, 26 pregões no histórico). |
+| Algodão pluma MT | 434,00 ¢R$/lb (Canal Rural, 30/12) · Track record: 11/11 bandas acertadas (100,0%) | 428,53 ¢R$/lb – 439,54 ¢R$/lb até 08/01 (banda ±1,0σ) · Última aferição (30/12): 434,00 ✅ dentro da banda 424,40–443,81 | 434,00 ¢R$/lb (29/01) | 📈 445,14 ¢R$/lb (+1,0σ) / 📉 423,13 ¢R$/lb (−1,0σ) | Uma fraqueza persistente nos contratos futuros em Nova York associada ao desaquecimento da demanda têxtil nacional invalidaria o suporte de preços. · Método: banda de volatilidade (σ diário 0,57%, 26 pregões no histórico). |
+| Café Sul de Minas | R$ 1.845,00/sc (Canal Rural, 30/12) · Track record: 12/16 bandas acertadas (75,0%) | R$ 1.771,73/sc – R$ 1.870,09/sc até 08/01 (banda ±1,0σ, viés de baixa) · Última aferição (30/12): 1.845,00 ✅ dentro da banda 1.840,42–1.940,73 | R$ 1.795,82/sc (29/01) | 📈 R$ 1.895,52/sc (+1,0σ) / 📉 R$ 1.701,37/sc (−1,0σ) | Mudanças abruptas nas estimativas de safra no Brasil e no Vietnã ou reversão cambial acentuada. · Método: banda de volatilidade (σ diário 1,21%, 27 pregões no histórico). |
+| Boi gordo SP | R$ 400,00/@ (Canal Rural, 30/12) · Track record: 7/16 bandas acertadas (43,8%) | R$ 397,73/@ – R$ 406,89/@ até 08/01 (banda ±1,0σ, viés de alta) · Última aferição (30/12): 400,00 ❌ fora da banda 390,73–398,51 | R$ 404,58/@ (29/01) | 📈 R$ 413,90/@ (+1,0σ) / 📉 R$ 395,47/@ (−1,0σ) | Aceleração inesperada na desova de fêmeas ou alteração drástica na demanda externa por carne bovina. · Método: banda de volatilidade (σ diário 0,51%, 26 pregões no histórico). |
 
 **Track record geral:** 41/60 bandas de curto prazo acertadas (68,3%); viés direcional certo em 11/28.
 
 
 ---
 
-## 💡 7. Pílula de Inteligência de Mercado — Operações de NDF e a precificação do cupom cambial na mesa de Câmbio
+## 💡 7. Pílula de Inteligência de Mercado — Precificação de NDF e Paridade Cambial no Fechamento de Ano
 
 **Fórmula:** `NDF (160 dias) = 5,6768 × (1 + 0,1375)^(109/252) ÷ [1 + 0,0480 × (160/360)] = R$ 5,8768`
 
-O contrato a termo de taxa de câmbio (NDF) para 160 dias corridos foi calculado em R$ 5,8768, partindo do Dólar PTAX de R$ 5,6768. Essa operação reflete a aplicação da paridade coberta de juros, que desconta o diferencial entre a taxa Selic de 13,75% a.a. e a taxa externa de juros. Na mesa de derivativos, o NDF é a ferramenta essencial para que tradings e indústrias protejam exposições cambiais futuras, travando o ágio ou deságio do cupom cambial sem a necessidade de movimentação imediata de principal no mercado à vista.
+O contrato a termo de taxa de câmbio (NDF) para 160 dias foi calculado em R$ 5,8768 [Cálculo NDF], partindo da PTAX à vista de R$ 5,6768 [dolar_ptax] e da taxa Selic de 13,75% a.a. [selic_meta]. A formação do NDF reflete o diferencial de juros entre o cupom cambial interno e a taxa externa, permitindo que tradings e indústrias travem o risco cambial para importação de insumos ou fixação de exportações futuras de commodities.
 
-**Conclusão estratégica:** Acompanhar o NDF é vital para antecipar o custo de carregamento das importações de insumos e a formação de preço das exportações.
+**Conclusão estratégica:** A operação de NDF protege a margem operacional diante da volatilidade projetada para o câmbio no início de 2027.
 
 ---
 
@@ -284,12 +284,12 @@ O JSON completo deste boletim (8 séries diárias, 5 blocos, 8 projeções) est�
 ## 🛡️ Qualidade dos dados e auditoria
 
 - **Indicadores:** 27 ok, 1 com alerta, 1 desatualizados, 0 indisponíveis (de 29).
-- **Texto:** gerado por IA (gemini-flash-lite-latest @ Google Gemini ×9) e conferido pelo verificador — campos verificados: 136; respostas reprovadas e devolvidas à IA: 3; campos trocados por texto automático: 0.
-- **Notícias:** 34 usadas de 138 coletadas; 11 fontes responderam, 0 falharam.
+- **Texto:** gerado por IA (gemini-3.1-flash-lite @ Google Gemini ×1 → gemini-flash-latest @ Google Gemini ×1 → gemini-flash-lite-latest @ Google Gemini ×7) e conferido pelo verificador — campos verificados: 145; respostas reprovadas e devolvidas à IA: 1; campos trocados por texto automático: 0.
+- **Notícias:** 36 usadas de 143 coletadas; 9 fontes responderam, 1 falharam.
 
 **Indicadores com ressalva:**
 - ⚠️ Soja — Porto de Paranaguá-PR (mercado físico) — alerta: fontes divergem 2,07%: Canal Rural 164,00; CEPEA / ESALQ 160,68
 - 🕒 Caroço de Algodão — Mato Grosso — desatualizado: último dado é de 18/12/2026 (6 pregões atrás)
 
 ---
-_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 01/01/2027 07:41 BRT._
+_Conteúdo analítico de inteligência de mercado; não constitui recomendação de investimento. Gerado automaticamente pelo Agro Intel Agent em 01/01/2027 10:41 BRT._
